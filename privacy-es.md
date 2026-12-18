@@ -1,0 +1,107 @@
+# Política de privacidad
+
+*Última actualización: 18 de diciembre de 2026*
+
+*Polska wersja: [Polityka prywatności](privacy.md). English: [Privacy Policy](privacy-en.md). The Polish text is the original; this page is its Spanish translation.*
+
+Esta política de privacidad describe qué datos se tratan en las aplicaciones móviles (iOS y Android) desarrolladas y gestionadas por **Arkadiusz Woiński** (el «desarrollador», «nosotros»). Abarca todas las aplicaciones enumeradas en la sección 2. Si una aplicación funciona de forma distinta a lo descrito en la parte general, se indica en el apartado de esa aplicación.
+
+Contacto para asuntos de privacidad: **arek@e-aw.pl**
+
+---
+
+## 1. Principios generales
+
+- Nuestras aplicaciones **no requieren cuenta ni inicio de sesión**. Las aplicaciones que funcionan en línea (como BZZT!) pueden crear un identificador anónimo del dispositivo, descrito en el apartado de la aplicación en la sección 5.
+- **No solicitamos datos personales** como tu nombre, dirección, número de teléfono o correo electrónico.
+- **No vendemos** ningún dato y no lo cedemos a terceros, salvo a los servicios enumerados en la sección 4 (solo en las aplicaciones que los utilizan).
+- La única situación en la que conocemos tu dirección de correo electrónico es cuando nos escribes voluntariamente para pedir asistencia técnica.
+
+## 2. Aplicaciones cubiertas por esta política
+
+| Aplicación | Plataformas | Anuncios | Datos enviados fuera del dispositivo |
+|---|---|---|---|
+| **Imprezowy pakiet / Party Pack** | iOS, Android | No | Ninguno – la aplicación funciona 100 % sin conexión |
+| **BZZT!** | iOS, Android | No | Apodo y avatar, identificador anónimo del dispositivo, resultados de partidas y retos – al servidor del juego (sección 5) |
+
+*Imprezowy pakiet* es el nombre polaco de la aplicación y *Party Pack* es su nombre en otros idiomas. Es la misma aplicación.
+
+## 3. Datos almacenados solo en tu dispositivo
+
+Esta sección se refiere a los datos guardados localmente. Los datos que las aplicaciones en línea envían a un servidor se describen en el apartado de cada aplicación en la sección 5.
+
+Algunas aplicaciones guardan en el propio teléfono o tableta la información necesaria para funcionar, por ejemplo los ajustes, los resultados o los nombres de jugadores que introduces. Estos datos:
+
+- **nunca salen de tu dispositivo** y no se nos envían,
+- no son accesibles para nosotros,
+- se eliminan junto con la aplicación (también puedes borrarlos en los ajustes de la aplicación, cuando esa opción esté disponible).
+
+## 4. Servicios de terceros y anuncios
+
+**Esto se aplica únicamente a las aplicaciones marcadas con «Anuncios: Sí» en la tabla de la sección 2.**
+
+Para ofrecer esas aplicaciones de forma gratuita, utilizamos la red publicitaria **Google AdMob** (Google Ireland Limited / Google LLC). AdMob puede recopilar automáticamente datos técnicos, como el modelo del dispositivo, la versión del sistema operativo, la ubicación aproximada basada en la dirección IP y el identificador de publicidad (IDFA en iOS, ID de publicidad en Android), con el fin de mostrar, medir y optimizar los anuncios.
+
+- **iOS:** antes de utilizar los datos para anuncios personalizados, la aplicación muestra la solicitud del sistema para el permiso de seguimiento (App Tracking Transparency). Si lo rechazas, recibirás anuncios no personalizados.
+- **Espacio Económico Europeo y Reino Unido:** al iniciarse por primera vez, la aplicación solicita tu consentimiento para el tratamiento de datos con fines publicitarios. Puedes cambiar tu decisión en cualquier momento.
+- También puedes desactivar los anuncios personalizados en los ajustes del sistema (iOS: Ajustes → Privacidad y seguridad → Seguimiento; Android: Ajustes → Google → Anuncios).
+
+Más información: [Cómo utiliza Google la información de sitios o aplicaciones que usan nuestros servicios](https://policies.google.com/technologies/partner-sites) y [Política de privacidad de Google](https://policies.google.com/privacy).
+
+## 5. Información sobre cada aplicación
+
+### Imprezowy pakiet / Party Pack
+
+- No contiene anuncios, análisis ni compras dentro de la aplicación.
+- No necesita conexión a internet y **no envía ningún dato**, ni a nosotros ni a terceros.
+- Está disponible en polaco, inglés, alemán, español, francés y portugués de Brasil. El idioma que elijas en Ajustes se guarda solo en tu dispositivo. Todas las preguntas y las grabaciones de voz del presentador están integradas en la aplicación.
+- Los nombres de los jugadores, los resultados y los ajustes se guardan solo localmente en el dispositivo (véase la sección 3).
+- La aplicación contiene contenido destinado a adultos (los niveles Medio, Picante y Extremo). Al iniciarse por primera vez pregunta si todos los jugadores tienen al menos 18 años; la respuesta se guarda solo en el dispositivo.
+
+### BZZT!
+
+Un concurso de preguntas para fiestas, para varias personas en una misma mesa (cada una juega con su propio teléfono), con retos individuales y clasificaciones. El juego funciona en línea: se conecta al servidor del juego del desarrollador.
+
+**Qué datos llegan al servidor y para qué**
+
+| Datos | Finalidad |
+|---|---|
+| Apodo y avatar (emoji) elegidos por el jugador | Mostrar al jugador a los demás en la sala y en las clasificaciones |
+| Identificador anónimo del dispositivo: un token aleatorio creado por la aplicación; el servidor guarda solo su hash | Vincular los resultados de los retos, las rachas de días y los puestos en las clasificaciones al teléfono sin crear una cuenta |
+| Resultados de partidas y retos: respuestas, tiempos de respuesta, puntos, fechas | Puntuación, clasificaciones, racha del reto diario |
+| Nombre y contraseña de la sala, si el jugador los establece | Lista de salas y protección con contraseña; la contraseña se guarda solo como hash, y la sala desaparece del servidor tras la partida |
+| Dirección IP y datos técnicos de la conexión | Funcionamiento y seguridad del servidor; no los vinculamos con el apodo |
+| Denuncias de jugadores: el apodo denunciado, quién denuncia (identificador del dispositivo), dónde (sala o clasificación) y cuándo | Moderación: comprobar la denuncia y, si es necesario, cambiar un apodo ofensivo |
+
+- **Sin anuncios, sin análisis y sin compras dentro de la aplicación.** No vendemos los datos ni los utilizamos con fines publicitarios.
+- El servidor del juego pertenece al desarrollador. Las conexiones pasan por **Cloudflare** (protección y reenvío del tráfico), que trata la dirección IP con ese fin.
+- Las grabaciones del presentador leyendo las preguntas se preparan a partir de los textos de las preguntas y no contienen datos de los jugadores.
+- **Los apodos y los nombres de las salas son visibles para los demás jugadores.** El servidor rechaza los textos con palabras malsonantes. Puedes **denunciar** a cualquier jugador en la aplicación (pulsa sobre él en la sala o en la clasificación → «Denunciar apodo»); revisamos la denuncia y cambiamos un apodo ofensivo por «Jugador». También puedes escribir a **arek@e-aw.pl**.
+- **Bloquear** («Bloquear jugador») oculta el apodo y el avatar de esa persona en tu teléfono. La lista de jugadores bloqueados se guarda solo en el dispositivo y no se envía al servidor; la gestionas en Ajustes.
+- La **cámara** se utiliza solo para escanear el código QR de la sala; la imagen nunca sale del teléfono.
+- Las **notificaciones** (el recordatorio del reto diario) son opcionales y se programan en el teléfono, sin intervención del servidor.
+- Los ajustes (sonidos, vibración, hora del recordatorio) se guardan solo en el dispositivo.
+
+**Cuánto tiempo conservamos los datos y cómo eliminarlos**
+
+- Conservamos los datos de la cuenta del dispositivo y los resultados mientras los utilices o hasta que los elimines.
+- Puedes eliminarlos en cualquier momento en la aplicación: **Ajustes → Eliminar cuenta y datos**. Los resultados de los retos, la racha y los puestos en las clasificaciones desaparecen del servidor, y el apodo y el avatar desaparecen del teléfono.
+- Los resultados de las partidas multijugador son compartidos por todos los jugadores de la sala, por lo que, tras eliminar tu cuenta, permanecen en ellas sin apodo y sin ningún vínculo con tu teléfono.
+- Base jurídica: la prestación del servicio de juego que solicitas (art. 6.1.b del RGPD) y nuestro interés legítimo en mantener la seguridad del servidor (art. 6.1.f del RGPD).
+
+## 6. Menores
+
+Nuestras aplicaciones no están dirigidas a menores de 13 años y no recopilamos conscientemente datos de personas de esa edad. Las aplicaciones con contenido para adultos tienen una clasificación por edades adecuada en la App Store y en Google Play.
+
+## 7. Tus derechos
+
+Conforme al RGPD, tienes derecho, entre otros, a acceder a tus datos, rectificarlos, suprimirlos, limitar su tratamiento, oponerte a él y presentar una reclamación ante una autoridad de control (en Polonia: el Presidente de la Oficina de Protección de Datos Personales, UODO). La mayoría de nuestras aplicaciones no almacenan tus datos en servidores, por lo que en la práctica esto se refiere sobre todo a la correspondencia por correo electrónico: si quieres que la eliminemos de forma definitiva, escribe a **arek@e-aw.pl**. Puedes eliminar los datos en las aplicaciones en línea (como BZZT!) tú mismo desde la aplicación, tal como se describe en la sección 5; también puedes escribirnos: como no conocemos tu identidad, indica el apodo que usas en el juego. Para los datos tratados por Google AdMob, utiliza las herramientas de Google descritas en la sección 4.
+
+## 8. Cambios en esta política
+
+Podemos actualizar este documento cuando cambie el funcionamiento de las aplicaciones o la normativa. La versión vigente está siempre disponible en esta dirección, y la fecha del último cambio se indica al principio de la página.
+
+## 9. Contacto
+
+Arkadiusz Woiński
+Correo electrónico: **arek@e-aw.pl**

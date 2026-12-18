@@ -8,6 +8,10 @@ Wspólne dokumenty dla aplikacji mobilnych Arkadiusza Woińskiego (App Store i G
 | [Wsparcie](support.md) | `https://szandor25.github.io/moje-aplikacje-dokumenty/support` – pole *Support URL* (App Store Connect) |
 | [Privacy Policy (EN)](privacy-en.md) | `https://szandor25.github.io/moje-aplikacje-dokumenty/privacy-en` – angielska wersja; aplikacja otwiera ją w każdym języku poza polskim |
 | [Support (EN)](support-en.md) | `https://szandor25.github.io/moje-aplikacje-dokumenty/support-en` – angielska wersja strony wsparcia |
+| [Privacy / Support (DE)](privacy-de.md) | `.../privacy-de` i `.../support-de` – wersja językowa, do której aplikacja linkuje w tym języku |
+| [Privacy / Support (ES)](privacy-es.md) | `.../privacy-es` i `.../support-es` – wersja językowa, do której aplikacja linkuje w tym języku |
+| [Privacy / Support (FR)](privacy-fr.md) | `.../privacy-fr` i `.../support-fr` – wersja językowa, do której aplikacja linkuje w tym języku |
+| [Privacy / Support (PT)](privacy-pt.md) | `.../privacy-pt` i `.../support-pt` – wersja językowa, do której aplikacja linkuje w tym języku |
 
 Strony są publikowane automatycznie przez GitHub Pages z gałęzi `main` (kilka minut po każdym pushu).
 Te same adresy podaje się dla wszystkich aplikacji – każda aplikacja jest wymieniona w dokumentach z nazwy.

@@ -1,0 +1,57 @@
+# Assistance technique
+
+Un problème avec une application, un bug découvert ou une idée d'amélioration ? Écrivez directement au développeur :
+
+📧 **arek@e-aw.pl**
+
+Nous répondons généralement sous 2 à 3 jours ouvrables.
+
+## Ce qu'il faut indiquer dans votre message
+
+- le nom de l'application (par exemple *Party Pack*, *BZZT!*),
+- le modèle de votre téléphone ou tablette et la version du système (par exemple iPhone 15, iOS 26 ; Samsung Galaxy S24, Android 15),
+- la version de l'application (App Store / Google Play → la page de l'application),
+- ce qui s'est passé et comment le reproduire ; une capture d'écran aide beaucoup.
+
+---
+
+## Applications
+
+### Party Pack (Imprezowy pakiet)
+
+Un ensemble de 12 jeux de soirée plus un mode MIX : *Action ou vérité*, *Je n'ai jamais*, *Qui est le plus…*, *Tu préfères… ?*, *Imposteur*, *5 secondes*, *Patate chaude*, *Deux vérités et un mensonge*, *Paranoïa*, *Mots interdits*, *Mime* et *Devine sur le front*. L'application est disponible en polonais, anglais, allemand, espagnol, français et portugais brésilien. Dans la version polonaise, elle s'appelle *Imprezowy pakiet*.
+
+**Questions fréquentes**
+
+- **Comment ajouter ou retirer des joueurs ?** Sur l'écran principal, choisissez « Modifier les joueurs ». Vous pouvez jouer de 2 à 12.
+- **Comment changer le niveau de piment ?** Pendant une partie, appuyez sur l'émoji en haut à droite, ou allez dans les Réglages (l'icône en forme d'engrenage).
+- **Seul le niveau Doux est disponible.** L'application est en mode tout public. Si tous les joueurs ont au moins 18 ans, activez « Tous les joueurs ont 18+ » dans les Réglages.
+- **Comment changer la langue ?** Réglages → Langue. Le choix s'applique aux menus, à la voix de l'animateur et à toutes les questions ; l'application revient au menu des jeux. « Langue de l'appareil » suit la langue de votre appareil et bascule sur l'anglais si l'application ne la propose pas.
+- **Je n'entends aucun son.** Vérifiez le volume du téléphone et le commutateur de sonnerie (iPhone), ainsi que les options « Effets sonores », « Musique de fond » et « Voix de l'animateur » dans les Réglages.
+- **Les questions se répètent.** L'application ignore les questions déjà posées pendant la session. Lorsque vous avez épuisé tout un niveau, le tirage recommence. « Réinitialiser l'historique » dans les Réglages efface l'historique manuellement.
+- **Comment fonctionne Devine sur le front ?** Tenez le téléphone à l'horizontale contre votre front, l'écran tourné vers le groupe. Après 3 secondes, vous devinez pendant une minute : inclinez l'écran vers le bas pour une bonne réponse, vers le haut pour passer. Le téléphone doit revenir à la verticale avant la carte suivante.
+- **Comment fonctionne Paranoïa ?** Lisez la question en secret, cachez-la et dites seulement un prénom à voix haute. Un lancer de pièce décide si la question est révélée (pile) ou reste secrète (face).
+- **L'application a-t-elle besoin d'Internet ?** Non, elle fonctionne 100 % hors ligne.
+
+### BZZT!
+
+Un quiz festif : plusieurs personnes jouent à la même table, chacune sur son propre téléphone. Il y a aussi un défi quotidien en solo et des classements.
+
+**Questions fréquentes**
+
+- **Comment jouer avec des amis ?** Une personne choisit « Créer un salon », les autres choisissent « Rejoindre une partie » et saisissent le code à 6 chiffres ou scannent le code QR affiché sur l'écran de l'hôte. Le jeu nécessite Internet sur chaque téléphone.
+- **Comment choisir la difficulté ?** Lors de la création d'un salon : Mixte, Facile, Moyen, Difficile ou Expert. Les questions plus difficiles rapportent plus de points et laissent plus de temps pour répondre.
+- **Je n'arrive pas à rejoindre un salon.** Vérifiez le code ; on ne peut pas rejoindre une partie déjà commencée. Un salon protégé par mot de passe nécessite le mot de passe donné par l'hôte.
+- **Je n'arrive pas à définir mon pseudo.** Les pseudos contenant des grossièretés sont refusés. Modifiez votre pseudo dans votre profil (l'avatar en bas à gauche de l'écran principal).
+- **Je n'entends pas l'animateur.** Vérifiez le volume et le commutateur de sonnerie, ainsi que l'option « Voix de l'animateur » dans les Réglages. L'animateur ne lit que les questions pour lesquelles un enregistrement existe.
+- **Ma connexion a été coupée pendant une partie.** Rouvrez l'application – vous reviendrez à la même manche.
+- **Je ne reçois pas de rappels pour le défi quotidien.** Activez-les dans Réglages → Rappels et autorisez les notifications dans les réglages du téléphone.
+- **Comment supprimer mes données ?** Réglages → « Supprimer le compte et les données ». Cela supprime vos résultats, votre série et vos places au classement du serveur, ainsi que votre pseudo du téléphone.
+- **Quelqu'un a un pseudo offensant.** Appuyez sur ce joueur dans le salon ou dans le classement et choisissez « Signaler le pseudo » – nous vérifierons le signalement et modifierons le pseudo. Vous pouvez aussi écrire à **arek@e-aw.pl**.
+- **Comment bloquer un joueur ?** Appuyez sur lui dans le salon ou dans le classement et choisissez « Bloquer le joueur ». Vous le verrez comme « Joueur bloqué ». Vous pouvez le débloquer dans Réglages → « Joueurs bloqués ».
+
+---
+
+Politique de confidentialité : [privacy-fr.md](privacy-fr.md)
+
+*Polska wersja: [Wsparcie techniczne](support.md). English: [Technical Support](support-en.md).*

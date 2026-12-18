@@ -1,0 +1,107 @@
+# Datenschutzerklärung
+
+*Stand: 18. Dezember 2026*
+
+*Polska wersja: [Polityka prywatności](privacy.md). English: [Privacy Policy](privacy-en.md). The Polish text is the original; this page is its German translation.*
+
+Diese Datenschutzerklärung beschreibt, welche Daten in den mobilen Apps (iOS und Android) verarbeitet werden, die von **Arkadiusz Woiński** (dem „Entwickler“, „wir“, „uns“) entwickelt und betrieben werden. Sie gilt für alle in Abschnitt 2 aufgeführten Apps. Wenn eine App von der allgemeinen Beschreibung abweicht, ist dies bei der jeweiligen App vermerkt.
+
+Kontakt in Datenschutzfragen: **arek@e-aw.pl**
+
+---
+
+## 1. Allgemeine Grundsätze
+
+- Unsere Apps **erfordern weder ein Konto noch eine Anmeldung**. Apps, die online funktionieren (wie BZZT!), können eine anonyme Geräte-Kennung erzeugen, die bei der jeweiligen App in Abschnitt 5 beschrieben ist.
+- Wir **verlangen keine personenbezogenen Daten** wie Name, Anschrift, Telefonnummer oder E-Mail-Adresse.
+- Wir **verkaufen keine** Daten und geben sie nicht an Dritte weiter, mit Ausnahme der in Abschnitt 4 genannten Dienste (nur in Apps, die diese verwenden).
+- Ihre E-Mail-Adresse erfahren wir nur dann, wenn Sie uns freiwillig wegen technischer Unterstützung kontaktieren.
+
+## 2. Von dieser Erklärung erfasste Apps
+
+| App | Plattformen | Werbung | Vom Gerät gesendete Daten |
+|---|---|---|---|
+| **Imprezowy pakiet / Party Pack** | iOS, Android | Nein | Keine – die App funktioniert zu 100 % offline |
+| **BZZT!** | iOS, Android | Nein | Spitzname und Avatar, anonyme Geräte-Kennung, Spiel- und Challenge-Ergebnisse – an den Spielserver (Abschnitt 5) |
+
+*Imprezowy pakiet* ist der polnische Name der App, *Party Pack* ihr Name in den anderen Sprachen. Es handelt sich um dieselbe App.
+
+## 3. Nur auf Ihrem Gerät gespeicherte Daten
+
+Dieser Abschnitt betrifft lokal gespeicherte Daten. Daten, die Online-Apps an einen Server senden, sind bei der jeweiligen App in Abschnitt 5 beschrieben.
+
+Einige Apps speichern für ihren Betrieb nötige Informationen auf dem Smartphone oder Tablet selbst – zum Beispiel Einstellungen, Ergebnisse oder die von Ihnen eingegebenen Spielernamen. Diese Daten:
+
+- **verlassen Ihr Gerät nie** und werden nicht an uns gesendet,
+- sind für uns nicht zugänglich,
+- werden zusammen mit der App gelöscht (Sie können sie auch in den Einstellungen der App löschen, sofern diese Option vorhanden ist).
+
+## 4. Dienste Dritter und Werbung
+
+**Dies gilt nur für Apps, die in der Tabelle in Abschnitt 2 mit „Werbung: Ja“ gekennzeichnet sind.**
+
+Um solche Apps kostenlos anbieten zu können, nutzen wir das Werbenetzwerk **Google AdMob** (Google Ireland Limited / Google LLC). AdMob kann automatisch technische Daten erheben, etwa das Gerätemodell, die Version des Betriebssystems, den ungefähren Standort auf Grundlage der IP-Adresse und die Werbe-ID (IDFA unter iOS, Advertising ID unter Android), um Werbung anzuzeigen, zu messen und zu optimieren.
+
+- **iOS:** Bevor Daten für personalisierte Werbung verwendet werden, zeigt die App die Systemabfrage zur Tracking-Erlaubnis (App Tracking Transparency) an. Wenn Sie ablehnen, erhalten Sie nicht personalisierte Werbung.
+- **Europäischer Wirtschaftsraum und Vereinigtes Königreich:** Die App fragt beim ersten Start nach Ihrer Einwilligung in die Datenverarbeitung zu Werbezwecken. Sie können Ihre Entscheidung jederzeit ändern.
+- Personalisierte Werbung können Sie außerdem in den Systemeinstellungen ausschalten (iOS: Einstellungen → Datenschutz & Sicherheit → Tracking; Android: Einstellungen → Google → Werbung).
+
+Weitere Informationen: [Wie Google Informationen von Websites oder Apps verwendet, die unsere Dienste nutzen](https://policies.google.com/technologies/partner-sites) und [Datenschutzerklärung von Google](https://policies.google.com/privacy).
+
+## 5. Informationen zu den einzelnen Apps
+
+### Imprezowy pakiet / Party Pack
+
+- Enthält keine Werbung, keine Analyse-Tools und keine In-App-Käufe.
+- Benötigt keine Internetverbindung und **sendet überhaupt keine Daten** – weder an uns noch an Dritte.
+- Die App ist auf Polnisch, Englisch, Deutsch, Spanisch, Französisch und brasilianischem Portugiesisch verfügbar. Die in den Einstellungen gewählte Sprache wird nur auf Ihrem Gerät gespeichert. Alle Fragen und die Sprachaufnahmen des Moderators sind in die App integriert.
+- Spielernamen, Ergebnisse und Einstellungen werden nur lokal auf dem Gerät gespeichert (siehe Abschnitt 3).
+- Die App enthält Inhalte für Erwachsene (die Stufen Mittel, Hard und Extrem). Beim ersten Start fragt sie, ob alle Spieler mindestens 18 Jahre alt sind; die Antwort wird nur auf dem Gerät gespeichert.
+
+### BZZT!
+
+Eine Party-Quizshow für mehrere Personen an einem Tisch (jeder spielt auf seinem eigenen Smartphone) mit Solo-Challenges und Bestenlisten. Das Spiel funktioniert online – es verbindet sich mit dem Spielserver des Entwicklers.
+
+**Welche Daten an den Server gehen und warum**
+
+| Daten | Zweck |
+|---|---|
+| Vom Spieler gewählter Spitzname und Avatar (Emoji) | Anzeige des Spielers für andere im Raum und in Bestenlisten |
+| Anonyme Geräte-Kennung – ein von der App erzeugtes zufälliges Token; der Server speichert nur dessen Hash | Zuordnung von Challenge-Ergebnissen, Tagesserien und Bestenlisten-Plätzen zum Smartphone, ohne ein Konto anzulegen |
+| Spiel- und Challenge-Ergebnisse: Antworten, Antwortzeiten, Punkte, Daten | Punktewertung, Bestenlisten, Serie der täglichen Challenge |
+| Raumname und Passwort, falls der Spieler sie festlegt | Raumliste und Passwortschutz; das Passwort wird nur als Hash gespeichert, und der Raum verschwindet nach dem Spiel vom Server |
+| IP-Adresse und technische Verbindungsdaten | Betrieb und Sicherheit des Servers; wir verknüpfen sie nicht mit dem Spitznamen |
+| Meldungen von Spielern: der gemeldete Spitzname, wer gemeldet hat (Geräte-Kennung), wo (Raum oder Bestenliste) und wann | Moderation – Prüfung der Meldung und gegebenenfalls Änderung eines anstößigen Spitznamens |
+
+- **Keine Werbung, keine Analyse-Tools und keine In-App-Käufe.** Wir verkaufen die Daten nicht und verwenden sie nicht für Werbung.
+- Der Spielserver gehört dem Entwickler. Die Verbindungen laufen über **Cloudflare** (Schutz und Weiterleitung des Datenverkehrs), das zu diesem Zweck die IP-Adresse verarbeitet.
+- Die Aufnahmen des Moderators, der die Fragen vorliest, werden aus den Fragetexten erstellt und enthalten keine Spielerdaten.
+- **Spitznamen und Raumnamen sind für andere Spieler sichtbar.** Der Server weist Texte mit Schimpfwörtern zurück. Sie können jeden Spieler in der App **melden** (tippen Sie ihn im Raum oder in der Bestenliste an → „Spitznamen melden“); wir prüfen die Meldung und ändern einen anstößigen Spitznamen in „Spieler“. Sie können auch an **arek@e-aw.pl** schreiben.
+- **Blockieren** („Spieler blockieren“) blendet den Spitznamen und den Avatar dieser Person auf Ihrem Smartphone aus. Die Liste der blockierten Spieler wird nur auf dem Gerät gespeichert und geht nicht an den Server; Sie verwalten sie in den Einstellungen.
+- Die **Kamera** wird nur zum Scannen des QR-Codes des Raums verwendet; das Bild verlässt das Smartphone nie.
+- **Benachrichtigungen** (die Erinnerung an die tägliche Challenge) sind optional und werden auf dem Smartphone ohne Server geplant.
+- Einstellungen (Töne, Vibration, Erinnerungszeit) werden nur auf dem Gerät gespeichert.
+
+**Wie lange wir Daten speichern und wie Sie sie löschen**
+
+- Wir speichern die Daten des Gerätekontos und die Ergebnisse, solange Sie sie nutzen oder bis Sie sie löschen.
+- Sie können sie jederzeit in der App löschen: **Einstellungen → Konto und Daten löschen**. Challenge-Ergebnisse, die Serie und die Bestenlisten-Plätze verschwinden vom Server, Spitzname und Avatar vom Smartphone.
+- Die Ergebnisse von Mehrspieler-Partien gehören allen Spielern im Raum; nach dem Löschen Ihres Kontos bleiben sie dort daher ohne Spitznamen und ohne jede Verbindung zu Ihrem Smartphone erhalten.
+- Rechtsgrundlage: Erbringung des von Ihnen gewünschten Spieldienstes (Art. 6 Abs. 1 lit. b DSGVO) und unser berechtigtes Interesse an der Sicherheit des Servers (Art. 6 Abs. 1 lit. f DSGVO).
+
+## 6. Kinder
+
+Unsere Apps richten sich nicht an Kinder unter 13 Jahren, und wir erheben wissentlich keine Daten von Personen dieses Alters. Apps mit Inhalten für Erwachsene erhalten im App Store und bei Google Play eine entsprechende Altersfreigabe.
+
+## 7. Ihre Rechte
+
+Nach der DSGVO haben Sie unter anderem das Recht auf Auskunft über Ihre Daten, auf Berichtigung, Löschung, Einschränkung der Verarbeitung, Widerspruch sowie auf Beschwerde bei einer Aufsichtsbehörde (in Polen: der Präsident des Amtes für den Schutz personenbezogener Daten, UODO). Die meisten unserer Apps speichern Ihre Daten nicht auf Servern, daher betrifft dies in der Praxis vor allem E-Mail-Korrespondenz – wenn Sie möchten, dass wir sie dauerhaft löschen, schreiben Sie an **arek@e-aw.pl**. Die Daten in Online-Apps (wie BZZT!) können Sie selbst in der App löschen, wie in Abschnitt 5 beschrieben; Sie können uns auch schreiben – da wir Ihre Identität nicht kennen, geben Sie bitte den im Spiel verwendeten Spitznamen an. Für Daten, die Google AdMob verarbeitet, nutzen Sie die in Abschnitt 4 beschriebenen Google-Tools.
+
+## 8. Änderungen dieser Erklärung
+
+Wir können dieses Dokument aktualisieren, wenn sich die Funktionsweise der Apps oder die Rechtslage ändert. Die aktuelle Fassung ist stets unter dieser Adresse abrufbar, und das Datum der letzten Änderung steht oben auf der Seite.
+
+## 9. Kontakt
+
+Arkadiusz Woiński
+E-Mail: **arek@e-aw.pl**
