@@ -1,6 +1,8 @@
 # Polityka prywatności
 
-*Ostatnia aktualizacja: 12 listopada 2026 r.*
+*Ostatnia aktualizacja: 18 grudnia 2026 r.*
+
+*English version: [Privacy Policy](privacy-en.md).*
 
 Niniejsza polityka prywatności opisuje, jakie dane są przetwarzane w aplikacjach mobilnych (iOS i Android), których twórcą i administratorem jest **Arkadiusz Woiński** (dalej: „deweloper”, „my”). Dotyczy wszystkich aplikacji wymienionych w punkcie 2. Jeśli któraś aplikacja działa inaczej, niż opisano w części ogólnej, jest to zaznaczone przy tej aplikacji.
 
@@ -19,7 +21,7 @@ Kontakt w sprawach prywatności: **arek@e-aw.pl**
 
 | Aplikacja | Platformy | Reklamy | Dane wysyłane poza urządzenie |
 |---|---|---|---|
-| **Imprezowy pakiet** | iOS, Android | Nie | Brak – aplikacja działa w 100% offline |
+| **Imprezowy pakiet** (w innych językach: Party Pack) | iOS, Android | Nie | Brak – aplikacja działa w 100% offline |
 | **BZZT!** | iOS, Android | Nie | Nick i avatar, anonimowy identyfikator urządzenia, wyniki gier i wyzwań – na serwer gry (pkt 5) |
 
 <!--
@@ -56,6 +58,7 @@ Więcej informacji: [Jak Google wykorzystuje dane z aplikacji partnerów](https:
 
 - Nie zawiera reklam, analityki ani zakupów w aplikacji.
 - Nie wymaga połączenia z internetem i **nie wysyła żadnych danych** – ani do nas, ani do firm trzecich.
+- Jest dostępna po polsku, angielsku, niemiecku, hiszpańsku, francusku i portugalsku brazylijsku. Wybrany w Ustawieniach język jest zapisywany tylko na urządzeniu. Wszystkie pytania i nagrania głosu prowadzącego są wbudowane w aplikację.
 - Imiona graczy, wyniki i ustawienia są zapisywane tylko lokalnie na urządzeniu (zob. punkt 3).
 - Aplikacja zawiera treści przeznaczone dla osób pełnoletnich (poziomy Średni, Hard, Ekstremalny). Przy pierwszym uruchomieniu pyta, czy wszyscy gracze mają ukończone 18 lat; odpowiedź jest zapisywana tylko na urządzeniu.
 

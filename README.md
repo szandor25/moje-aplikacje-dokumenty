@@ -6,6 +6,8 @@ Wspólne dokumenty dla aplikacji mobilnych Arkadiusza Woińskiego (App Store i G
 |---|---|
 | [Polityka prywatności](privacy.md) | `https://szandor25.github.io/moje-aplikacje-dokumenty/privacy` – pole *Privacy Policy URL* (App Store Connect) i *Polityka prywatności* (Google Play Console) |
 | [Wsparcie](support.md) | `https://szandor25.github.io/moje-aplikacje-dokumenty/support` – pole *Support URL* (App Store Connect) |
+| [Privacy Policy (EN)](privacy-en.md) | `https://szandor25.github.io/moje-aplikacje-dokumenty/privacy-en` – angielska wersja; aplikacja otwiera ją w każdym języku poza polskim |
+| [Support (EN)](support-en.md) | `https://szandor25.github.io/moje-aplikacje-dokumenty/support-en` – angielska wersja strony wsparcia |
 
 Strony są publikowane automatycznie przez GitHub Pages z gałęzi `main` (kilka minut po każdym pushu).
 Te same adresy podaje się dla wszystkich aplikacji – każda aplikacja jest wymieniona w dokumentach z nazwy.
@@ -17,6 +19,6 @@ Te same adresy podaje się dla wszystkich aplikacji – każda aplikacja jest wy
 
 ## Dodawanie nowej aplikacji
 
-1. W `privacy.md` dopisz wiersz do tabeli w punkcie 2 (czy ma reklamy, jakie dane wysyła) i w razie potrzeby sekcję w punkcie 5.
-2. W `support.md` dopisz sekcję z najczęstszymi pytaniami.
-3. Zaktualizuj datę „Ostatnia aktualizacja” w `privacy.md`.
+1. W `privacy.md` i `privacy-en.md` dopisz wiersz do tabeli w punkcie 2 (czy ma reklamy, jakie dane wysyła) i w razie potrzeby sekcję w punkcie 5.
+2. W `support.md` i `support-en.md` dopisz sekcję z najczęstszymi pytaniami.
+3. Zaktualizuj datę „Ostatnia aktualizacja” w `privacy.md` i `privacy-en.md`.

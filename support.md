@@ -19,15 +19,18 @@ Odpowiadamy zwykle w ciągu 2–3 dni roboczych.
 
 ### Imprezowy pakiet
 
-Zestaw 4 gier imprezowych: *Prawda czy Wyzwanie*, *Nigdy w życiu*, *Kto najbardziej…*, *Wolisz…?*
+Zestaw 12 gier imprezowych i tryb MIX: *Prawda czy Wyzwanie*, *Nigdy w życiu*, *Kto najbardziej…*, *Wolisz…?*, *Impostor*, *5 sekund*, *Bomba*, *Dwie prawdy i kłamstwo*, *Paranoja*, *Zakazane słowa*, *Kalambury* i *Zgadnij z czoła*. Aplikacja jest dostępna po polsku, angielsku, niemiecku, hiszpańsku, francusku i portugalsku brazylijsku (poza polskim nosi nazwę *Party Pack*).
 
 **Najczęstsze pytania**
 
 - **Jak dodać lub usunąć graczy?** Na ekranie głównym wybierz „Edytuj graczy”. Można grać w 2–12 osób.
 - **Jak zmienić poziom ostrości?** W trakcie gry dotknij emotki w prawym górnym rogu albo przejdź do Ustawień (ikona koła zębatego).
 - **Dostępny jest tylko poziom Łagodny.** Aplikacja działa w trybie dla wszystkich. Jeśli wszyscy gracze mają ukończone 18 lat, włącz w Ustawieniach opcję „Wszyscy gracze mają 18+”.
-- **Nie słychać dźwięków.** Sprawdź głośność telefonu i przełącznik ciszy (iPhone) oraz opcje „Efekty dźwiękowe” i „Muzyka w tle” w Ustawieniach.
+- **Jak zmienić język?** Ustawienia → Język. Wybór dotyczy menu, głosu prowadzącego i wszystkich pytań; aplikacja wraca do menu gier. „Jak w telefonie” podąża za językiem urządzenia, a gdy aplikacja go nie ma, używa angielskiego.
+- **Nie słychać dźwięków.** Sprawdź głośność telefonu i przełącznik ciszy (iPhone) oraz opcje „Efekty dźwiękowe”, „Muzyka w tle” i „Głos prowadzącego” w Ustawieniach.
 - **Pytania się powtarzają.** Aplikacja pomija pytania użyte w danej sesji. Gdy wykorzystacie wszystkie z danego poziomu, losowanie zaczyna się od nowa. „Resetuj historię sesji” w Ustawieniach czyści historię ręcznie.
+- **Jak działa „Zgadnij z czoła”?** Trzymaj telefon poziomo przy czole, ekranem do grupy. Po 3 sekundach zgadujesz przez minutę: ekran w dół oznacza trafienie, w górę pominięcie. Przed kolejną kartą telefon musi wrócić do pionu.
+- **Jak działa „Paranoja”?** Przeczytaj pytanie w tajemnicy, ukryj je i powiedz głośno tylko imię. Rzut monetą rozstrzyga, czy pytanie zostanie ujawnione (orzeł), czy zachowane w tajemnicy (reszka).
 - **Czy aplikacja potrzebuje internetu?** Nie, działa w 100% offline.
 
 ### BZZT!
@@ -50,5 +53,7 @@ Teleturniej imprezowy: kilka osób gra przy jednym stole, każdy na swoim telefo
 ---
 
 Polityka prywatności: [privacy.md](privacy.md)
+
+*English version: [Technical Support](support-en.md).*
 
 *For support in English, please write to **arek@e-aw.pl**.*

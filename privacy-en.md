@@ -1,0 +1,107 @@
+# Privacy Policy
+
+*Last updated: December 18, 2026*
+
+*Polska wersja: [Polityka prywatności](privacy.md). The Polish text is the original; this page is its English translation, and it is also the version linked from the apps in German, Spanish, French and Brazilian Portuguese.*
+
+This privacy policy describes what data is processed in the mobile apps (iOS and Android) developed and operated by **Arkadiusz Woiński** (the "developer", "we", "us"). It covers all apps listed in section 2. If an app works differently from what is described in the general part, this is noted under that app.
+
+Contact for privacy matters: **arek@e-aw.pl**
+
+---
+
+## 1. General principles
+
+- Our apps **do not require an account or a login**. Apps that work online (such as BZZT!) may create an anonymous device identifier, described under the app in section 5.
+- We **do not ask for personal data** such as your name, address, phone number or e-mail address.
+- We **do not sell** any data and do not pass it to third parties, except for the services listed in section 4 (only in apps that use them).
+- The only situation in which we learn your e-mail address is when you contact us voluntarily for technical support.
+
+## 2. Apps covered by this policy
+
+| App | Platforms | Ads | Data sent off the device |
+|---|---|---|---|
+| **Imprezowy pakiet / Party Pack** | iOS, Android | No | None – the app works 100% offline |
+| **BZZT!** | iOS, Android | No | Nickname and avatar, anonymous device identifier, game and challenge results – to the game server (section 5) |
+
+*Imprezowy pakiet* is the Polish name of the app and *Party Pack* is its name in other languages. It is the same app.
+
+## 3. Data stored only on your device
+
+This section covers data saved locally. Data that online apps send to a server is described under the app in section 5.
+
+Some apps save information needed to work on the phone or tablet itself – for example settings, results or the player names you enter. This data:
+
+- **never leaves your device** and is not sent to us,
+- is not accessible to us,
+- is deleted together with the app (you can also clear it in the app's settings, where that option is available).
+
+## 4. Third-party services and ads
+
+**This applies only to apps marked "Ads: Yes" in the table in section 2.**
+
+To offer such apps free of charge, we use the **Google AdMob** advertising network (Google Ireland Limited / Google LLC). AdMob may automatically collect technical data, such as the device model, operating system version, approximate location based on the IP address and the advertising identifier (IDFA on iOS, Advertising ID on Android), in order to show, measure and optimise ads.
+
+- **iOS:** before data is used for personalised ads, the app shows the system request for tracking permission (App Tracking Transparency). If you decline, you get non-personalised ads.
+- **European Economic Area and United Kingdom:** the app asks for your consent to process data for advertising when it is first launched. You can change your choice at any time.
+- You can also turn off personalised ads in your system settings (iOS: Settings → Privacy & Security → Tracking; Android: Settings → Google → Ads).
+
+More information: [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites) and [Google Privacy Policy](https://policies.google.com/privacy).
+
+## 5. Information about individual apps
+
+### Imprezowy pakiet / Party Pack
+
+- Contains no ads, no analytics and no in-app purchases.
+- Needs no internet connection and **sends no data at all** – neither to us nor to third parties.
+- It is available in Polish, English, German, Spanish, French and Brazilian Portuguese. The language you choose in Settings is saved only on your device. All questions and the host's voice recordings are built into the app.
+- Player names, results and settings are saved only locally on the device (see section 3).
+- The app contains content intended for adults (the Medium, Hard and Extreme levels). On first launch it asks whether all players are at least 18 years old; the answer is saved only on the device.
+
+### BZZT!
+
+A party quiz show for several people at one table (everyone plays on their own phone) with solo challenges and leaderboards. The game works online – it connects to the developer's game server.
+
+**What data goes to the server and why**
+
+| Data | Purpose |
+|---|---|
+| Nickname and avatar (emoji) chosen by the player | Showing the player to others in the room and in leaderboards |
+| Anonymous device identifier – a random token created by the app; the server stores only its hash | Linking challenge results, day streaks and leaderboard places to the phone without creating an account |
+| Game and challenge results: answers, answer times, points, dates | Scoring, leaderboards, the daily challenge streak |
+| Room name and password, if the player sets them | Room list and password protection; the password is stored only as a hash, and the room disappears from the server after the game |
+| IP address and technical connection data | Operation and security of the server; we do not link it to the nickname |
+| Player reports: the reported nickname, who reported it (device identifier), where (room or leaderboard) and when | Moderation – checking the report and, if needed, changing an offensive nickname |
+
+- **No ads, no analytics and no in-app purchases.** We do not sell the data or use it for advertising.
+- The game server belongs to the developer. Connections go through **Cloudflare** (protection and traffic forwarding), which processes the IP address for this purpose.
+- The recordings of the host reading the questions are prepared from the question texts and contain no player data.
+- **Nicknames and room names are visible to other players.** The server rejects texts with profanity. You can **report** any player in the app (tap them in the room or in the leaderboard → "Report nickname"); we check the report and change an offensive nickname to "Player". You can also write to **arek@e-aw.pl**.
+- **Blocking** ("Block player") hides that person's nickname and avatar on your phone. The list of blocked players is saved only on the device and does not go to the server; you manage it in Settings.
+- The **camera** is used only to scan the room's QR code; the image never leaves the phone.
+- **Notifications** (the daily challenge reminder) are optional and scheduled on the phone, without the server.
+- Settings (sounds, vibration, reminder time) are saved only on the device.
+
+**How long we keep data and how to delete it**
+
+- We keep the device account data and results as long as you use them or until you delete them.
+- You can delete them at any time in the app: **Settings → Delete account and data**. Challenge results, the streak and leaderboard places disappear from the server, and the nickname and avatar disappear from the phone.
+- The results of multiplayer games are shared by all players in the room, so after you delete your account they remain in them without a nickname and without any link to your phone.
+- Legal basis: providing the game service you ask for (Art. 6(1)(b) GDPR) and our legitimate interest in keeping the server secure (Art. 6(1)(f) GDPR).
+
+## 6. Children
+
+Our apps are not directed at children under 13 and we do not knowingly collect data from people of that age. Apps with adult content are given an appropriate age rating in the App Store and Google Play.
+
+## 7. Your rights
+
+Under the GDPR you have the right, among others, to access your data, correct it, delete it, restrict processing, object to it and lodge a complaint with a supervisory authority (in Poland: the President of the Personal Data Protection Office, UODO). Most of our apps do not store your data on servers, so in practice this mainly concerns e-mail correspondence – if you want us to delete it permanently, write to **arek@e-aw.pl**. You can delete the data in online apps (such as BZZT!) yourself in the app, as described in section 5; you can also write to us – because we do not know your identity, include the nickname you use in the game. For data processed by Google AdMob, use the Google tools described in section 4.
+
+## 8. Changes to this policy
+
+We may update this document when the way the apps work or the law changes. The current version is always available at this address, and the date of the last change is shown at the top of the page.
+
+## 9. Contact
+
+Arkadiusz Woiński
+E-mail: **arek@e-aw.pl**
