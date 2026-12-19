@@ -31,7 +31,7 @@ Zestaw 12 gier imprezowych i tryb MIX: *Prawda czy Wyzwanie*, *Nigdy w życiu*, 
 - **Pytania się powtarzają.** Aplikacja pomija pytania użyte w danej sesji. Gdy wykorzystacie wszystkie z danego poziomu, losowanie zaczyna się od nowa. „Resetuj historię sesji” w Ustawieniach czyści historię ręcznie.
 - **Jak działa „Zgadnij z czoła”?** Trzymaj telefon poziomo przy czole, ekranem do grupy. Po 3 sekundach zgadujesz przez minutę: ekran w dół oznacza trafienie, w górę pominięcie. Przed kolejną kartą telefon musi wrócić do pionu.
 - **Jak działa „Paranoja”?** Przeczytaj pytanie w tajemnicy, ukryj je i powiedz głośno tylko imię. Rzut monetą rozstrzyga, czy pytanie zostanie ujawnione (orzeł), czy zachowane w tajemnicy (reszka).
-- **Czy aplikacja potrzebuje internetu?** Nie, działa w 100% offline.
+- **Czy aplikacja potrzebuje internetu?** Nie, wszystkie gry działają offline. Internet służy tylko do wyświetlania reklam, dzięki którym aplikacja jest darmowa. Pokazują się wyłącznie w przerwach między grami. Zgodę na reklamy zmienisz w Ustawieniach → „Ustawienia prywatności reklam” (w UE).
 
 ### BZZT!
 

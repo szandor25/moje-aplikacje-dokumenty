@@ -31,7 +31,7 @@ Un conjunto de 12 juegos de fiesta más un modo MIX: *Verdad o reto*, *Yo nunca*
 - **Las preguntas se repiten.** La aplicación omite las preguntas ya usadas en la sesión. Cuando has agotado todas las de un nivel, el sorteo empieza de nuevo. «Restablecer historial de la sesión» en Ajustes borra el historial manualmente.
 - **¿Cómo funciona Adivina con la frente?** Sujeta el teléfono en horizontal contra la frente, con la pantalla hacia el grupo. Tras 3 segundos adivinas durante un minuto: inclina la pantalla hacia abajo para una respuesta correcta, hacia arriba para pasar. El teléfono debe volver a la vertical antes de la siguiente carta.
 - **¿Cómo funciona Paranoia?** Lee la pregunta en secreto, ocúltala y di en voz alta solo un nombre. Un lanzamiento de moneda decide si la pregunta se revela (cara) o permanece secreta (cruz).
-- **¿La aplicación necesita internet?** No, funciona 100 % sin conexión.
+- **¿La aplicación necesita internet?** No, todos los juegos funcionan sin conexión. Internet solo se usa para mostrar anuncios, gracias a los cuales la app es gratuita. Aparecen solo en las pausas entre juegos. Puedes cambiar tu consentimiento en Ajustes → «Privacidad de los anuncios» (en la UE).
 
 ### BZZT!
 

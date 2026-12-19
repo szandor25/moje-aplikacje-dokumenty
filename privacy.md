@@ -1,6 +1,6 @@
 # Polityka prywatności
 
-*Ostatnia aktualizacja: 18 grudnia 2026 r.*
+*Ostatnia aktualizacja: 19 grudnia 2026 r.*
 
 *English version: [Privacy Policy](privacy-en.md).*
 
@@ -21,7 +21,7 @@ Kontakt w sprawach prywatności: **arek@e-aw.pl**
 
 | Aplikacja | Platformy | Reklamy | Dane wysyłane poza urządzenie |
 |---|---|---|---|
-| **Imprezowy pakiet** (w innych językach: Party Pack) | iOS, Android | Nie | Brak – aplikacja działa w 100% offline |
+| **Imprezowy pakiet** (w innych językach: Party Pack) | iOS, Android | Tak – Google AdMob | Dane techniczne dla reklam (pkt 4); sama aplikacja nie wysyła nam żadnych danych |
 | **BZZT!** | iOS, Android | Nie | Nick i avatar, anonimowy identyfikator urządzenia, wyniki gier i wyzwań – na serwer gry (pkt 5) |
 
 <!--
@@ -44,10 +44,11 @@ Niektóre aplikacje zapisują lokalnie, w pamięci telefonu lub tabletu, informa
 
 **Dotyczy wyłącznie aplikacji, które w tabeli w punkcie 2 mają oznaczenie „Reklamy: Tak”.**
 
-Aby takie aplikacje mogły być udostępniane bezpłatnie, korzystamy z sieci reklamowej **Google AdMob** (Google Ireland Limited / Google LLC). AdMob może automatycznie zbierać dane techniczne, np. model urządzenia, wersję systemu operacyjnego, przybliżoną lokalizację na podstawie adresu IP oraz identyfikator reklamowy (IDFA na iOS, Advertising ID na Androidzie), w celu wyświetlania, mierzenia i optymalizacji reklam.
+Aby takie aplikacje mogły być udostępniane bezpłatnie, korzystamy z sieci reklamowej **Google AdMob** (Google Ireland Limited / Google LLC). Gdy urządzenie jest połączone z internetem, AdMob automatycznie zbiera i przekazuje Google dane techniczne: adres IP (z którego wynika przybliżona lokalizacja), identyfikatory urządzenia (identyfikator reklamowy – Advertising ID na Androidzie, IDFA na iOS – oraz identyfikator zestawu aplikacji), informacje o interakcjach z aplikacją i reklamami (np. wyświetlenia i kliknięcia reklam) oraz dane diagnostyczne (np. raporty o błędach i wydajności). Dane są używane do wyświetlania, mierzenia i ulepszania reklam, statystyk oraz zapobiegania oszustwom, a w drodze do Google są szyfrowane (TLS). My nie mamy do nich dostępu jako do danych o konkretnej osobie.
 
-- **iOS:** zanim dane zostaną użyte do reklam spersonalizowanych, aplikacja wyświetli systemowe zapytanie o zgodę na śledzenie (App Tracking Transparency). Brak zgody oznacza reklamy niespersonalizowane.
-- **Europejski Obszar Gospodarczy i Wielka Brytania:** przy pierwszym uruchomieniu aplikacja poprosi o zgodę na przetwarzanie danych do celów reklamowych. Zgodę można w każdej chwili zmienić.
+- **Europejski Obszar Gospodarczy, Wielka Brytania i Szwajcaria:** przy pierwszym uruchomieniu aplikacja poprosi o zgodę na przetwarzanie danych do celów reklamowych (formularz zgody Google). Decyzję możesz w każdej chwili zmienić w ustawieniach aplikacji, w pozycji „Ustawienia prywatności reklam”.
+- **iOS:** identyfikator reklamowy (IDFA) jest dostępny tylko wtedy, gdy zgodzisz się na śledzenie w systemowym zapytaniu (App Tracking Transparency). Jeśli aplikacja o to nie pyta albo odmówisz, reklamy nie korzystają z IDFA.
+- Reklamy przeznaczone dla dorosłych mogą się pojawić tylko wtedy, gdy w aplikacji potwierdzono, że wszyscy gracze mają ukończone 18 lat. W trybie dla wszystkich wyświetlamy wyłącznie reklamy odpowiednie dla młodszych odbiorców.
 - Możesz też wyłączyć reklamy spersonalizowane w ustawieniach systemu (iOS: Ustawienia → Prywatność i ochrona → Śledzenie; Android: Ustawienia → Google → Reklamy).
 
 Więcej informacji: [Jak Google wykorzystuje dane z aplikacji partnerów](https://policies.google.com/technologies/partner-sites) oraz [Polityka prywatności Google](https://policies.google.com/privacy).
@@ -56,8 +57,8 @@ Więcej informacji: [Jak Google wykorzystuje dane z aplikacji partnerów](https:
 
 ### Imprezowy pakiet
 
-- Nie zawiera reklam, analityki ani zakupów w aplikacji.
-- Nie wymaga połączenia z internetem i **nie wysyła żadnych danych** – ani do nas, ani do firm trzecich.
+- **Zawiera reklamy Google AdMob** (baner i reklamy pełnoekranowe w przerwach między grami) – zob. punkt 4. Nie zawiera analityki ani zakupów w aplikacji.
+- Gry działają bez internetu. Gdy telefon jest online, dane techniczne do wyświetlania reklam przesyła Google AdMob (punkt 4). Sama aplikacja **nie wysyła nam żadnych danych**, a imiona graczy, odpowiedzi i wyniki nigdy nie trafiają do reklam.
 - Jest dostępna po polsku, angielsku, niemiecku, hiszpańsku, francusku i portugalsku brazylijsku. Wybrany w Ustawieniach język jest zapisywany tylko na urządzeniu. Wszystkie pytania i nagrania głosu prowadzącego są wbudowane w aplikację.
 - Imiona graczy, wyniki i ustawienia są zapisywane tylko lokalnie na urządzeniu (zob. punkt 3).
 - Aplikacja zawiera treści przeznaczone dla osób pełnoletnich (poziomy Średni, Hard, Ekstremalny). Przy pierwszym uruchomieniu pyta, czy wszyscy gracze mają ukończone 18 lat; odpowiedź jest zapisywana tylko na urządzeniu.
@@ -114,4 +115,4 @@ E-mail: **arek@e-aw.pl**
 
 ## English summary
 
-This privacy policy covers mobile apps developed by **Arkadiusz Woiński**. Our apps do not require an account and do not ask for personal data. Data such as settings or player names is stored **only on your device** and is never sent to us. **Imprezowy pakiet** works fully offline and collects no data at all (no ads, no analytics). **BZZT!** is an online party quiz: it sends the nickname and emoji avatar you choose, an anonymous device token (stored only as a hash) and game results to the developer's game server (traffic passes through Cloudflare) for multiplayer games and leaderboards; no ads, no analytics, no data sales. You can delete this data in the app: *Ustawienia → Usuń konto i dane*. Apps marked with ads in section 2 use **Google AdMob**, which may collect technical data and advertising identifiers; on iOS you will be asked for tracking permission (App Tracking Transparency). Our apps are not directed at children under 13. Contact: **arek@e-aw.pl**.
+This privacy policy covers mobile apps developed by **Arkadiusz Woiński**. Our apps do not require an account and do not ask for personal data. Data such as settings or player names is stored **only on your device** and is never sent to us. **Imprezowy pakiet** works offline and sends no data to us; it shows **Google AdMob** ads, so when the device is online AdMob collects technical data (IP address/approximate location, device and advertising identifiers, ad interactions, diagnostics) – see section 4. **BZZT!** is an online party quiz: it sends the nickname and emoji avatar you choose, an anonymous device token (stored only as a hash) and game results to the developer's game server (traffic passes through Cloudflare) for multiplayer games and leaderboards; no ads, no analytics, no data sales. You can delete this data in the app: *Ustawienia → Usuń konto i dane*. In the EEA, UK and Switzerland you are asked for consent to ad data processing and can change it in the app under *Ustawienia prywatności reklam*. Our apps are not directed at children under 13. Contact: **arek@e-aw.pl**.

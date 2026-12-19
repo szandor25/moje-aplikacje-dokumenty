@@ -31,7 +31,7 @@ Um conjunto de 12 jogos de festa mais o modo MIX: *Verdade ou desafio*, *Eu nunc
 - **As perguntas se repetem.** O aplicativo pula as perguntas já usadas na sessão. Quando você usa todas de um nível, o sorteio recomeça. "Redefinir histórico da sessão" em Configurações limpa o histórico manualmente.
 - **Como funciona o Adivinha na testa?** Segure o celular na horizontal contra a testa, com a tela virada para o grupo. Após 3 segundos, você tem um minuto para adivinhar: incline a tela para baixo para acerto, para cima para pular. O celular precisa voltar à vertical antes da próxima carta.
 - **Como funciona o Paranoia?** Leia a pergunta em segredo, esconda-a e diga em voz alta apenas um nome. Um cara ou coroa decide se a pergunta é revelada (cara) ou continua secreta (coroa).
-- **O aplicativo precisa de internet?** Não, ele funciona 100% offline.
+- **O aplicativo precisa de internet?** Não, todos os jogos funcionam offline. A internet é usada só para exibir anúncios, que deixam o app gratuito. Eles aparecem só nas pausas entre os jogos. Você pode mudar seu consentimento em Configurações → "Privacidade dos anúncios" (na UE).
 
 ### BZZT!
 

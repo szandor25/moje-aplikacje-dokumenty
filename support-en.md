@@ -31,7 +31,7 @@ A set of 12 party games plus a MIX mode: *Truth or Dare*, *Never Have I Ever*, *
 - **Questions repeat.** The app skips questions already used in the session. When you have used all of a level, the draw starts over. "Reset session history" in Settings clears the history manually.
 - **How does Forehead Guess work?** Hold the phone sideways against your forehead, screen facing the group. After 3 seconds you guess for a minute: tip the screen down for a correct answer, up to skip. The phone must return to vertical before the next card.
 - **How does Paranoia work?** Read the question in secret, hide it and say just a name aloud. A coin flip decides whether the question is revealed (heads) or stays secret (tails).
-- **Does the app need the internet?** No, it works 100% offline.
+- **Does the app need the internet?** No, all games work offline. The internet is used only to show ads, which keep the app free. They appear only in breaks between games. You can change your ad consent in Settings → "Ad privacy settings" (in the EU).
 
 ### BZZT!
 

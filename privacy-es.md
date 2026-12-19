@@ -1,6 +1,6 @@
 # Política de privacidad
 
-*Última actualización: 18 de diciembre de 2026*
+*Última actualización: 19 de diciembre de 2026*
 
 *Polska wersja: [Polityka prywatności](privacy.md). English: [Privacy Policy](privacy-en.md). The Polish text is the original; this page is its Spanish translation.*
 
@@ -21,7 +21,7 @@ Contacto para asuntos de privacidad: **arek@e-aw.pl**
 
 | Aplicación | Plataformas | Anuncios | Datos enviados fuera del dispositivo |
 |---|---|---|---|
-| **Imprezowy pakiet / Party Pack** | iOS, Android | No | Ninguno – la aplicación funciona 100 % sin conexión |
+| **Imprezowy pakiet / Party Pack** | iOS, Android | Sí – Google AdMob | Datos técnicos para los anuncios (sección 4); la propia aplicación no nos envía ningún dato |
 | **BZZT!** | iOS, Android | No | Apodo y avatar, identificador anónimo del dispositivo, resultados de partidas y retos – al servidor del juego (sección 5) |
 
 *Imprezowy pakiet* es el nombre polaco de la aplicación y *Party Pack* es su nombre en otros idiomas. Es la misma aplicación.
@@ -40,10 +40,11 @@ Algunas aplicaciones guardan en el propio teléfono o tableta la información ne
 
 **Esto se aplica únicamente a las aplicaciones marcadas con «Anuncios: Sí» en la tabla de la sección 2.**
 
-Para ofrecer esas aplicaciones de forma gratuita, utilizamos la red publicitaria **Google AdMob** (Google Ireland Limited / Google LLC). AdMob puede recopilar automáticamente datos técnicos, como el modelo del dispositivo, la versión del sistema operativo, la ubicación aproximada basada en la dirección IP y el identificador de publicidad (IDFA en iOS, ID de publicidad en Android), con el fin de mostrar, medir y optimizar los anuncios.
+Para ofrecer esas aplicaciones de forma gratuita, utilizamos la red publicitaria **Google AdMob** (Google Ireland Limited / Google LLC). Cuando el dispositivo está conectado a internet, AdMob recopila automáticamente datos técnicos y los transmite a Google: la dirección IP (de la que se deduce la ubicación aproximada), identificadores del dispositivo (el identificador de publicidad – ID de publicidad en Android, IDFA en iOS – y el identificador del conjunto de aplicaciones), información sobre las interacciones con la aplicación y con los anuncios (p. ej., impresiones y clics en los anuncios) y datos de diagnóstico (p. ej., informes de errores y de rendimiento). Los datos se utilizan para mostrar, medir y mejorar los anuncios, para estadísticas y para prevenir el fraude, y se transmiten a Google cifrados (TLS). Nosotros no tenemos acceso a ellos como datos sobre una persona concreta.
 
-- **iOS:** antes de utilizar los datos para anuncios personalizados, la aplicación muestra la solicitud del sistema para el permiso de seguimiento (App Tracking Transparency). Si lo rechazas, recibirás anuncios no personalizados.
-- **Espacio Económico Europeo y Reino Unido:** al iniciarse por primera vez, la aplicación solicita tu consentimiento para el tratamiento de datos con fines publicitarios. Puedes cambiar tu decisión en cualquier momento.
+- **Espacio Económico Europeo, Reino Unido y Suiza:** al iniciarse por primera vez, la aplicación solicita tu consentimiento para el tratamiento de datos con fines publicitarios (formulario de consentimiento de Google). Puedes cambiar tu decisión en cualquier momento en los ajustes de la aplicación, en «Privacidad de los anuncios».
+- **iOS:** el identificador de publicidad (IDFA) solo está disponible si aceptas el seguimiento en la solicitud del sistema (App Tracking Transparency). Si la aplicación no lo solicita o lo rechazas, los anuncios no utilizan el IDFA.
+- Los anuncios destinados a adultos solo pueden aparecer si en la aplicación se ha confirmado que todos los jugadores tienen al menos 18 años. En el modo para todos los públicos mostramos únicamente anuncios adecuados para un público más joven.
 - También puedes desactivar los anuncios personalizados en los ajustes del sistema (iOS: Ajustes → Privacidad y seguridad → Seguimiento; Android: Ajustes → Google → Anuncios).
 
 Más información: [Cómo utiliza Google la información de sitios o aplicaciones que usan nuestros servicios](https://policies.google.com/technologies/partner-sites) y [Política de privacidad de Google](https://policies.google.com/privacy).
@@ -52,8 +53,8 @@ Más información: [Cómo utiliza Google la información de sitios o aplicacione
 
 ### Imprezowy pakiet / Party Pack
 
-- No contiene anuncios, análisis ni compras dentro de la aplicación.
-- No necesita conexión a internet y **no envía ningún dato**, ni a nosotros ni a terceros.
+- **Contiene anuncios de Google AdMob** (un banner y anuncios a pantalla completa en las pausas entre juegos); véase la sección 4. No contiene análisis ni compras dentro de la aplicación.
+- Los juegos funcionan sin internet. Cuando el teléfono está conectado, Google AdMob transmite los datos técnicos necesarios para mostrar anuncios (sección 4). La propia aplicación **no nos envía ningún dato**, y los nombres de los jugadores, las respuestas y los resultados nunca llegan a los anuncios.
 - Está disponible en polaco, inglés, alemán, español, francés y portugués de Brasil. El idioma que elijas en Ajustes se guarda solo en tu dispositivo. Todas las preguntas y las grabaciones de voz del presentador están integradas en la aplicación.
 - Los nombres de los jugadores, los resultados y los ajustes se guardan solo localmente en el dispositivo (véase la sección 3).
 - La aplicación contiene contenido destinado a adultos (los niveles Medio, Picante y Extremo). Al iniciarse por primera vez pregunta si todos los jugadores tienen al menos 18 años; la respuesta se guarda solo en el dispositivo.

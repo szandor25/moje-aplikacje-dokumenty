@@ -31,7 +31,7 @@ Eine Sammlung von 12 Partyspielen plus ein MIX-Modus: *Wahrheit oder Pflicht*, *
 - **Fragen wiederholen sich.** Die App überspringt bereits in der Sitzung verwendete Fragen. Wenn Sie alle Fragen einer Stufe gebraucht haben, beginnt die Auslosung von vorn. „Sitzungsverlauf zurücksetzen“ in den Einstellungen löscht den Verlauf manuell.
 - **Wie funktioniert Stirnraten?** Halten Sie das Smartphone quer an die Stirn, den Bildschirm zur Gruppe gewandt. Nach 3 Sekunden raten Sie eine Minute lang: Kippen Sie den Bildschirm nach unten für eine richtige Antwort, nach oben zum Überspringen. Vor der nächsten Karte muss das Smartphone wieder senkrecht sein.
 - **Wie funktioniert Paranoia?** Lesen Sie die Frage heimlich, verbergen Sie sie und sagen Sie laut nur einen Namen. Ein Münzwurf entscheidet, ob die Frage enthüllt wird (Kopf) oder geheim bleibt (Zahl).
-- **Braucht die App Internet?** Nein, sie funktioniert zu 100 % offline.
+- **Braucht die App Internet?** Nein, alle Spiele funktionieren offline. Internet wird nur für die Werbung genutzt, dank der die App kostenlos ist. Sie erscheint nur in Pausen zwischen den Spielen. Ihre Einwilligung zur Werbung ändern Sie unter Einstellungen → „Datenschutz-Einstellungen für Werbung“ (in der EU).
 
 ### BZZT!
 

@@ -31,7 +31,7 @@ Un ensemble de 12 jeux de soirée plus un mode MIX : *Action ou vérité*, *Je n
 - **Les questions se répètent.** L'application ignore les questions déjà posées pendant la session. Lorsque vous avez épuisé tout un niveau, le tirage recommence. « Réinitialiser l'historique » dans les Réglages efface l'historique manuellement.
 - **Comment fonctionne Devine sur le front ?** Tenez le téléphone à l'horizontale contre votre front, l'écran tourné vers le groupe. Après 3 secondes, vous devinez pendant une minute : inclinez l'écran vers le bas pour une bonne réponse, vers le haut pour passer. Le téléphone doit revenir à la verticale avant la carte suivante.
 - **Comment fonctionne Paranoïa ?** Lisez la question en secret, cachez-la et dites seulement un prénom à voix haute. Un lancer de pièce décide si la question est révélée (pile) ou reste secrète (face).
-- **L'application a-t-elle besoin d'Internet ?** Non, elle fonctionne 100 % hors ligne.
+- **L'application a-t-elle besoin d'Internet ?** Non, tous les jeux fonctionnent hors ligne. Internet sert uniquement à afficher les publicités qui rendent l'appli gratuite. Elles apparaissent seulement entre deux jeux. Vous pouvez modifier votre consentement dans Réglages → « Confidentialité des annonces » (dans l'UE).
 
 ### BZZT!
 

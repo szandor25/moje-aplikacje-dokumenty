@@ -1,6 +1,6 @@
 # Privacy Policy
 
-*Last updated: December 18, 2026*
+*Last updated: December 19, 2026*
 
 *Polska wersja: [Polityka prywatności](privacy.md). The Polish text is the original; this page is its English translation, and it is also the version linked from the apps in German, Spanish, French and Brazilian Portuguese.*
 
@@ -21,7 +21,7 @@ Contact for privacy matters: **arek@e-aw.pl**
 
 | App | Platforms | Ads | Data sent off the device |
 |---|---|---|---|
-| **Imprezowy pakiet / Party Pack** | iOS, Android | No | None – the app works 100% offline |
+| **Imprezowy pakiet / Party Pack** | iOS, Android | Yes – Google AdMob | Technical data for ads (section 4); the app itself sends no data to us |
 | **BZZT!** | iOS, Android | No | Nickname and avatar, anonymous device identifier, game and challenge results – to the game server (section 5) |
 
 *Imprezowy pakiet* is the Polish name of the app and *Party Pack* is its name in other languages. It is the same app.
@@ -40,10 +40,11 @@ Some apps save information needed to work on the phone or tablet itself – for 
 
 **This applies only to apps marked "Ads: Yes" in the table in section 2.**
 
-To offer such apps free of charge, we use the **Google AdMob** advertising network (Google Ireland Limited / Google LLC). AdMob may automatically collect technical data, such as the device model, operating system version, approximate location based on the IP address and the advertising identifier (IDFA on iOS, Advertising ID on Android), in order to show, measure and optimise ads.
+To offer such apps free of charge, we use the **Google AdMob** advertising network (Google Ireland Limited / Google LLC). When the device is connected to the internet, AdMob automatically collects technical data and sends it to Google: the IP address (from which an approximate location can be derived), device identifiers (the advertising identifier – Advertising ID on Android, IDFA on iOS – and the app set ID), information about interactions with the app and with ads (e.g. ad impressions and clicks) and diagnostic data (e.g. crash and performance reports). The data is used to show, measure and improve ads, for statistics and to prevent fraud, and it is encrypted (TLS) on its way to Google. We have no access to it as data about a specific person.
 
-- **iOS:** before data is used for personalised ads, the app shows the system request for tracking permission (App Tracking Transparency). If you decline, you get non-personalised ads.
-- **European Economic Area and United Kingdom:** the app asks for your consent to process data for advertising when it is first launched. You can change your choice at any time.
+- **European Economic Area, United Kingdom and Switzerland:** the app asks for your consent to process data for advertising when it is first launched (Google consent form). You can change your choice at any time in the app's settings, under "Ad privacy settings".
+- **iOS:** the advertising identifier (IDFA) is available only if you allow tracking in the system request (App Tracking Transparency). If the app does not ask for this or you decline, ads do not use the IDFA.
+- Ads intended for adults can appear only if it has been confirmed in the app that all players are at least 18 years old. In Family mode we show only ads suitable for younger audiences.
 - You can also turn off personalised ads in your system settings (iOS: Settings → Privacy & Security → Tracking; Android: Settings → Google → Ads).
 
 More information: [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites) and [Google Privacy Policy](https://policies.google.com/privacy).
@@ -52,8 +53,8 @@ More information: [How Google uses information from sites or apps that use our s
 
 ### Imprezowy pakiet / Party Pack
 
-- Contains no ads, no analytics and no in-app purchases.
-- Needs no internet connection and **sends no data at all** – neither to us nor to third parties.
+- **Contains Google AdMob ads** (a banner and full-screen ads in the breaks between games) – see section 4. It contains no analytics and no in-app purchases.
+- The games work without the internet. When the phone is online, Google AdMob sends the technical data needed to show ads (section 4). The app itself **sends no data to us**, and player names, answers and results never end up in ads.
 - It is available in Polish, English, German, Spanish, French and Brazilian Portuguese. The language you choose in Settings is saved only on your device. All questions and the host's voice recordings are built into the app.
 - Player names, results and settings are saved only locally on the device (see section 3).
 - The app contains content intended for adults (the Medium, Hard and Extreme levels). On first launch it asks whether all players are at least 18 years old; the answer is saved only on the device.
