@@ -1,6 +1,6 @@
 # Politique de confidentialité
 
-*Dernière mise à jour : 19 décembre 2026*
+*Dernière mise à jour : 20 décembre 2026*
 
 *Polska wersja: [Polityka prywatności](privacy.md). English: [Privacy Policy](privacy-en.md). The Polish text is the original; this page is its French translation.*
 
@@ -23,6 +23,7 @@ Contact pour les questions de confidentialité : **arek@e-aw.pl**
 |---|---|---|---|
 | **Imprezowy pakiet / Party Pack** | iOS, Android | Oui – Google AdMob | Données techniques pour les publicités (section 4) ; l'application elle-même ne nous envoie aucune donnée |
 | **BZZT!** | iOS, Android | Non | Pseudo et avatar, identifiant d'appareil anonyme, résultats des parties et des défis – vers le serveur de jeu (section 5) |
+| **Sortownia** | iOS, Android | Oui – Google AdMob | Données techniques pour les publicités (section 4) ; l'application elle-même ne nous envoie aucune donnée |
 
 *Imprezowy pakiet* est le nom polonais de l'application et *Party Pack* son nom dans les autres langues. Il s'agit de la même application.
 
@@ -89,6 +90,13 @@ Un quiz festif pour plusieurs personnes autour d'une même table (chacun joue su
 - Vous pouvez les supprimer à tout moment dans l'application : **Réglages → Supprimer le compte et les données**. Les résultats des défis, la série et les places au classement disparaissent du serveur, et le pseudo et l'avatar disparaissent du téléphone.
 - Les résultats des parties multijoueurs sont partagés par tous les joueurs du salon ; après la suppression de votre compte, ils y subsistent donc sans pseudo et sans aucun lien avec votre téléphone.
 - Base juridique : la fourniture du service de jeu que vous demandez (art. 6, paragraphe 1, point b), du RGPD) et notre intérêt légitime à assurer la sécurité du serveur (art. 6, paragraphe 1, point f), du RGPD).
+
+### Sortownia
+
+- Un jeu de réflexion qui consiste à trier des potions colorées dans des éprouvettes. Il fonctionne sans Internet.
+- **Contient des publicités Google AdMob** – voir la section 4 : des publicités avec récompense, que vous regardez uniquement si vous le choisissez (par exemple des annulations supplémentaires, un tube supplémentaire, un indice ou passer un niveau), et des publicités plein écran tous les quelques niveaux. Les publicités sont limitées à des contenus adaptés à un large public (catégorie PG). Ne contient ni outils d'analyse, ni achats intégrés.
+- L'application elle-même **ne nous envoie aucune donnée**. La progression (niveaux débloqués et passés, meilleurs résultats) et les réglages (son, musique, symboles de couleur, langue) sont enregistrés uniquement en local sur l'appareil (voir la section 3) et sont supprimés lors de la désinstallation du jeu.
+- Elle est disponible en polonais, anglais, allemand, français, espagnol, italien, portugais et russe. Dans les langues pour lesquelles cette politique n'existe pas, l'application ouvre la version anglaise.
 
 ## 6. Enfants
 

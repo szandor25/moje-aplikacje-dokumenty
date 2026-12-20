@@ -20,6 +20,7 @@ Te same adresy podaje się dla wszystkich aplikacji – każda aplikacja jest wy
 
 - **Imprezowy pakiet** – iOS (`Arkadiusz-Woinski.Imprezowy-pakiet`), Android (`pl.arkadiuszwoinski.imprezowy_pakiet`)
 - **BZZT!** – iOS (`Arkadiusz-Woinski.BZZT-`), Android (`pl.arkadiuszwoinski.bzzt`); gra online, w aplikacji linki do obu stron są w Ustawieniach
+- **Sortownia** – iOS (`Arkadiusz-Woinski.Sortownia`), Android (`pl.arkadiuszwoinski.sortownia`); gra logiczna z reklamami AdMob, w 8 językach; linki do obu stron są w Ustawieniach (po włosku i rosyjsku aplikacja otwiera wersje angielskie)
 
 ## Dodawanie nowej aplikacji
 

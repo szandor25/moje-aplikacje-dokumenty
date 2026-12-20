@@ -1,6 +1,6 @@
 # Polityka prywatności
 
-*Ostatnia aktualizacja: 19 grudnia 2026 r.*
+*Ostatnia aktualizacja: 20 grudnia 2026 r.*
 
 *English version: [Privacy Policy](privacy-en.md).*
 
@@ -23,6 +23,7 @@ Kontakt w sprawach prywatności: **arek@e-aw.pl**
 |---|---|---|---|
 | **Imprezowy pakiet** (w innych językach: Party Pack) | iOS, Android | Tak – Google AdMob | Dane techniczne dla reklam (pkt 4); sama aplikacja nie wysyła nam żadnych danych |
 | **BZZT!** | iOS, Android | Nie | Nick i avatar, anonimowy identyfikator urządzenia, wyniki gier i wyzwań – na serwer gry (pkt 5) |
+| **Sortownia** | iOS, Android | Tak – Google AdMob | Dane techniczne dla reklam (pkt 4); sama aplikacja nie wysyła nam żadnych danych |
 
 <!--
 Dodając nową aplikację, dopisz wiersz do tabeli i – jeśli trzeba – sekcję w punkcie 5.
@@ -94,6 +95,13 @@ Teleturniej imprezowy dla kilku osób przy jednym stole (każdy gra na swoim tel
 - Wyniki rozegranych gier wieloosobowych są wspólne dla wszystkich graczy pokoju, dlatego po usunięciu konta zostają w nich bez nicku i bez powiązania z Twoim telefonem.
 - Podstawa prawna: świadczenie usługi gry, o którą prosisz (art. 6 ust. 1 lit. b RODO), oraz prawnie uzasadniony interes w zapewnieniu bezpieczeństwa serwera (art. 6 ust. 1 lit. f RODO).
 
+### Sortownia
+
+- Gra logiczna: sortowanie kolorowych mikstur w probówkach. Działa bez internetu.
+- **Zawiera reklamy Google AdMob** – zob. punkt 4: reklamy z nagrodą, które oglądasz tylko wtedy, gdy sam wybierzesz (np. dodatkowe cofnięcia, probówka, podpowiedź, pominięcie poziomu), oraz reklamy pełnoekranowe co kilka poziomów. Reklamy są ograniczone do treści odpowiednich dla szerokiego grona odbiorców (kategoria PG). Nie zawiera analityki ani zakupów w aplikacji.
+- Sama aplikacja **nie wysyła nam żadnych danych**. Postęp (odblokowane i pominięte poziomy, najlepsze wyniki) oraz ustawienia (dźwięk, muzyka, symbole kolorów, język) są zapisywane tylko lokalnie na urządzeniu (zob. punkt 3) i znikają po odinstalowaniu gry.
+- Jest dostępna po polsku, angielsku, niemiecku, francusku, hiszpańsku, włosku, portugalsku i rosyjsku. W językach, w których nie ma tej polityki, aplikacja otwiera wersję angielską.
+
 ## 6. Dzieci
 
 Nasze aplikacje nie są skierowane do dzieci poniżej 13. roku życia i świadomie nie zbieramy danych osób w tym wieku. Aplikacje z treściami dla dorosłych są odpowiednio oznaczone kategorią wiekową w App Store i Google Play.
@@ -115,4 +123,4 @@ E-mail: **arek@e-aw.pl**
 
 ## English summary
 
-This privacy policy covers mobile apps developed by **Arkadiusz Woiński**. Our apps do not require an account and do not ask for personal data. Data such as settings or player names is stored **only on your device** and is never sent to us. **Imprezowy pakiet** works offline and sends no data to us; it shows **Google AdMob** ads, so when the device is online AdMob collects technical data (IP address/approximate location, device and advertising identifiers, ad interactions, diagnostics) – see section 4. **BZZT!** is an online party quiz: it sends the nickname and emoji avatar you choose, an anonymous device token (stored only as a hash) and game results to the developer's game server (traffic passes through Cloudflare) for multiplayer games and leaderboards; no ads, no analytics, no data sales. You can delete this data in the app: *Ustawienia → Usuń konto i dane*. In the EEA, UK and Switzerland you are asked for consent to ad data processing and can change it in the app under *Ustawienia prywatności reklam*. Our apps are not directed at children under 13. Contact: **arek@e-aw.pl**.
+This privacy policy covers mobile apps developed by **Arkadiusz Woiński**. Our apps do not require an account and do not ask for personal data. Data such as settings or player names is stored **only on your device** and is never sent to us. **Imprezowy pakiet** works offline and sends no data to us; it shows **Google AdMob** ads, so when the device is online AdMob collects technical data (IP address/approximate location, device and advertising identifiers, ad interactions, diagnostics) – see section 4. **Sortownia** is an offline liquid-sort puzzle game with **Google AdMob** ads (rewarded ads you choose to watch and occasional full-screen ads between levels, limited to PG content); progress and settings stay on the device and the app sends no data to us. **BZZT!** is an online party quiz: it sends the nickname and emoji avatar you choose, an anonymous device token (stored only as a hash) and game results to the developer's game server (traffic passes through Cloudflare) for multiplayer games and leaderboards; no ads, no analytics, no data sales. You can delete this data in the app: *Ustawienia → Usuń konto i dane*. In the EEA, UK and Switzerland you are asked for consent to ad data processing and can change it in the app under *Ustawienia prywatności reklam*. Our apps are not directed at children under 13. Contact: **arek@e-aw.pl**.

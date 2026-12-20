@@ -1,6 +1,6 @@
 # Política de privacidad
 
-*Última actualización: 19 de diciembre de 2026*
+*Última actualización: 20 de diciembre de 2026*
 
 *Polska wersja: [Polityka prywatności](privacy.md). English: [Privacy Policy](privacy-en.md). The Polish text is the original; this page is its Spanish translation.*
 
@@ -23,6 +23,7 @@ Contacto para asuntos de privacidad: **arek@e-aw.pl**
 |---|---|---|---|
 | **Imprezowy pakiet / Party Pack** | iOS, Android | Sí – Google AdMob | Datos técnicos para los anuncios (sección 4); la propia aplicación no nos envía ningún dato |
 | **BZZT!** | iOS, Android | No | Apodo y avatar, identificador anónimo del dispositivo, resultados de partidas y retos – al servidor del juego (sección 5) |
+| **Sortownia** | iOS, Android | Sí – Google AdMob | Datos técnicos para los anuncios (sección 4); la propia aplicación no nos envía ningún dato |
 
 *Imprezowy pakiet* es el nombre polaco de la aplicación y *Party Pack* es su nombre en otros idiomas. Es la misma aplicación.
 
@@ -89,6 +90,13 @@ Un concurso de preguntas para fiestas, para varias personas en una misma mesa (c
 - Puedes eliminarlos en cualquier momento en la aplicación: **Ajustes → Eliminar cuenta y datos**. Los resultados de los retos, la racha y los puestos en las clasificaciones desaparecen del servidor, y el apodo y el avatar desaparecen del teléfono.
 - Los resultados de las partidas multijugador son compartidos por todos los jugadores de la sala, por lo que, tras eliminar tu cuenta, permanecen en ellas sin apodo y sin ningún vínculo con tu teléfono.
 - Base jurídica: la prestación del servicio de juego que solicitas (art. 6.1.b del RGPD) y nuestro interés legítimo en mantener la seguridad del servidor (art. 6.1.f del RGPD).
+
+### Sortownia
+
+- Un juego de lógica en el que ordenas pociones de colores en tubos de ensayo. Funciona sin internet.
+- **Contiene anuncios de Google AdMob**; véase la sección 4: anuncios con recompensa que ves solo si tú lo eliges (por ejemplo, deshacer más jugadas, un tubo adicional, una pista o saltar un nivel) y anuncios a pantalla completa cada pocos niveles. Los anuncios se limitan a contenido apto para un público general (clasificación PG). No contiene análisis ni compras dentro de la aplicación.
+- La propia aplicación **no nos envía ningún dato**. El progreso (niveles desbloqueados y saltados, mejores resultados) y los ajustes (sonido, música, símbolos de color, idioma) se guardan solo localmente en el dispositivo (véase la sección 3) y se eliminan al desinstalar el juego.
+- Está disponible en polaco, inglés, alemán, francés, español, italiano, portugués y ruso. En los idiomas en los que no existe esta política, la aplicación abre la versión en inglés.
 
 ## 6. Menores
 

@@ -50,6 +50,22 @@ Un quiz festif : plusieurs personnes jouent à la même table, chacune sur son p
 - **Quelqu'un a un pseudo offensant.** Appuyez sur ce joueur dans le salon ou dans le classement et choisissez « Signaler le pseudo » – nous vérifierons le signalement et modifierons le pseudo. Vous pouvez aussi écrire à **arek@e-aw.pl**.
 - **Comment bloquer un joueur ?** Appuyez sur lui dans le salon ou dans le classement et choisissez « Bloquer le joueur ». Vous le verrez comme « Joueur bloqué ». Vous pouvez le débloquer dans Réglages → « Joueurs bloqués ».
 
+### Sortownia
+
+Un jeu de réflexion : transvasez des potions colorées pour qu'il ne reste qu'une seule couleur dans chaque tube. Les niveaux sont infinis, et tous les 50 niveaux commence un nouveau chapitre avec de nouvelles difficultés. Le jeu est disponible en polonais, anglais, allemand, français, espagnol, italien, portugais et russe.
+
+**Questions fréquentes**
+
+- **Comment jouer ?** Touchez le tube à verser, puis le tube de destination. Vous pouvez verser sur un liquide de la même couleur ou dans un tube vide, s'il reste de la place.
+- **Tous les niveaux sont-ils faisables ?** Oui – chaque disposition est vérifiée par ordinateur avant d'arriver dans le jeu.
+- **Je suis bloqué. Que faire ?** Chaque niveau vous donne 5 annulations, 1 tube supplémentaire et 3 indices ; vous pouvez en obtenir davantage en regardant une publicité. Quand la position actuelle ne peut plus être gagnée, le jeu affiche « Impasse ! » et un bouton qui ramène à la dernière position encore gagnable. Vous pouvez aussi recommencer le niveau (flèche en haut à droite).
+- **Je n'arrive pas à finir un niveau.** Si vous êtes bloqué sur votre niveau le plus avancé ou le recommencez plusieurs fois, « Passer le niveau » apparaît (en échange d'une publicité). Vous pouvez revenir à un niveau passé depuis la liste des niveaux.
+- **Que signifient les couches avec un « ? » ?** À partir du chapitre II, certaines couches sont cachées. Elles se révèlent lorsqu'elles arrivent en haut du tube.
+- **J'ai du mal à distinguer les couleurs.** Activez « Symboles de couleur » dans les Réglages (l'engrenage de l'écran d'accueil) – chaque couleur reçoit son propre symbole.
+- **Comment changer la langue, le son ou la musique ?** Écran d'accueil → engrenage → Réglages.
+- **Le jeu a-t-il besoin d'Internet ?** Non. Internet sert uniquement à afficher les publicités qui rendent le jeu gratuit. Vous pouvez modifier votre consentement dans les Réglages → « Confidentialité des annonces » (dans l'UE).
+- **Ma progression sera-t-elle transférée sur un nouveau téléphone ?** Non. La progression est enregistrée uniquement sur l'appareil et supprimée lors de la désinstallation du jeu.
+
 ---
 
 Politique de confidentialité : [privacy-fr.md](privacy-fr.md)

@@ -50,6 +50,22 @@ Un concurso de preguntas para fiestas: varias personas juegan en una misma mesa,
 - **Alguien tiene un apodo ofensivo.** Pulsa sobre ese jugador en la sala o en la clasificación y elige «Denunciar apodo»: revisaremos la denuncia y cambiaremos el apodo. También puedes escribir a **arek@e-aw.pl**.
 - **¿Cómo bloqueo a un jugador?** Pulsa sobre él en la sala o en la clasificación y elige «Bloquear jugador». Lo verás como «Jugador bloqueado». Puedes desbloquearlo en Ajustes → «Jugadores bloqueados».
 
+### Sortownia
+
+Un juego de lógica: trasvasa pociones de colores para que en cada tubo quede un solo color. Hay niveles infinitos y cada 50 niveles empieza un nuevo capítulo con nuevas dificultades. El juego está disponible en polaco, inglés, alemán, francés, español, italiano, portugués y ruso.
+
+**Preguntas frecuentes**
+
+- **¿Cómo se juega?** Toca el tubo del que quieres verter y después el tubo de destino. Puedes verter sobre líquido del mismo color o en un tubo vacío, siempre que haya sitio.
+- **¿Se pueden completar todos los niveles?** Sí: un ordenador comprueba cada disposición antes de incluirla en el juego.
+- **Estoy atascado. ¿Y ahora?** En cada nivel tienes 5 deshacer, 1 tubo adicional y 3 pistas; puedes conseguir más viendo un anuncio. Cuando desde la posición actual ya no se puede ganar, el juego muestra «¡Sin salida!» y un botón que vuelve a la última posición desde la que todavía se puede ganar. También puedes reiniciar el nivel (flecha en la esquina superior derecha).
+- **No consigo superar un nivel.** Si te atascas en tu nivel más avanzado o lo reinicias varias veces, aparece «Saltar nivel» (a cambio de ver un anuncio). Puedes volver a un nivel saltado desde la lista de niveles.
+- **¿Qué significan las capas con «?»?** A partir del capítulo II algunas capas están ocultas. Se revelan cuando llegan a la parte superior del tubo.
+- **Me cuesta distinguir los colores.** Activa «Símbolos de color» en Ajustes (el engranaje de la pantalla de inicio): cada color tendrá su propio símbolo.
+- **¿Cómo cambio el idioma, el sonido o la música?** Pantalla de inicio → engranaje → Ajustes.
+- **¿El juego necesita internet?** No. Internet solo se usa para mostrar anuncios, gracias a los cuales el juego es gratuito. Puedes cambiar tu consentimiento en Ajustes → «Privacidad de los anuncios» (en la UE).
+- **¿Mi progreso pasará a un teléfono nuevo?** No. El progreso se guarda solo en el dispositivo y se elimina al desinstalar el juego.
+
 ---
 
 Política de privacidad: [privacy-es.md](privacy-es.md)

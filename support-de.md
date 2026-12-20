@@ -50,6 +50,22 @@ Eine Party-Quizshow: Mehrere Personen spielen an einem Tisch, jede auf ihrem eig
 - **Jemand hat einen anstößigen Spitznamen.** Tippen Sie den Spieler im Raum oder in der Bestenliste an und wählen Sie „Spitznamen melden“ – wir prüfen die Meldung und ändern den Spitznamen. Sie können auch an **arek@e-aw.pl** schreiben.
 - **Wie blockiere ich einen Spieler?** Tippen Sie ihn im Raum oder in der Bestenliste an und wählen Sie „Spieler blockieren“. Sie sehen ihn dann als „Blockierter Spieler“. In den Einstellungen → „Blockierte Spieler“ können Sie die Blockierung aufheben.
 
+### Sortownia
+
+Ein Denkspiel: Füllen Sie bunte Tränke so um, dass in jedem Röhrchen nur noch eine Farbe ist. Es gibt unendlich viele Level, und alle 50 Level beginnt ein neues Kapitel mit neuen Schwierigkeiten. Das Spiel ist auf Polnisch, Englisch, Deutsch, Französisch, Spanisch, Italienisch, Portugiesisch und Russisch verfügbar.
+
+**Häufig gestellte Fragen**
+
+- **Wie spielt man?** Tippen Sie auf das Röhrchen, aus dem Sie gießen möchten, und dann auf das Ziel. Gießen können Sie auf Flüssigkeit derselben Farbe oder in ein leeres Röhrchen, sofern Platz ist.
+- **Ist jedes Level lösbar?** Ja – jede Anordnung wird vom Computer geprüft, bevor sie ins Spiel kommt.
+- **Ich komme nicht weiter. Was nun?** Pro Level haben Sie 5 Züge zum Zurücknehmen, 1 zusätzliches Röhrchen und 3 Tipps; mehr erhalten Sie, wenn Sie sich eine Werbung ansehen. Wenn die aktuelle Stellung nicht mehr lösbar ist, zeigt das Spiel „Sackgasse!“ und eine Schaltfläche, die zur letzten lösbaren Stellung zurückführt. Sie können das Level auch neu starten (Pfeil oben rechts).
+- **Ich schaffe ein Level nicht.** Wenn Sie im höchsten freigeschalteten Level feststecken oder es mehrmals neu starten, erscheint „Level überspringen“ (gegen das Ansehen einer Werbung). Zu einem übersprungenen Level kehren Sie über die Levelliste zurück.
+- **Was bedeuten die Schichten mit „?“?** Ab Kapitel II sind manche Schichten verdeckt. Sie werden sichtbar, sobald sie oben im Röhrchen liegen.
+- **Ich kann Farben schlecht unterscheiden.** Schalten Sie in den Einstellungen (Zahnrad auf dem Startbildschirm) „Farbsymbole“ ein – jede Farbe erhält ein eigenes Zeichen.
+- **Wie ändere ich Sprache, Ton oder Musik?** Startbildschirm → Zahnrad → Einstellungen.
+- **Braucht das Spiel Internet?** Nein. Das Internet wird nur für die Werbung genutzt, durch die das Spiel kostenlos ist. Ihre Einwilligung zur Werbung ändern Sie in den Einstellungen unter „Datenschutz-Einstellungen für Werbung“ (in der EU).
+- **Wird mein Fortschritt auf ein neues Smartphone übertragen?** Nein. Der Fortschritt wird nur auf dem Gerät gespeichert und beim Deinstallieren des Spiels gelöscht.
+
 ---
 
 Datenschutzerklärung: [privacy-de.md](privacy-de.md)

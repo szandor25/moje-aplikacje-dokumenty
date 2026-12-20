@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-*Stand: 19. Dezember 2026*
+*Stand: 20. Dezember 2026*
 
 *Polska wersja: [Polityka prywatności](privacy.md). English: [Privacy Policy](privacy-en.md). The Polish text is the original; this page is its German translation.*
 
@@ -23,6 +23,7 @@ Kontakt in Datenschutzfragen: **arek@e-aw.pl**
 |---|---|---|---|
 | **Imprezowy pakiet / Party Pack** | iOS, Android | Ja – Google AdMob | Technische Daten für Werbung (Abschnitt 4); die App selbst sendet keine Daten an uns |
 | **BZZT!** | iOS, Android | Nein | Spitzname und Avatar, anonyme Geräte-Kennung, Spiel- und Challenge-Ergebnisse – an den Spielserver (Abschnitt 5) |
+| **Sortownia** | iOS, Android | Ja – Google AdMob | Technische Daten für Werbung (Abschnitt 4); die App selbst sendet keine Daten an uns |
 
 *Imprezowy pakiet* ist der polnische Name der App, *Party Pack* ihr Name in den anderen Sprachen. Es handelt sich um dieselbe App.
 
@@ -89,6 +90,13 @@ Eine Party-Quizshow für mehrere Personen an einem Tisch (jeder spielt auf seine
 - Sie können sie jederzeit in der App löschen: **Einstellungen → Konto und Daten löschen**. Challenge-Ergebnisse, die Serie und die Bestenlisten-Plätze verschwinden vom Server, Spitzname und Avatar vom Smartphone.
 - Die Ergebnisse von Mehrspieler-Partien gehören allen Spielern im Raum; nach dem Löschen Ihres Kontos bleiben sie dort daher ohne Spitznamen und ohne jede Verbindung zu Ihrem Smartphone erhalten.
 - Rechtsgrundlage: Erbringung des von Ihnen gewünschten Spieldienstes (Art. 6 Abs. 1 lit. b DSGVO) und unser berechtigtes Interesse an der Sicherheit des Servers (Art. 6 Abs. 1 lit. f DSGVO).
+
+### Sortownia
+
+- Ein Denkspiel, in dem bunte Tränke in Reagenzgläsern sortiert werden. Es funktioniert ohne Internet.
+- **Enthält Werbung von Google AdMob** – siehe Abschnitt 4: Werbung mit Belohnung, die Sie nur ansehen, wenn Sie es selbst wählen (z. B. zusätzliche Rückgängig-Schritte, ein zusätzliches Röhrchen, ein Tipp oder das Überspringen eines Levels), sowie Vollbildanzeigen alle paar Level. Die Werbung ist auf Inhalte beschränkt, die für ein breites Publikum geeignet sind (Kategorie PG). Enthält keine Analyse-Tools und keine In-App-Käufe.
+- Die App selbst **sendet keine Daten an uns**. Der Fortschritt (freigeschaltete und übersprungene Level, beste Ergebnisse) und die Einstellungen (Ton, Musik, Farbsymbole, Sprache) werden nur lokal auf dem Gerät gespeichert (siehe Abschnitt 3) und beim Deinstallieren des Spiels gelöscht.
+- Die App ist auf Polnisch, Englisch, Deutsch, Französisch, Spanisch, Italienisch, Portugiesisch und Russisch verfügbar. In Sprachen, in denen diese Erklärung nicht vorliegt, öffnet die App die englische Fassung.
 
 ## 6. Kinder
 

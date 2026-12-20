@@ -1,6 +1,6 @@
 # Privacy Policy
 
-*Last updated: December 19, 2026*
+*Last updated: December 20, 2026*
 
 *Polska wersja: [Polityka prywatności](privacy.md). The Polish text is the original; this page is its English translation, and it is also the version linked from the apps in German, Spanish, French and Brazilian Portuguese.*
 
@@ -23,6 +23,7 @@ Contact for privacy matters: **arek@e-aw.pl**
 |---|---|---|---|
 | **Imprezowy pakiet / Party Pack** | iOS, Android | Yes – Google AdMob | Technical data for ads (section 4); the app itself sends no data to us |
 | **BZZT!** | iOS, Android | No | Nickname and avatar, anonymous device identifier, game and challenge results – to the game server (section 5) |
+| **Sortownia** | iOS, Android | Yes – Google AdMob | Technical data for ads (section 4); the app itself sends no data to us |
 
 *Imprezowy pakiet* is the Polish name of the app and *Party Pack* is its name in other languages. It is the same app.
 
@@ -89,6 +90,13 @@ A party quiz show for several people at one table (everyone plays on their own p
 - You can delete them at any time in the app: **Settings → Delete account and data**. Challenge results, the streak and leaderboard places disappear from the server, and the nickname and avatar disappear from the phone.
 - The results of multiplayer games are shared by all players in the room, so after you delete your account they remain in them without a nickname and without any link to your phone.
 - Legal basis: providing the game service you ask for (Art. 6(1)(b) GDPR) and our legitimate interest in keeping the server secure (Art. 6(1)(f) GDPR).
+
+### Sortownia
+
+- A puzzle game about sorting colored potions in test tubes. It works without the internet.
+- **Contains Google AdMob ads** – see section 4: rewarded ads that you watch only when you choose to (for example extra undos, an extra tube, a hint or skipping a level), and full-screen ads every few levels. Ads are limited to content suitable for a general audience (PG rating). It contains no analytics and no in-app purchases.
+- The app itself **sends no data to us**. Progress (unlocked and skipped levels, best results) and settings (sound, music, color symbols, language) are saved only locally on the device (see section 3) and are removed when you uninstall the game.
+- It is available in Polish, English, German, French, Spanish, Italian, Portuguese and Russian. In languages for which this policy is not available, the app opens the English version.
 
 ## 6. Children
 

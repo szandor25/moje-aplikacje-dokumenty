@@ -50,6 +50,22 @@ Um quiz show de festa: várias pessoas jogam à mesma mesa, cada uma no próprio
 - **Alguém tem um apelido ofensivo.** Toque nesse jogador na sala ou no ranking e escolha "Denunciar apelido" – verificaremos a denúncia e trocaremos o apelido. Você também pode escrever para **arek@e-aw.pl**.
 - **Como bloqueio um jogador?** Toque nele na sala ou no ranking e escolha "Bloquear jogador". Você o verá como "Jogador bloqueado". Para desbloquear, vá em Configurações → "Jogadores bloqueados".
 
+### Sortownia
+
+Um jogo de lógica: transfira poções coloridas para que cada tubo fique com uma só cor. Os níveis são infinitos e, a cada 50 níveis, começa um novo capítulo com novos desafios. O jogo está disponível em polonês, inglês, alemão, francês, espanhol, italiano, português e russo.
+
+**Perguntas frequentes**
+
+- **Como se joga?** Toque no tubo de onde quer despejar e depois no tubo de destino. Você pode despejar sobre líquido da mesma cor ou em um tubo vazio, se houver espaço.
+- **Todos os níveis podem ser concluídos?** Sim – cada arranjo é verificado por computador antes de entrar no jogo.
+- **Travei. E agora?** Em cada nível você tem 5 desfazer, 1 tubo extra e 3 dicas; pode ganhar mais assistindo a um anúncio. Quando a posição atual não pode mais ser vencida, o jogo mostra "Beco sem saída!" e um botão que volta à última posição da qual ainda é possível vencer. Você também pode recomeçar o nível (seta no canto superior direito).
+- **Não consigo passar de um nível.** Se você travar no seu nível mais avançado ou recomeçá-lo algumas vezes, aparece "Pular nível" (em troca de assistir a um anúncio). Você pode voltar a um nível pulado pela lista de níveis.
+- **O que significam as camadas com "?"?** A partir do capítulo II, algumas camadas ficam ocultas. Elas se revelam quando chegam ao topo do tubo.
+- **Tenho dificuldade em distinguir as cores.** Ative "Símbolos de cor" em Configurações (a engrenagem na tela inicial) – cada cor ganha um símbolo próprio.
+- **Como mudo o idioma, o som ou a música?** Tela inicial → engrenagem → Configurações.
+- **O jogo precisa de internet?** Não. A internet só é usada para exibir anúncios, que mantêm o jogo gratuito. Você pode alterar seu consentimento em Configurações → "Privacidade dos anúncios" (na UE).
+- **Meu progresso vai para um celular novo?** Não. O progresso fica salvo apenas no dispositivo e é apagado quando você desinstala o jogo.
+
 ---
 
 Política de privacidade: [privacy-pt.md](privacy-pt.md)
