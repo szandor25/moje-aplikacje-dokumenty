@@ -58,7 +58,7 @@ Un jeu de réflexion : transvasez des potions colorées pour qu'il ne reste qu'u
 
 - **Comment jouer ?** Touchez le tube à verser, puis le tube de destination. Vous pouvez verser sur un liquide de la même couleur ou dans un tube vide, s'il reste de la place.
 - **Tous les niveaux sont-ils faisables ?** Oui – chaque disposition est vérifiée par ordinateur avant d'arriver dans le jeu.
-- **Je suis bloqué. Que faire ?** Chaque niveau vous donne 5 annulations, 1 tube supplémentaire et 3 indices ; vous pouvez en obtenir davantage en regardant une publicité. Quand la position actuelle ne peut plus être gagnée, le jeu affiche « Impasse ! » et un bouton qui ramène à la dernière position encore gagnable. Vous pouvez aussi recommencer le niveau (flèche en haut à droite).
+- **Je suis bloqué. Que faire ?** Chaque niveau vous donne 5 annulations, 1 tube supplémentaire et 1 indice ; vous pouvez en obtenir davantage en regardant une publicité. Quand la position actuelle ne peut plus être gagnée, le jeu affiche « Impasse ! » et un bouton qui ramène à la dernière position encore gagnable. Vous pouvez aussi recommencer le niveau (flèche en haut à droite).
 - **Je n'arrive pas à finir un niveau.** Si vous êtes bloqué sur votre niveau le plus avancé ou le recommencez plusieurs fois, « Passer le niveau » apparaît (en échange d'une publicité). Vous pouvez revenir à un niveau passé depuis la liste des niveaux.
 - **Que signifient les couches avec un « ? » ?** À partir du chapitre II, certaines couches sont cachées. Elles se révèlent lorsqu'elles arrivent en haut du tube.
 - **J'ai du mal à distinguer les couleurs.** Activez « Symboles de couleur » dans les Réglages (l'engrenage de l'écran d'accueil) – chaque couleur reçoit son propre symbole.

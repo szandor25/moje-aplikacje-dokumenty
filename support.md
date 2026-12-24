@@ -58,10 +58,10 @@ Gra logiczna: przelewaj kolorowe mikstury tak, żeby w każdej probówce został
 
 - **Jak grać?** Dotknij probówki, z której chcesz przelać, a potem tej, do której. Przelać można na ciecz tego samego koloru albo do pustej probówki, jeśli jest w niej miejsce.
 - **Czy każdy poziom da się ukończyć?** Tak – każdy układ jest sprawdzany przez komputer, zanim trafi do gry.
-- **Utknąłem. Co teraz?** Na każdy poziom masz 5 cofnięć, 1 dodatkową probówkę i 3 podpowiedzi; więcej dostaniesz po obejrzeniu reklamy. Gdy z bieżącej pozycji nie da się już wygrać, gra pokaże „Ślepy zaułek!” i przycisk, który cofa do ostatniej pozycji, z której wygrana jest możliwa. Poziom możesz też zacząć od nowa (strzałka w prawym górnym rogu).
+- **Utknąłem. Co teraz?** Na każdy poziom masz 5 cofnięć, 1 dodatkową probówkę i 1 podpowiedź; więcej dostaniesz po obejrzeniu reklamy. Gdy z bieżącej pozycji nie da się już wygrać, gra pokaże „Ślepy zaułek!” i przycisk, który cofa do ostatniej pozycji, z której wygrana jest możliwa. Poziom możesz też zacząć od nowa (strzałka w prawym górnym rogu).
 - **Nie mogę przejść poziomu.** Gdy utkniesz na najdalszym poziomie albo kilka razy zaczniesz go od nowa, pojawi się „Pomiń poziom” (za obejrzenie reklamy). Do pominiętego poziomu wrócisz z listy poziomów.
 - **Co oznaczają warstwy ze znakiem „?”** Od etapu II część warstw jest ukryta. Odsłaniają się, gdy znajdą się na wierzchu probówki.
-- **Słabo odróżniam kolory.** Włącz w Ustawieniach (koło zębate na ekranie startowym) opcję „Symbole na kolorach” – każdy kolor dostanie własny znak.
+- **Słabo odróżniam kolory.** Włącz w Ustawieniach (koło zębate na ekranie startowym) opcję „Symbole kolorów” – każdy kolor dostanie własny znak.
 - **Jak zmienić język, dźwięk lub muzykę?** Ekran startowy → koło zębate → Ustawienia.
 - **Czy gra potrzebuje internetu?** Nie. Internet służy tylko do wyświetlania reklam, dzięki którym gra jest darmowa. Zgodę na reklamy zmienisz w Ustawieniach → „Ustawienia prywatności reklam” (w UE).
 - **Czy postęp przeniesie się na nowy telefon?** Nie. Postęp jest zapisany tylko na urządzeniu i znika po odinstalowaniu gry.

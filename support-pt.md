@@ -58,7 +58,7 @@ Um jogo de lógica: transfira poções coloridas para que cada tubo fique com um
 
 - **Como se joga?** Toque no tubo de onde quer despejar e depois no tubo de destino. Você pode despejar sobre líquido da mesma cor ou em um tubo vazio, se houver espaço.
 - **Todos os níveis podem ser concluídos?** Sim – cada arranjo é verificado por computador antes de entrar no jogo.
-- **Travei. E agora?** Em cada nível você tem 5 desfazer, 1 tubo extra e 3 dicas; pode ganhar mais assistindo a um anúncio. Quando a posição atual não pode mais ser vencida, o jogo mostra "Beco sem saída!" e um botão que volta à última posição da qual ainda é possível vencer. Você também pode recomeçar o nível (seta no canto superior direito).
+- **Travei. E agora?** Em cada nível você tem 5 desfazer, 1 tubo extra e 1 dica; pode ganhar mais assistindo a um anúncio. Quando a posição atual não pode mais ser vencida, o jogo mostra "Beco sem saída!" e um botão que volta à última posição da qual ainda é possível vencer. Você também pode recomeçar o nível (seta no canto superior direito).
 - **Não consigo passar de um nível.** Se você travar no seu nível mais avançado ou recomeçá-lo algumas vezes, aparece "Pular nível" (em troca de assistir a um anúncio). Você pode voltar a um nível pulado pela lista de níveis.
 - **O que significam as camadas com "?"?** A partir do capítulo II, algumas camadas ficam ocultas. Elas se revelam quando chegam ao topo do tubo.
 - **Tenho dificuldade em distinguir as cores.** Ative "Símbolos de cor" em Configurações (a engrenagem na tela inicial) – cada cor ganha um símbolo próprio.

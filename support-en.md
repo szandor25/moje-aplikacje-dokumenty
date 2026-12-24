@@ -58,7 +58,7 @@ A puzzle game: pour colored potions so that each tube ends up holding a single c
 
 - **How do I play?** Tap the tube you want to pour from, then the tube you want to pour into. You can pour onto liquid of the same color or into an empty tube, as long as there is room.
 - **Can every level be completed?** Yes – every layout is checked by a computer before it goes into the game.
-- **I'm stuck. What now?** Each level gives you 5 undos, 1 extra tube and 3 hints; you can get more by watching an ad. When the current position can no longer be won, the game shows "Dead end!" and a button that takes you back to the last position from which you can still win. You can also restart the level (arrow in the top right corner).
+- **I'm stuck. What now?** Each level gives you 5 undos, 1 extra tube and 1 hint; you can get more by watching an ad. When the current position can no longer be won, the game shows "Dead end!" and a button that takes you back to the last position from which you can still win. You can also restart the level (arrow in the top right corner).
 - **I can't beat a level.** If you get stuck on your furthest level or restart it a few times, "Skip level" appears (in exchange for watching an ad). You can come back to a skipped level from the level list.
 - **What do the layers with a "?" mean?** From chapter II some layers are hidden. They are revealed when they reach the top of the tube.
 - **I have trouble telling colors apart.** Turn on "Color symbols" in Settings (the gear on the start screen) – every color gets its own symbol.

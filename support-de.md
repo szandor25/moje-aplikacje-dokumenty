@@ -58,7 +58,7 @@ Ein Denkspiel: Füllen Sie bunte Tränke so um, dass in jedem Röhrchen nur noch
 
 - **Wie spielt man?** Tippen Sie auf das Röhrchen, aus dem Sie gießen möchten, und dann auf das Ziel. Gießen können Sie auf Flüssigkeit derselben Farbe oder in ein leeres Röhrchen, sofern Platz ist.
 - **Ist jedes Level lösbar?** Ja – jede Anordnung wird vom Computer geprüft, bevor sie ins Spiel kommt.
-- **Ich komme nicht weiter. Was nun?** Pro Level haben Sie 5 Züge zum Zurücknehmen, 1 zusätzliches Röhrchen und 3 Tipps; mehr erhalten Sie, wenn Sie sich eine Werbung ansehen. Wenn die aktuelle Stellung nicht mehr lösbar ist, zeigt das Spiel „Sackgasse!“ und eine Schaltfläche, die zur letzten lösbaren Stellung zurückführt. Sie können das Level auch neu starten (Pfeil oben rechts).
+- **Ich komme nicht weiter. Was nun?** Pro Level haben Sie 5 Züge zum Zurücknehmen, 1 zusätzliches Röhrchen und 1 Tipp; mehr erhalten Sie, wenn Sie sich eine Werbung ansehen. Wenn die aktuelle Stellung nicht mehr lösbar ist, zeigt das Spiel „Sackgasse!“ und eine Schaltfläche, die zur letzten lösbaren Stellung zurückführt. Sie können das Level auch neu starten (Pfeil oben rechts).
 - **Ich schaffe ein Level nicht.** Wenn Sie im höchsten freigeschalteten Level feststecken oder es mehrmals neu starten, erscheint „Level überspringen“ (gegen das Ansehen einer Werbung). Zu einem übersprungenen Level kehren Sie über die Levelliste zurück.
 - **Was bedeuten die Schichten mit „?“?** Ab Kapitel II sind manche Schichten verdeckt. Sie werden sichtbar, sobald sie oben im Röhrchen liegen.
 - **Ich kann Farben schlecht unterscheiden.** Schalten Sie in den Einstellungen (Zahnrad auf dem Startbildschirm) „Farbsymbole“ ein – jede Farbe erhält ein eigenes Zeichen.

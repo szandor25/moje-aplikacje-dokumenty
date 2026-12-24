@@ -58,7 +58,7 @@ Un juego de lógica: trasvasa pociones de colores para que en cada tubo quede un
 
 - **¿Cómo se juega?** Toca el tubo del que quieres verter y después el tubo de destino. Puedes verter sobre líquido del mismo color o en un tubo vacío, siempre que haya sitio.
 - **¿Se pueden completar todos los niveles?** Sí: un ordenador comprueba cada disposición antes de incluirla en el juego.
-- **Estoy atascado. ¿Y ahora?** En cada nivel tienes 5 deshacer, 1 tubo adicional y 3 pistas; puedes conseguir más viendo un anuncio. Cuando desde la posición actual ya no se puede ganar, el juego muestra «¡Sin salida!» y un botón que vuelve a la última posición desde la que todavía se puede ganar. También puedes reiniciar el nivel (flecha en la esquina superior derecha).
+- **Estoy atascado. ¿Y ahora?** En cada nivel tienes 5 deshacer, 1 tubo adicional y 1 pista; puedes conseguir más viendo un anuncio. Cuando desde la posición actual ya no se puede ganar, el juego muestra «¡Sin salida!» y un botón que vuelve a la última posición desde la que todavía se puede ganar. También puedes reiniciar el nivel (flecha en la esquina superior derecha).
 - **No consigo superar un nivel.** Si te atascas en tu nivel más avanzado o lo reinicias varias veces, aparece «Saltar nivel» (a cambio de ver un anuncio). Puedes volver a un nivel saltado desde la lista de niveles.
 - **¿Qué significan las capas con «?»?** A partir del capítulo II algunas capas están ocultas. Se revelan cuando llegan a la parte superior del tubo.
 - **Me cuesta distinguir los colores.** Activa «Símbolos de color» en Ajustes (el engranaje de la pantalla de inicio): cada color tendrá su propio símbolo.
