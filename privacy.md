@@ -1,6 +1,6 @@
 # Polityka prywatności
 
-*Ostatnia aktualizacja: 20 grudnia 2026 r.*
+*Ostatnia aktualizacja: 25 grudnia 2026 r.*
 
 *English version: [Privacy Policy](privacy-en.md).*
 
@@ -22,7 +22,7 @@ Kontakt w sprawach prywatności: **arek@e-aw.pl**
 | Aplikacja | Platformy | Reklamy | Dane wysyłane poza urządzenie |
 |---|---|---|---|
 | **Imprezowy pakiet** (w innych językach: Party Pack) | iOS, Android | Tak – Google AdMob | Dane techniczne dla reklam (pkt 4); sama aplikacja nie wysyła nam żadnych danych |
-| **BZZT!** | iOS, Android | Nie | Nick i avatar, anonimowy identyfikator urządzenia, wyniki gier i wyzwań – na serwer gry (pkt 5) |
+| **BZZT!** | iOS, Android | Nie | Nick i avatar, anonimowy identyfikator urządzenia, wyniki gier i wyzwań, wysłane zgłoszenia – na serwer gry (pkt 5) |
 | **Sortownia** | iOS, Android | Tak – Google AdMob | Dane techniczne dla reklam (pkt 4); sama aplikacja nie wysyła nam żadnych danych |
 
 <!--
@@ -74,16 +74,20 @@ Teleturniej imprezowy dla kilku osób przy jednym stole (każdy gra na swoim tel
 |---|---|
 | Nick i avatar (emoji), które gracz sam wybiera | Pokazanie gracza innym w pokoju i w rankingach |
 | Anonimowy identyfikator urządzenia – losowy token tworzony przez aplikację; na serwerze przechowujemy tylko jego skrót | Przypisanie wyników wyzwań, serii dni i miejsc w rankingach do telefonu, bez zakładania konta |
-| Wyniki gier i wyzwań: odpowiedzi, czas odpowiedzi, punkty, daty | Liczenie punktów, rankingi, seria wyzwań dnia |
+| Wyniki gier i wyzwań: odpowiedzi, czas odpowiedzi, punkty, daty | Liczenie punktów, rankingi, seria wyzwań dnia, dobieranie pytań bez powtórek i statystyki pytań (np. „dobrze odpowiada 40% graczy”) |
 | Nazwa i hasło pokoju, jeśli gracz je ustawi | Lista pokoi i ochrona pokoju hasłem; hasło przechowujemy tylko jako skrót, a pokój znika z serwera po grze |
 | Adres IP i dane techniczne połączenia | Działanie i bezpieczeństwo serwera; nie łączymy ich z nickiem |
 | Zgłoszenia graczy: zgłoszony nick, kto zgłosił (identyfikator urządzenia), gdzie (pokój lub ranking) i kiedy | Moderacja – sprawdzenie zgłoszenia i ewentualna zmiana obraźliwego nicku |
+| Pojedynki: nick, avatar, wynik i odpowiedzi z wyzwania dnia, z którego wysyłasz pojedynek, oraz wyniki osób, które go przyjęły | Pojedynek ze znajomym na tych samych pytaniach |
+| Zgłoszenia błędów w pytaniach: powód, opcjonalny komentarz, język, miejsce (pokój lub wyzwanie), identyfikator urządzenia i data | Sprawdzenie i poprawienie pytania |
 
 - **Bez reklam, analityki i zakupów w aplikacji.** Danych nie sprzedajemy i nie wykorzystujemy do reklam.
 - Serwer gry należy do dewelopera. Połączenia przechodzą przez **Cloudflare** (ochrona i przekazywanie ruchu), który w tym celu przetwarza adres IP.
 - Nagrania lektora czytającego pytania są przygotowywane z treści pytań i nie zawierają danych graczy.
 - **Nicki i nazwy pokoi widzą inni gracze.** Serwer odrzuca teksty z wulgaryzmami. Każdego gracza możesz w aplikacji **zgłosić** (dotknij go w pokoju lub w rankingu → „Zgłoś nick”) – zgłoszenie sprawdzamy, a obraźliwy nick zmieniamy na „Gracz”. Możesz też napisać na **arek@e-aw.pl**.
 - **Blokowanie** („Zablokuj gracza”) ukrywa nick i avatar tej osoby na Twoim telefonie. Lista zablokowanych jest zapisana tylko na urządzeniu i nie trafia na serwer; zarządzasz nią w Ustawieniach.
+- **Link do pojedynku działa dla każdego, kto go ma.** Osoba, która go otworzy (także w przeglądarce), zobaczy nick, avatar i wynik wyzywającego, a w trakcie gry jego odpowiedzi. Link powstaje dopiero, gdy wybierzesz „Wyzwij znajomego”.
+- **Karty z wynikiem** (obrazki do udostępnienia) powstają w telefonie. Trafiają tylko tam, gdzie sam je wyślesz.
 - **Aparat** służy tylko do zeskanowania kodu QR pokoju; obraz nie opuszcza telefonu.
 - **Powiadomienia** (przypomnienie o wyzwaniu dnia) są opcjonalne i planowane w telefonie, bez udziału serwera.
 - Ustawienia (dźwięki, wibracje, godzina przypomnienia) są zapisywane tylko na urządzeniu.
@@ -91,8 +95,9 @@ Teleturniej imprezowy dla kilku osób przy jednym stole (każdy gra na swoim tel
 **Jak długo i jak usunąć dane**
 
 - Dane konta urządzenia i wyniki przechowujemy, dopóki z nich korzystasz albo ich nie usuniesz.
-- W każdej chwili możesz je usunąć w aplikacji: **Ustawienia → Usuń konto i dane**. Z serwera znikają wyniki wyzwań, seria i miejsca w rankingach, a z telefonu nick i avatar.
+- W każdej chwili możesz je usunąć w aplikacji: **Ustawienia → Usuń konto i dane**. Z serwera znikają wyniki wyzwań, seria, miejsca w rankingach i utworzone przez Ciebie pojedynki, a z telefonu nick i avatar.
 - Wyniki rozegranych gier wieloosobowych są wspólne dla wszystkich graczy pokoju, dlatego po usunięciu konta zostają w nich bez nicku i bez powiązania z Twoim telefonem.
+- Zgłoszenia, które wysłałeś, zostają bez powiązania z Twoim telefonem. W komentarzu nie podawaj danych osobowych.
 - Podstawa prawna: świadczenie usługi gry, o którą prosisz (art. 6 ust. 1 lit. b RODO), oraz prawnie uzasadniony interes w zapewnieniu bezpieczeństwa serwera (art. 6 ust. 1 lit. f RODO).
 
 ### Sortownia
@@ -123,4 +128,4 @@ E-mail: **arek@e-aw.pl**
 
 ## English summary
 
-This privacy policy covers mobile apps developed by **Arkadiusz Woiński**. Our apps do not require an account and do not ask for personal data. Data such as settings or player names is stored **only on your device** and is never sent to us. **Imprezowy pakiet** works offline and sends no data to us; it shows **Google AdMob** ads, so when the device is online AdMob collects technical data (IP address/approximate location, device and advertising identifiers, ad interactions, diagnostics) – see section 4. **Sortownia** is an offline liquid-sort puzzle game with **Google AdMob** ads (rewarded ads you choose to watch and occasional full-screen ads between levels, limited to PG content); progress and settings stay on the device and the app sends no data to us. **BZZT!** is an online party quiz: it sends the nickname and emoji avatar you choose, an anonymous device token (stored only as a hash) and game results to the developer's game server (traffic passes through Cloudflare) for multiplayer games and leaderboards; no ads, no analytics, no data sales. You can delete this data in the app: *Ustawienia → Usuń konto i dane*. In the EEA, UK and Switzerland you are asked for consent to ad data processing and can change it in the app under *Ustawienia prywatności reklam*. Our apps are not directed at children under 13. Contact: **arek@e-aw.pl**.
+This privacy policy covers mobile apps developed by **Arkadiusz Woiński**. Our apps do not require an account and do not ask for personal data. Data such as settings or player names is stored **only on your device** and is never sent to us. **Imprezowy pakiet** works offline and sends no data to us; it shows **Google AdMob** ads, so when the device is online AdMob collects technical data (IP address/approximate location, device and advertising identifiers, ad interactions, diagnostics) – see section 4. **Sortownia** is an offline liquid-sort puzzle game with **Google AdMob** ads (rewarded ads you choose to watch and occasional full-screen ads between levels, limited to PG content); progress and settings stay on the device and the app sends no data to us. **BZZT!** is an online party quiz: it sends the nickname and emoji avatar you choose, an anonymous device token (stored only as a hash), game results and any reports you send to the developer's game server (traffic passes through Cloudflare) for multiplayer games and leaderboards; no ads, no analytics, no data sales. You can delete this data in the app: *Ustawienia → Usuń konto i dane*. In the EEA, UK and Switzerland you are asked for consent to ad data processing and can change it in the app under *Ustawienia prywatności reklam*. Our apps are not directed at children under 13. Contact: **arek@e-aw.pl**.

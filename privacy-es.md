@@ -1,6 +1,6 @@
 # Política de privacidad
 
-*Última actualización: 20 de diciembre de 2026*
+*Última actualización: 25 de diciembre de 2026*
 
 *Polska wersja: [Polityka prywatności](privacy.md). English: [Privacy Policy](privacy-en.md). The Polish text is the original; this page is its Spanish translation.*
 
@@ -22,7 +22,7 @@ Contacto para asuntos de privacidad: **arek@e-aw.pl**
 | Aplicación | Plataformas | Anuncios | Datos enviados fuera del dispositivo |
 |---|---|---|---|
 | **Imprezowy pakiet / Party Pack** | iOS, Android | Sí – Google AdMob | Datos técnicos para los anuncios (sección 4); la propia aplicación no nos envía ningún dato |
-| **BZZT!** | iOS, Android | No | Apodo y avatar, identificador anónimo del dispositivo, resultados de partidas y retos – al servidor del juego (sección 5) |
+| **BZZT!** | iOS, Android | No | Apodo y avatar, identificador anónimo del dispositivo, resultados de partidas y retos, avisos que envías – al servidor del juego (sección 5) |
 | **Sortownia** | iOS, Android | Sí – Google AdMob | Datos técnicos para los anuncios (sección 4); la propia aplicación no nos envía ningún dato |
 
 *Imprezowy pakiet* es el nombre polaco de la aplicación y *Party Pack* es su nombre en otros idiomas. Es la misma aplicación.
@@ -70,16 +70,20 @@ Un concurso de preguntas para fiestas, para varias personas en una misma mesa (c
 |---|---|
 | Apodo y avatar (emoji) elegidos por el jugador | Mostrar al jugador a los demás en la sala y en las clasificaciones |
 | Identificador anónimo del dispositivo: un token aleatorio creado por la aplicación; el servidor guarda solo su hash | Vincular los resultados de los retos, las rachas de días y los puestos en las clasificaciones al teléfono sin crear una cuenta |
-| Resultados de partidas y retos: respuestas, tiempos de respuesta, puntos, fechas | Puntuación, clasificaciones, racha del reto diario |
+| Resultados de partidas y retos: respuestas, tiempos de respuesta, puntos, fechas | Puntuación, clasificaciones, racha del reto diario, selección de preguntas sin repeticiones y estadísticas de las preguntas (por ejemplo, «el 40 % de los jugadores acierta») |
 | Nombre y contraseña de la sala, si el jugador los establece | Lista de salas y protección con contraseña; la contraseña se guarda solo como hash, y la sala desaparece del servidor tras la partida |
 | Dirección IP y datos técnicos de la conexión | Funcionamiento y seguridad del servidor; no los vinculamos con el apodo |
 | Denuncias de jugadores: el apodo denunciado, quién denuncia (identificador del dispositivo), dónde (sala o clasificación) y cuándo | Moderación: comprobar la denuncia y, si es necesario, cambiar un apodo ofensivo |
+| Duelos: apodo, avatar, resultado y respuestas del reto diario desde el que envías el duelo, y los resultados de las personas que lo aceptaron | Duelo con un amigo con las mismas preguntas |
+| Avisos de errores en preguntas: motivo, comentario opcional, idioma, lugar (sala o reto), identificador del dispositivo y fecha | Comprobar y corregir la pregunta |
 
 - **Sin anuncios, sin análisis y sin compras dentro de la aplicación.** No vendemos los datos ni los utilizamos con fines publicitarios.
 - El servidor del juego pertenece al desarrollador. Las conexiones pasan por **Cloudflare** (protección y reenvío del tráfico), que trata la dirección IP con ese fin.
 - Las grabaciones del presentador leyendo las preguntas se preparan a partir de los textos de las preguntas y no contienen datos de los jugadores.
 - **Los apodos y los nombres de las salas son visibles para los demás jugadores.** El servidor rechaza los textos con palabras malsonantes. Puedes **denunciar** a cualquier jugador en la aplicación (pulsa sobre él en la sala o en la clasificación → «Denunciar apodo»); revisamos la denuncia y cambiamos un apodo ofensivo por «Jugador». También puedes escribir a **arek@e-aw.pl**.
 - **Bloquear** («Bloquear jugador») oculta el apodo y el avatar de esa persona en tu teléfono. La lista de jugadores bloqueados se guarda solo en el dispositivo y no se envía al servidor; la gestionas en Ajustes.
+- **El enlace de un duelo funciona para cualquiera que lo tenga.** Quien lo abra (también en un navegador) verá el apodo, el avatar y el resultado de quien reta y, durante la partida, sus respuestas. El enlace se crea solo cuando eliges «Retar a un amigo».
+- Las **tarjetas de resultado** (imágenes para compartir) se crean en el teléfono. Solo llegan a donde tú las envíes.
 - La **cámara** se utiliza solo para escanear el código QR de la sala; la imagen nunca sale del teléfono.
 - Las **notificaciones** (el recordatorio del reto diario) son opcionales y se programan en el teléfono, sin intervención del servidor.
 - Los ajustes (sonidos, vibración, hora del recordatorio) se guardan solo en el dispositivo.
@@ -87,8 +91,9 @@ Un concurso de preguntas para fiestas, para varias personas en una misma mesa (c
 **Cuánto tiempo conservamos los datos y cómo eliminarlos**
 
 - Conservamos los datos de la cuenta del dispositivo y los resultados mientras los utilices o hasta que los elimines.
-- Puedes eliminarlos en cualquier momento en la aplicación: **Ajustes → Eliminar cuenta y datos**. Los resultados de los retos, la racha y los puestos en las clasificaciones desaparecen del servidor, y el apodo y el avatar desaparecen del teléfono.
+- Puedes eliminarlos en cualquier momento en la aplicación: **Ajustes → Eliminar cuenta y datos**. Los resultados de los retos, la racha, los puestos en las clasificaciones y los duelos que has creado desaparecen del servidor, y el apodo y el avatar desaparecen del teléfono.
 - Los resultados de las partidas multijugador son compartidos por todos los jugadores de la sala, por lo que, tras eliminar tu cuenta, permanecen en ellas sin apodo y sin ningún vínculo con tu teléfono.
+- Los avisos y denuncias que hayas enviado se conservan sin ningún vínculo con tu teléfono. No incluyas datos personales en los comentarios.
 - Base jurídica: la prestación del servicio de juego que solicitas (art. 6.1.b del RGPD) y nuestro interés legítimo en mantener la seguridad del servidor (art. 6.1.f del RGPD).
 
 ### Sortownia

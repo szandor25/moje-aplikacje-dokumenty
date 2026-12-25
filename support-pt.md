@@ -39,16 +39,22 @@ Um quiz show de festa: várias pessoas jogam à mesma mesa, cada uma no próprio
 
 **Perguntas frequentes**
 
-- **Como jogo com amigos?** Uma pessoa escolhe "Criar sala", e as outras escolhem "Entrar no jogo" e digitam o código de 6 dígitos ou leem o QR code na tela do anfitrião. O jogo precisa de internet em todos os celulares.
+- **Como jogo com amigos?** Uma pessoa escolhe "Criar sala", e as outras escolhem "Entrar no jogo" e digitam o código de 6 dígitos ou leem o QR code na tela do anfitrião. Para convidar amigos que estão em outro lugar, o anfitrião pode enviar um link com "Compartilhar link". O jogo precisa de internet em todos os celulares.
 - **Como escolho a dificuldade?** Ao criar a sala: Misto, Fácil, Médio, Difícil ou Especialista. Perguntas mais difíceis valem mais pontos e dão mais tempo para responder.
+- **Como escolho as categorias de perguntas?** Ao criar a sala, marque as que quiser na seção "Categorias" ou deixe "Todas". Se as categorias escolhidas tiverem menos perguntas do que o jogo tem rodadas, o aplicativo avisa.
 - **Não consigo entrar em uma sala.** Confira o código; não é possível entrar em um jogo que já começou. Uma sala com senha exige a senha do anfitrião.
 - **Não consigo definir meu apelido.** Apelidos com palavrões são rejeitados. Mude seu apelido no perfil (o avatar no canto inferior esquerdo da tela principal).
 - **Não ouço o apresentador.** Verifique o volume, a chave de silêncio e a opção "Voz do apresentador" em Configurações. O apresentador lê apenas as perguntas que têm gravação.
 - **Minha conexão caiu durante o jogo.** Abra o aplicativo novamente – você voltará à mesma rodada.
 - **Não recebo lembretes do desafio diário.** Ative-os em Configurações → Lembretes e permita as notificações nas configurações do celular.
+- **Como funcionam os duelos?** Depois do desafio diário, escolha "Desafiar um amigo" e envie o link. Seu amigo joga as mesmas 10 perguntas e, após cada resposta, vê o que a outra pessoa respondeu. Vocês não precisam jogar ao mesmo tempo. Um duelo não gasta o desafio diário e não conta para o ranking nem para a sequência. Os resultados ficam em Solo → "Duelos".
+- **O que é um escudo de sequência?** Um escudo 🛡️ salva sua sequência em um dia perdido. Você ganha um a cada 7 dias de sequência e pode guardar no máximo 2. Ele é usado automaticamente quando você volta ao desafio diário depois de uma pausa.
+- **Como compartilho meu resultado?** Depois de um desafio, escolha "Compartilhar" e, depois de um jogo na sala, "Compartilhar pódio". O aplicativo prepara um cartão com o resultado em imagem; você também pode enviar só o texto.
+- **Como mudo o idioma?** Configurações → Idioma. O aplicativo está disponível em polonês e inglês; por padrão, usa o idioma do celular e, se não o tiver, o inglês.
 - **Como apago meus dados?** Configurações → "Excluir conta e dados". Isso remove do servidor seus resultados, sua sequência e suas posições nos rankings, e remove seu apelido do celular.
 - **Alguém tem um apelido ofensivo.** Toque nesse jogador na sala ou no ranking e escolha "Denunciar apelido" – verificaremos a denúncia e trocaremos o apelido. Você também pode escrever para **arek@e-aw.pl**.
 - **Como bloqueio um jogador?** Toque nele na sala ou no ranking e escolha "Bloquear jogador". Você o verá como "Jogador bloqueado". Para desbloquear, vá em Configurações → "Jogadores bloqueados".
+- **Uma pergunta tem um erro.** Abaixo do resultado da pergunta, escolha "Relatar um problema com esta pergunta", selecione um motivo e, se quiser, acrescente um comentário. Vamos verificar a pergunta e corrigi-la.
 
 ### Sortownia
 

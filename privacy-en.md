@@ -1,6 +1,6 @@
 # Privacy Policy
 
-*Last updated: December 20, 2026*
+*Last updated: December 25, 2026*
 
 *Polska wersja: [Polityka prywatności](privacy.md). The Polish text is the original; this page is its English translation, and it is also the version linked from the apps in German, Spanish, French and Brazilian Portuguese.*
 
@@ -22,7 +22,7 @@ Contact for privacy matters: **arek@e-aw.pl**
 | App | Platforms | Ads | Data sent off the device |
 |---|---|---|---|
 | **Imprezowy pakiet / Party Pack** | iOS, Android | Yes – Google AdMob | Technical data for ads (section 4); the app itself sends no data to us |
-| **BZZT!** | iOS, Android | No | Nickname and avatar, anonymous device identifier, game and challenge results – to the game server (section 5) |
+| **BZZT!** | iOS, Android | No | Nickname and avatar, anonymous device identifier, game and challenge results, reports you send – to the game server (section 5) |
 | **Sortownia** | iOS, Android | Yes – Google AdMob | Technical data for ads (section 4); the app itself sends no data to us |
 
 *Imprezowy pakiet* is the Polish name of the app and *Party Pack* is its name in other languages. It is the same app.
@@ -70,16 +70,20 @@ A party quiz show for several people at one table (everyone plays on their own p
 |---|---|
 | Nickname and avatar (emoji) chosen by the player | Showing the player to others in the room and in leaderboards |
 | Anonymous device identifier – a random token created by the app; the server stores only its hash | Linking challenge results, day streaks and leaderboard places to the phone without creating an account |
-| Game and challenge results: answers, answer times, points, dates | Scoring, leaderboards, the daily challenge streak |
+| Game and challenge results: answers, answer times, points, dates | Scoring, leaderboards, the daily challenge streak, choosing questions without repeats and question statistics (for example "40% of players get this right") |
 | Room name and password, if the player sets them | Room list and password protection; the password is stored only as a hash, and the room disappears from the server after the game |
 | IP address and technical connection data | Operation and security of the server; we do not link it to the nickname |
 | Player reports: the reported nickname, who reported it (device identifier), where (room or leaderboard) and when | Moderation – checking the report and, if needed, changing an offensive nickname |
+| Duels: nickname, avatar, score and answers from the daily challenge you send the duel from, and the results of the people who accepted it | A duel with a friend on the same questions |
+| Question error reports: the reason, an optional comment, the language, where it was shown (room or challenge), the device identifier and the date | Checking and correcting the question |
 
 - **No ads, no analytics and no in-app purchases.** We do not sell the data or use it for advertising.
 - The game server belongs to the developer. Connections go through **Cloudflare** (protection and traffic forwarding), which processes the IP address for this purpose.
 - The recordings of the host reading the questions are prepared from the question texts and contain no player data.
 - **Nicknames and room names are visible to other players.** The server rejects texts with profanity. You can **report** any player in the app (tap them in the room or in the leaderboard → "Report nickname"); we check the report and change an offensive nickname to "Player". You can also write to **arek@e-aw.pl**.
 - **Blocking** ("Block player") hides that person's nickname and avatar on your phone. The list of blocked players is saved only on the device and does not go to the server; you manage it in Settings.
+- **A duel link works for anyone who has it.** A person who opens it (also in a browser) sees the challenger's nickname, avatar and score, and during the game the challenger's answers. The link is created only when you choose "Challenge a friend".
+- **Result cards** (images to share) are created on the phone. They go only where you send them yourself.
 - The **camera** is used only to scan the room's QR code; the image never leaves the phone.
 - **Notifications** (the daily challenge reminder) are optional and scheduled on the phone, without the server.
 - Settings (sounds, vibration, reminder time) are saved only on the device.
@@ -87,8 +91,9 @@ A party quiz show for several people at one table (everyone plays on their own p
 **How long we keep data and how to delete it**
 
 - We keep the device account data and results as long as you use them or until you delete them.
-- You can delete them at any time in the app: **Settings → Delete account and data**. Challenge results, the streak and leaderboard places disappear from the server, and the nickname and avatar disappear from the phone.
+- You can delete them at any time in the app: **Settings → Delete account and data**. Challenge results, the streak, leaderboard places and the duels you created disappear from the server, and the nickname and avatar disappear from the phone.
 - The results of multiplayer games are shared by all players in the room, so after you delete your account they remain in them without a nickname and without any link to your phone.
+- Reports you have sent remain without any link to your phone. Please do not include personal data in comments.
 - Legal basis: providing the game service you ask for (Art. 6(1)(b) GDPR) and our legitimate interest in keeping the server secure (Art. 6(1)(f) GDPR).
 
 ### Sortownia

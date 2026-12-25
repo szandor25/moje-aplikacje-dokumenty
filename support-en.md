@@ -39,16 +39,22 @@ A party quiz show: several people play at one table, each on their own phone. Th
 
 **Frequently asked questions**
 
-- **How do I play with friends?** One person chooses "Create room", the others choose "Join game" and enter the 6-digit code or scan the QR code on the host's screen. The game needs the internet on every phone.
+- **How do I play with friends?** One person chooses "Create room", the others choose "Join a game" and enter the 6-digit code or scan the QR code on the host's screen. To invite friends who are somewhere else, the host can send a link with "Share link". The game needs the internet on every phone.
 - **How do I choose the difficulty?** When creating a room: Mixed, Easy, Medium, Hard or Expert. Harder questions are worth more points and give more time to answer.
+- **How do I choose question categories?** When creating a room, pick any set in the "Categories" section or leave "All". If the chosen categories have fewer questions than the game has rounds, the app warns you.
 - **I can't join a room.** Check the code; you cannot join a game that has already started. A room with a password needs the password from the host.
 - **I can't set my nickname.** Nicknames with profanity are rejected. Change your nickname in your profile (the avatar in the bottom left corner of the main screen).
 - **I can't hear the host.** Check the volume and the silent switch, and the "Host voice" option in Settings. The host reads only questions that have a recording.
 - **My connection dropped during a game.** Open the app again – you will return to the same round.
 - **I don't get reminders about the daily challenge.** Turn them on in Settings → Reminders and allow notifications in the phone settings.
+- **How do duels work?** After the daily challenge choose "Challenge a friend" and send the link. Your friend plays the same 10 questions and after each answer sees what the other person answered. You do not have to play at the same time. A duel does not use up the daily challenge and does not count towards the leaderboard or streak. You can find the results in Solo → "Duels".
+- **What is a Streak Shield?** A shield 🛡️ saves your streak for one missed day. You get one every 7 streak days and can hold up to 2. It is used automatically when you return to the daily challenge after a break.
+- **How do I share my result?** After a challenge choose "Share", and after a room game choose "Share podium". The app prepares a result card as an image; you can also send the text only.
+- **How do I change the language?** Settings → Language. The app is available in Polish and English; by default it follows the phone language and falls back to English.
 - **How do I delete my data?** Settings → "Delete account and data". It removes your results, streak and leaderboard places from the server and your nickname from the phone.
 - **Someone has an offensive nickname.** Tap that player in the room or in the leaderboard and choose "Report nickname" – we will check the report and change the nickname. You can also write to **arek@e-aw.pl**.
 - **How do I block a player?** Tap them in the room or in the leaderboard and choose "Block player". You will see them as "Blocked player". You can unblock them in Settings → "Blocked players".
+- **A question contains a mistake.** Below the question result choose "Report a problem with this question", select a reason and add a comment if you like. We will check the question and correct it.
 
 ### Sortownia
 

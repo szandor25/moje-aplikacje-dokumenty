@@ -39,16 +39,22 @@ Un quiz festif : plusieurs personnes jouent à la même table, chacune sur son p
 
 **Questions fréquentes**
 
-- **Comment jouer avec des amis ?** Une personne choisit « Créer un salon », les autres choisissent « Rejoindre une partie » et saisissent le code à 6 chiffres ou scannent le code QR affiché sur l'écran de l'hôte. Le jeu nécessite Internet sur chaque téléphone.
+- **Comment jouer avec des amis ?** Une personne choisit « Créer un salon », les autres choisissent « Rejoindre une partie » et saisissent le code à 6 chiffres ou scannent le code QR affiché sur l'écran de l'hôte. Pour inviter des amis qui sont ailleurs, l'hôte peut envoyer un lien avec « Partager le lien ». Le jeu nécessite Internet sur chaque téléphone.
 - **Comment choisir la difficulté ?** Lors de la création d'un salon : Mixte, Facile, Moyen, Difficile ou Expert. Les questions plus difficiles rapportent plus de points et laissent plus de temps pour répondre.
+- **Comment choisir les catégories de questions ?** Lors de la création d'un salon, cochez celles que vous voulez dans la section « Catégories » ou laissez « Toutes ». Si les catégories choisies contiennent moins de questions que la partie ne compte de manches, l'application vous avertit.
 - **Je n'arrive pas à rejoindre un salon.** Vérifiez le code ; on ne peut pas rejoindre une partie déjà commencée. Un salon protégé par mot de passe nécessite le mot de passe donné par l'hôte.
 - **Je n'arrive pas à définir mon pseudo.** Les pseudos contenant des grossièretés sont refusés. Modifiez votre pseudo dans votre profil (l'avatar en bas à gauche de l'écran principal).
 - **Je n'entends pas l'animateur.** Vérifiez le volume et le commutateur de sonnerie, ainsi que l'option « Voix de l'animateur » dans les Réglages. L'animateur ne lit que les questions pour lesquelles un enregistrement existe.
 - **Ma connexion a été coupée pendant une partie.** Rouvrez l'application – vous reviendrez à la même manche.
 - **Je ne reçois pas de rappels pour le défi quotidien.** Activez-les dans Réglages → Rappels et autorisez les notifications dans les réglages du téléphone.
+- **Comment fonctionnent les duels ?** Après le défi quotidien, choisissez « Défier un ami » et envoyez le lien. Votre ami joue les mêmes 10 questions et voit, après chaque réponse, ce que l'autre personne a répondu. Vous n'avez pas besoin de jouer en même temps. Un duel n'utilise pas le défi quotidien et ne compte ni pour le classement ni pour la série. Les résultats se trouvent dans Solo → « Duels ».
+- **Qu'est-ce qu'un bouclier de série ?** Un bouclier 🛡️ sauve votre série pour un jour manqué. Vous en recevez un tous les 7 jours de série et pouvez en garder 2 au maximum. Il est utilisé automatiquement lorsque vous revenez au défi quotidien après une pause.
+- **Comment partager mon résultat ?** Après un défi, choisissez « Partager » et, après une partie en salon, « Partager le podium ». L'application prépare une carte de résultat sous forme d'image ; vous pouvez aussi envoyer uniquement le texte.
+- **Comment changer la langue ?** Réglages → Langue. L'application est disponible en polonais et en anglais ; par défaut, elle suit la langue du téléphone et, à défaut, utilise l'anglais.
 - **Comment supprimer mes données ?** Réglages → « Supprimer le compte et les données ». Cela supprime vos résultats, votre série et vos places au classement du serveur, ainsi que votre pseudo du téléphone.
 - **Quelqu'un a un pseudo offensant.** Appuyez sur ce joueur dans le salon ou dans le classement et choisissez « Signaler le pseudo » – nous vérifierons le signalement et modifierons le pseudo. Vous pouvez aussi écrire à **arek@e-aw.pl**.
 - **Comment bloquer un joueur ?** Appuyez sur lui dans le salon ou dans le classement et choisissez « Bloquer le joueur ». Vous le verrez comme « Joueur bloqué ». Vous pouvez le débloquer dans Réglages → « Joueurs bloqués ».
+- **Une question contient une erreur.** Sous le résultat de la question, choisissez « Signaler un problème avec cette question », sélectionnez un motif et ajoutez un commentaire si vous le souhaitez. Nous vérifierons la question et la corrigerons.
 
 ### Sortownia
 

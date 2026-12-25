@@ -1,6 +1,6 @@
 # Politique de confidentialité
 
-*Dernière mise à jour : 20 décembre 2026*
+*Dernière mise à jour : 25 décembre 2026*
 
 *Polska wersja: [Polityka prywatności](privacy.md). English: [Privacy Policy](privacy-en.md). The Polish text is the original; this page is its French translation.*
 
@@ -22,7 +22,7 @@ Contact pour les questions de confidentialité : **arek@e-aw.pl**
 | Application | Plateformes | Publicités | Données envoyées hors de l'appareil |
 |---|---|---|---|
 | **Imprezowy pakiet / Party Pack** | iOS, Android | Oui – Google AdMob | Données techniques pour les publicités (section 4) ; l'application elle-même ne nous envoie aucune donnée |
-| **BZZT!** | iOS, Android | Non | Pseudo et avatar, identifiant d'appareil anonyme, résultats des parties et des défis – vers le serveur de jeu (section 5) |
+| **BZZT!** | iOS, Android | Non | Pseudo et avatar, identifiant d'appareil anonyme, résultats des parties et des défis, signalements envoyés – vers le serveur de jeu (section 5) |
 | **Sortownia** | iOS, Android | Oui – Google AdMob | Données techniques pour les publicités (section 4) ; l'application elle-même ne nous envoie aucune donnée |
 
 *Imprezowy pakiet* est le nom polonais de l'application et *Party Pack* son nom dans les autres langues. Il s'agit de la même application.
@@ -70,16 +70,20 @@ Un quiz festif pour plusieurs personnes autour d'une même table (chacun joue su
 |---|---|
 | Pseudo et avatar (émoji) choisis par le joueur | Afficher le joueur aux autres dans le salon et dans les classements |
 | Identifiant d'appareil anonyme – un jeton aléatoire créé par l'application ; le serveur n'en conserve que l'empreinte (hash) | Rattacher les résultats des défis, les séries de jours consécutifs et les places au classement au téléphone sans créer de compte |
-| Résultats des parties et des défis : réponses, temps de réponse, points, dates | Calcul des scores, classements, série du défi quotidien |
+| Résultats des parties et des défis : réponses, temps de réponse, points, dates | Calcul des scores, classements, série du défi quotidien, choix de questions sans répétition et statistiques des questions (par exemple « 40 % des joueurs répondent correctement ») |
 | Nom et mot de passe du salon, si le joueur les définit | Liste des salons et protection par mot de passe ; le mot de passe n'est stocké que sous forme d'empreinte (hash), et le salon disparaît du serveur après la partie |
 | Adresse IP et données techniques de connexion | Fonctionnement et sécurité du serveur ; nous ne les associons pas au pseudo |
 | Signalements de joueurs : le pseudo signalé, l'auteur du signalement (identifiant d'appareil), l'endroit (salon ou classement) et le moment | Modération – vérification du signalement et, si nécessaire, modification d'un pseudo offensant |
+| Duels : pseudo, avatar, score et réponses du défi quotidien à partir duquel vous envoyez le duel, ainsi que les résultats des personnes qui l'ont accepté | Duel avec un ami sur les mêmes questions |
+| Signalements d'erreurs dans les questions : motif, commentaire facultatif, langue, endroit (salon ou défi), identifiant d'appareil et date | Vérification et correction de la question |
 
 - **Aucune publicité, aucun outil d'analyse et aucun achat intégré.** Nous ne vendons pas les données et ne les utilisons pas à des fins publicitaires.
 - Le serveur de jeu appartient au développeur. Les connexions passent par **Cloudflare** (protection et acheminement du trafic), qui traite l'adresse IP à cette fin.
 - Les enregistrements de l'animateur lisant les questions sont préparés à partir des textes des questions et ne contiennent aucune donnée de joueur.
 - **Les pseudos et les noms de salon sont visibles par les autres joueurs.** Le serveur rejette les textes contenant des grossièretés. Vous pouvez **signaler** n'importe quel joueur dans l'application (appuyez sur lui dans le salon ou dans le classement → « Signaler le pseudo ») ; nous vérifions le signalement et remplaçons un pseudo offensant par « Joueur ». Vous pouvez aussi écrire à **arek@e-aw.pl**.
 - Le **blocage** (« Bloquer le joueur ») masque le pseudo et l'avatar de cette personne sur votre téléphone. La liste des joueurs bloqués est enregistrée uniquement sur l'appareil et n'est pas envoyée au serveur ; vous la gérez dans les Réglages.
+- **Le lien d'un duel fonctionne pour toute personne qui le possède.** Celle qui l'ouvre (y compris dans un navigateur) voit le pseudo, l'avatar et le score de l'auteur du défi et, pendant la partie, ses réponses. Le lien n'est créé que lorsque vous choisissez « Défier un ami ».
+- Les **cartes de résultat** (images à partager) sont créées sur le téléphone. Elles ne vont que là où vous les envoyez vous-même.
 - L'**appareil photo** sert uniquement à scanner le code QR du salon ; l'image ne quitte jamais le téléphone.
 - Les **notifications** (rappel du défi quotidien) sont facultatives et programmées sur le téléphone, sans passer par le serveur.
 - Les réglages (sons, vibrations, heure du rappel) sont enregistrés uniquement sur l'appareil.
@@ -87,8 +91,9 @@ Un quiz festif pour plusieurs personnes autour d'une même table (chacun joue su
 **Durée de conservation des données et suppression**
 
 - Nous conservons les données du compte lié à l'appareil et les résultats tant que vous les utilisez ou jusqu'à ce que vous les supprimiez.
-- Vous pouvez les supprimer à tout moment dans l'application : **Réglages → Supprimer le compte et les données**. Les résultats des défis, la série et les places au classement disparaissent du serveur, et le pseudo et l'avatar disparaissent du téléphone.
+- Vous pouvez les supprimer à tout moment dans l'application : **Réglages → Supprimer le compte et les données**. Les résultats des défis, la série, les places au classement et les duels que vous avez créés disparaissent du serveur, et le pseudo et l'avatar disparaissent du téléphone.
 - Les résultats des parties multijoueurs sont partagés par tous les joueurs du salon ; après la suppression de votre compte, ils y subsistent donc sans pseudo et sans aucun lien avec votre téléphone.
+- Les signalements que vous avez envoyés sont conservés sans aucun lien avec votre téléphone. N'indiquez pas de données personnelles dans les commentaires.
 - Base juridique : la fourniture du service de jeu que vous demandez (art. 6, paragraphe 1, point b), du RGPD) et notre intérêt légitime à assurer la sécurité du serveur (art. 6, paragraphe 1, point f), du RGPD).
 
 ### Sortownia

@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-*Stand: 20. Dezember 2026*
+*Stand: 25. Dezember 2026*
 
 *Polska wersja: [Polityka prywatności](privacy.md). English: [Privacy Policy](privacy-en.md). The Polish text is the original; this page is its German translation.*
 
@@ -22,7 +22,7 @@ Kontakt in Datenschutzfragen: **arek@e-aw.pl**
 | App | Plattformen | Werbung | Vom Gerät gesendete Daten |
 |---|---|---|---|
 | **Imprezowy pakiet / Party Pack** | iOS, Android | Ja – Google AdMob | Technische Daten für Werbung (Abschnitt 4); die App selbst sendet keine Daten an uns |
-| **BZZT!** | iOS, Android | Nein | Spitzname und Avatar, anonyme Geräte-Kennung, Spiel- und Challenge-Ergebnisse – an den Spielserver (Abschnitt 5) |
+| **BZZT!** | iOS, Android | Nein | Spitzname und Avatar, anonyme Geräte-Kennung, Spiel- und Challenge-Ergebnisse, gesendete Meldungen – an den Spielserver (Abschnitt 5) |
 | **Sortownia** | iOS, Android | Ja – Google AdMob | Technische Daten für Werbung (Abschnitt 4); die App selbst sendet keine Daten an uns |
 
 *Imprezowy pakiet* ist der polnische Name der App, *Party Pack* ihr Name in den anderen Sprachen. Es handelt sich um dieselbe App.
@@ -70,16 +70,20 @@ Eine Party-Quizshow für mehrere Personen an einem Tisch (jeder spielt auf seine
 |---|---|
 | Vom Spieler gewählter Spitzname und Avatar (Emoji) | Anzeige des Spielers für andere im Raum und in Bestenlisten |
 | Anonyme Geräte-Kennung – ein von der App erzeugtes zufälliges Token; der Server speichert nur dessen Hash | Zuordnung von Challenge-Ergebnissen, Tagesserien und Bestenlisten-Plätzen zum Smartphone, ohne ein Konto anzulegen |
-| Spiel- und Challenge-Ergebnisse: Antworten, Antwortzeiten, Punkte, Daten | Punktewertung, Bestenlisten, Serie der täglichen Challenge |
+| Spiel- und Challenge-Ergebnisse: Antworten, Antwortzeiten, Punkte, Daten | Punktewertung, Bestenlisten, Serie der täglichen Challenge, Auswahl von Fragen ohne Wiederholungen und Fragenstatistik (z. B. „40 % der Spieler antworten richtig“) |
 | Raumname und Passwort, falls der Spieler sie festlegt | Raumliste und Passwortschutz; das Passwort wird nur als Hash gespeichert, und der Raum verschwindet nach dem Spiel vom Server |
 | IP-Adresse und technische Verbindungsdaten | Betrieb und Sicherheit des Servers; wir verknüpfen sie nicht mit dem Spitznamen |
 | Meldungen von Spielern: der gemeldete Spitzname, wer gemeldet hat (Geräte-Kennung), wo (Raum oder Bestenliste) und wann | Moderation – Prüfung der Meldung und gegebenenfalls Änderung eines anstößigen Spitznamens |
+| Duelle: Spitzname, Avatar, Ergebnis und Antworten aus der täglichen Challenge, aus der Sie das Duell verschicken, sowie die Ergebnisse der Personen, die es angenommen haben | Duell mit einem Freund mit denselben Fragen |
+| Fehlermeldungen zu Fragen: Grund, optionaler Kommentar, Sprache, Ort (Raum oder Challenge), Geräte-Kennung und Datum | Prüfung und Korrektur der Frage |
 
 - **Keine Werbung, keine Analyse-Tools und keine In-App-Käufe.** Wir verkaufen die Daten nicht und verwenden sie nicht für Werbung.
 - Der Spielserver gehört dem Entwickler. Die Verbindungen laufen über **Cloudflare** (Schutz und Weiterleitung des Datenverkehrs), das zu diesem Zweck die IP-Adresse verarbeitet.
 - Die Aufnahmen des Moderators, der die Fragen vorliest, werden aus den Fragetexten erstellt und enthalten keine Spielerdaten.
 - **Spitznamen und Raumnamen sind für andere Spieler sichtbar.** Der Server weist Texte mit Schimpfwörtern zurück. Sie können jeden Spieler in der App **melden** (tippen Sie ihn im Raum oder in der Bestenliste an → „Spitznamen melden“); wir prüfen die Meldung und ändern einen anstößigen Spitznamen in „Spieler“. Sie können auch an **arek@e-aw.pl** schreiben.
 - **Blockieren** („Spieler blockieren“) blendet den Spitznamen und den Avatar dieser Person auf Ihrem Smartphone aus. Die Liste der blockierten Spieler wird nur auf dem Gerät gespeichert und geht nicht an den Server; Sie verwalten sie in den Einstellungen.
+- **Ein Duell-Link funktioniert für alle, die ihn haben.** Wer ihn öffnet (auch im Browser), sieht Spitznamen, Avatar und Ergebnis des Herausforderers und während des Spiels dessen Antworten. Der Link entsteht erst, wenn Sie „Freund herausfordern“ wählen.
+- **Ergebniskarten** (Bilder zum Teilen) werden auf dem Smartphone erstellt. Sie gelangen nur dorthin, wohin Sie sie selbst senden.
 - Die **Kamera** wird nur zum Scannen des QR-Codes des Raums verwendet; das Bild verlässt das Smartphone nie.
 - **Benachrichtigungen** (die Erinnerung an die tägliche Challenge) sind optional und werden auf dem Smartphone ohne Server geplant.
 - Einstellungen (Töne, Vibration, Erinnerungszeit) werden nur auf dem Gerät gespeichert.
@@ -87,8 +91,9 @@ Eine Party-Quizshow für mehrere Personen an einem Tisch (jeder spielt auf seine
 **Wie lange wir Daten speichern und wie Sie sie löschen**
 
 - Wir speichern die Daten des Gerätekontos und die Ergebnisse, solange Sie sie nutzen oder bis Sie sie löschen.
-- Sie können sie jederzeit in der App löschen: **Einstellungen → Konto und Daten löschen**. Challenge-Ergebnisse, die Serie und die Bestenlisten-Plätze verschwinden vom Server, Spitzname und Avatar vom Smartphone.
+- Sie können sie jederzeit in der App löschen: **Einstellungen → Konto und Daten löschen**. Challenge-Ergebnisse, die Serie, die Bestenlisten-Plätze und die von Ihnen erstellten Duelle verschwinden vom Server, Spitzname und Avatar vom Smartphone.
 - Die Ergebnisse von Mehrspieler-Partien gehören allen Spielern im Raum; nach dem Löschen Ihres Kontos bleiben sie dort daher ohne Spitznamen und ohne jede Verbindung zu Ihrem Smartphone erhalten.
+- Von Ihnen gesendete Meldungen bleiben ohne Verbindung zu Ihrem Smartphone erhalten. Bitte geben Sie in Kommentaren keine personenbezogenen Daten an.
 - Rechtsgrundlage: Erbringung des von Ihnen gewünschten Spieldienstes (Art. 6 Abs. 1 lit. b DSGVO) und unser berechtigtes Interesse an der Sicherheit des Servers (Art. 6 Abs. 1 lit. f DSGVO).
 
 ### Sortownia

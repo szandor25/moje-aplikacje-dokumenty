@@ -39,16 +39,22 @@ Eine Party-Quizshow: Mehrere Personen spielen an einem Tisch, jede auf ihrem eig
 
 **Häufig gestellte Fragen**
 
-- **Wie spiele ich mit Freunden?** Eine Person wählt „Raum erstellen“, die anderen wählen „Spiel beitreten“ und geben den 6-stelligen Code ein oder scannen den QR-Code auf dem Bildschirm des Gastgebers. Das Spiel benötigt auf jedem Smartphone Internet.
+- **Wie spiele ich mit Freunden?** Eine Person wählt „Raum erstellen“, die anderen wählen „Spiel beitreten“ und geben den 6-stelligen Code ein oder scannen den QR-Code auf dem Bildschirm des Gastgebers. Freunden an einem anderen Ort kann der Gastgeber über „Link teilen“ einen Link schicken. Das Spiel benötigt auf jedem Smartphone Internet.
 - **Wie wähle ich den Schwierigkeitsgrad?** Beim Erstellen eines Raums: Gemischt, Leicht, Mittel, Schwer oder Experte. Schwerere Fragen bringen mehr Punkte und geben mehr Zeit zum Antworten.
+- **Wie wähle ich die Fragenkategorien?** Markieren Sie beim Erstellen eines Raums im Bereich „Kategorien“ eine beliebige Auswahl oder lassen Sie „Alle“ stehen. Wenn die gewählten Kategorien weniger Fragen haben als das Spiel Runden, weist die App darauf hin.
 - **Ich komme nicht in einen Raum.** Prüfen Sie den Code; einem bereits gestarteten Spiel kann man nicht beitreten. Für einen Raum mit Passwort brauchen Sie das Passwort vom Gastgeber.
 - **Ich kann meinen Spitznamen nicht festlegen.** Spitznamen mit Schimpfwörtern werden abgelehnt. Ändern Sie Ihren Spitznamen im Profil (der Avatar unten links auf dem Hauptbildschirm).
 - **Ich höre den Moderator nicht.** Prüfen Sie die Lautstärke und den Stummschalter sowie die Option „Stimme des Moderators“ in den Einstellungen. Der Moderator liest nur Fragen vor, zu denen es eine Aufnahme gibt.
 - **Meine Verbindung ist während des Spiels abgebrochen.** Öffnen Sie die App erneut – Sie kehren in dieselbe Runde zurück.
 - **Ich bekomme keine Erinnerungen an die tägliche Challenge.** Aktivieren Sie sie unter Einstellungen → Erinnerungen und erlauben Sie Benachrichtigungen in den Smartphone-Einstellungen.
+- **Wie funktionieren Duelle?** Wählen Sie nach der täglichen Challenge „Freund herausfordern“ und verschicken Sie den Link. Ihr Freund spielt dieselben 10 Fragen und sieht nach jeder Antwort, was die andere Person geantwortet hat. Sie müssen nicht gleichzeitig spielen. Ein Duell verbraucht die tägliche Challenge nicht und zählt weder für die Bestenliste noch für die Serie. Die Ergebnisse finden Sie unter Solo → „Duelle“.
+- **Was ist ein Serienschild?** Ein Schild 🛡️ rettet Ihre Serie an einem verpassten Tag. Sie erhalten alle 7 Serientage eines und können höchstens 2 aufheben. Es wird automatisch verbraucht, wenn Sie nach einer Pause zur täglichen Challenge zurückkehren.
+- **Wie teile ich mein Ergebnis?** Wählen Sie nach einer Challenge „Teilen“ und nach einem Spiel im Raum „Podium teilen“. Die App erstellt eine Ergebniskarte als Bild; Sie können auch nur den Text senden.
+- **Wie ändere ich die Sprache?** Einstellungen → Sprache. Die App ist auf Polnisch und Englisch verfügbar; standardmäßig richtet sie sich nach der Sprache des Smartphones, sonst verwendet sie Englisch.
 - **Wie lösche ich meine Daten?** Einstellungen → „Konto und Daten löschen“. Dadurch werden Ihre Ergebnisse, die Serie und die Bestenlisten-Plätze vom Server und Ihr Spitzname vom Smartphone entfernt.
 - **Jemand hat einen anstößigen Spitznamen.** Tippen Sie den Spieler im Raum oder in der Bestenliste an und wählen Sie „Spitznamen melden“ – wir prüfen die Meldung und ändern den Spitznamen. Sie können auch an **arek@e-aw.pl** schreiben.
 - **Wie blockiere ich einen Spieler?** Tippen Sie ihn im Raum oder in der Bestenliste an und wählen Sie „Spieler blockieren“. Sie sehen ihn dann als „Blockierter Spieler“. In den Einstellungen → „Blockierte Spieler“ können Sie die Blockierung aufheben.
+- **Eine Frage enthält einen Fehler.** Wählen Sie unter dem Ergebnis der Frage „Problem mit dieser Frage melden“, geben Sie einen Grund an und ergänzen Sie bei Bedarf einen Kommentar. Wir prüfen und korrigieren die Frage.
 
 ### Sortownia
 

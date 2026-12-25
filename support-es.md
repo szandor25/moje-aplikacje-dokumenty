@@ -39,16 +39,22 @@ Un concurso de preguntas para fiestas: varias personas juegan en una misma mesa,
 
 **Preguntas frecuentes**
 
-- **¿Cómo juego con amigos?** Una persona elige «Crear sala», las demás eligen «Unirse a la partida» e introducen el código de 6 dígitos o escanean el código QR de la pantalla del anfitrión. El juego necesita internet en todos los teléfonos.
+- **¿Cómo juego con amigos?** Una persona elige «Crear sala», las demás eligen «Unirse a la partida» e introducen el código de 6 dígitos o escanean el código QR de la pantalla del anfitrión. Para invitar a amigos que están en otro lugar, el anfitrión puede enviar un enlace con «Compartir enlace». El juego necesita internet en todos los teléfonos.
 - **¿Cómo elijo la dificultad?** Al crear una sala: Mixta, Fácil, Media, Difícil o Experta. Las preguntas más difíciles valen más puntos y dan más tiempo para responder.
+- **¿Cómo elijo las categorías de preguntas?** Al crear una sala, marca las que quieras en la sección «Categorías» o deja «Todas». Si las categorías elegidas tienen menos preguntas que rondas la partida, la aplicación te avisará.
 - **No puedo unirme a una sala.** Comprueba el código; no es posible unirse a una partida que ya ha empezado. Una sala con contraseña requiere la contraseña del anfitrión.
 - **No puedo establecer mi apodo.** Los apodos con palabras malsonantes se rechazan. Cambia tu apodo en tu perfil (el avatar de la esquina inferior izquierda de la pantalla principal).
 - **No oigo al presentador.** Comprueba el volumen y el interruptor de silencio, y la opción «Voz del presentador» en Ajustes. El presentador lee solo las preguntas que tienen grabación.
 - **Se cortó mi conexión durante una partida.** Abre la aplicación de nuevo: volverás a la misma ronda.
 - **No recibo recordatorios del reto diario.** Actívalos en Ajustes → Recordatorios y permite las notificaciones en los ajustes del teléfono.
+- **¿Cómo funcionan los duelos?** Después del reto diario, elige «Retar a un amigo» y envía el enlace. Tu amigo juega las mismas 10 preguntas y, tras cada respuesta, ve qué contestó la otra persona. No hace falta jugar al mismo tiempo. Un duelo no gasta el reto diario ni cuenta para la clasificación o la racha. Encontrarás los resultados en Solo → «Duelos».
+- **¿Qué es un escudo de racha?** Un escudo 🛡️ salva tu racha por un día perdido. Recibes uno cada 7 días de racha y puedes guardar 2 como máximo. Se usa automáticamente cuando vuelves al reto diario tras una pausa.
+- **¿Cómo comparto mi resultado?** Después de un reto elige «Compartir» y, después de una partida en sala, «Compartir podio». La aplicación prepara una tarjeta con el resultado como imagen; también puedes enviar solo el texto.
+- **¿Cómo cambio el idioma?** Ajustes → Idioma. La aplicación está disponible en polaco e inglés; por defecto usa el idioma del teléfono y, si no lo tiene, el inglés.
 - **¿Cómo elimino mis datos?** Ajustes → «Eliminar cuenta y datos». Elimina del servidor tus resultados, tu racha y tus puestos en las clasificaciones, y tu apodo del teléfono.
 - **Alguien tiene un apodo ofensivo.** Pulsa sobre ese jugador en la sala o en la clasificación y elige «Denunciar apodo»: revisaremos la denuncia y cambiaremos el apodo. También puedes escribir a **arek@e-aw.pl**.
 - **¿Cómo bloqueo a un jugador?** Pulsa sobre él en la sala o en la clasificación y elige «Bloquear jugador». Lo verás como «Jugador bloqueado». Puedes desbloquearlo en Ajustes → «Jugadores bloqueados».
+- **Una pregunta contiene un error.** Debajo del resultado de la pregunta elige «Informar de un problema con esta pregunta», selecciona un motivo y, si quieres, añade un comentario. Revisaremos la pregunta y la corregiremos.
 
 ### Sortownia
 

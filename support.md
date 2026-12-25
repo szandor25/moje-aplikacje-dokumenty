@@ -39,16 +39,22 @@ Teleturniej imprezowy: kilka osób gra przy jednym stole, każdy na swoim telefo
 
 **Najczęstsze pytania**
 
-- **Jak zagrać ze znajomymi?** Jedna osoba wybiera „Utwórz pokój”, pozostali „Dołącz do gry” i wpisują 6-cyfrowy kod albo skanują kod QR z ekranu gospodarza. Gra potrzebuje internetu na każdym telefonie.
+- **Jak zagrać ze znajomymi?** Jedna osoba wybiera „Utwórz pokój”, pozostali „Dołącz do gry” i wpisują 6-cyfrowy kod albo skanują kod QR z ekranu gospodarza. Znajomym, którzy są gdzie indziej, gospodarz może wysłać link przyciskiem „Udostępnij link”. Gra potrzebuje internetu na każdym telefonie.
 - **Jak wybrać poziom trudności?** Przy tworzeniu pokoju: Mieszany, Łatwy, Średni, Trudny albo Ekspert. Trudniejsze pytania są warte więcej punktów i mają więcej czasu na odpowiedź.
+- **Jak wybrać kategorie pytań?** Przy tworzeniu pokoju, w sekcji „Kategorie”, zaznacz dowolny zestaw albo zostaw „Wszystkie”. Jeśli wybrane kategorie mają mniej pytań niż gra rund, aplikacja o tym ostrzeże.
 - **Nie mogę dołączyć do pokoju.** Sprawdź kod; gry, która już się zaczęła, nie da się dołączyć. Pokój z hasłem wymaga hasła od gospodarza.
 - **Nie mogę ustawić nicku.** Nicki z wulgaryzmami są odrzucane. Zmień nick w profilu (avatar w lewym dolnym rogu ekranu głównego).
 - **Nie słychać lektora.** Sprawdź głośność i przełącznik ciszy, a w Ustawieniach opcję „Głos prowadzącego”. Lektor czyta tylko pytania, które mają nagranie.
 - **Zerwało mi połączenie w trakcie gry.** Otwórz aplikację ponownie – wrócisz do tej samej rundy.
 - **Nie przychodzą przypomnienia o wyzwaniu dnia.** Włącz je w Ustawieniach → Przypomnienia i zezwól na powiadomienia w ustawieniach telefonu.
+- **Jak działają pojedynki?** Po wyzwaniu dnia wybierz „Wyzwij znajomego” i wyślij link. Znajomy gra te same 10 pytań, a po każdej odpowiedzi widzi, co odpowiedziała druga osoba. Nie musicie grać w tym samym czasie. Pojedynek nie zużywa wyzwania dnia i nie liczy się do rankingu ani serii. Wyniki znajdziesz w Solo → „Pojedynki”.
+- **Co to jest Tarcza Serii?** Tarcza 🛡️ ratuje serię za jeden opuszczony dzień. Dostajesz ją co 7 dni serii, a w zapasie możesz mieć najwyżej 2. Zużywa się sama, gdy wrócisz do wyzwania dnia po przerwie.
+- **Jak pochwalić się wynikiem?** Po wyzwaniu wybierz „Udostępnij”, a po grze w pokoju „Udostępnij podium”. Aplikacja przygotuje kartę z wynikiem jako obrazek; możesz też wysłać sam tekst.
+- **Jak zmienić język?** Ustawienia → Język. Aplikacja jest dostępna po polsku i angielsku; domyślnie używa języka telefonu, a gdy go nie ma – angielskiego.
 - **Jak usunąć swoje dane?** Ustawienia → „Usuń konto i dane”. Usuwa wyniki, serię i miejsca w rankingach z serwera oraz nick z telefonu.
 - **Ktoś ma obraźliwy nick.** Dotknij tego gracza w pokoju albo w rankingu i wybierz „Zgłoś nick” – sprawdzimy zgłoszenie i zmienimy nick. Możesz też napisać na **arek@e-aw.pl**.
 - **Jak zablokować gracza?** Dotknij go w pokoju albo w rankingu i wybierz „Zablokuj gracza”. Zobaczysz go jako „Zablokowany gracz”. Odblokujesz w Ustawieniach → „Zablokowani gracze”.
+- **W pytaniu jest błąd.** Pod wynikiem pytania wybierz „Zgłoś błąd w pytaniu”, zaznacz powód i ewentualnie dopisz komentarz. Sprawdzimy pytanie i je poprawimy.
 
 ### Sortownia
 
