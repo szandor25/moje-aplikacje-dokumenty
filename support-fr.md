@@ -82,9 +82,9 @@ Un jeu de réflexion : touchez les carreaux et le vent les emporte dans le sens 
 - **À quoi servent les moulinets ?** Quand un carreau voisin d'un moulinet s'envole, le moulinet fait tourner ses voisins ronds d'un quart de tour. Maintenez un moulinet appuyé pour voir comment ils vont tourner. Les longs carreaux ne tournent pas.
 - **Tous les niveaux ont-ils une solution ?** Oui – chaque niveau est vérifié par ordinateur avant d'être ajouté au jeu.
 - **Je suis bloqué. Que faire ?** Revenez en arrière avec « Annuler » (sans limite) ou utilisez « Indice ». Trois indices sont gratuits ; vous en obtenez d'autres en regardant une vidéo. Si la position actuelle n'a plus de solution, le jeu vous le dit et n'utilise pas d'indice. « Rejouer » recommence le niveau.
-- **Comment changer la langue ou les couleurs ?** « Niveaux » → « Langue » ou « Couleurs ».
-- **Le jeu a-t-il besoin d'Internet ?** Non. Internet sert uniquement à afficher les publicités, grâce auxquelles le jeu est gratuit. Vous pouvez modifier votre consentement dans « Niveaux » → « À propos » → « Confidentialité des publicités » (dans l'UE).
-- **Où trouver le numéro de version ?** « Niveaux » → « À propos ».
+- **Comment changer la langue ou les couleurs ?** ⚙ (Réglages) → « Langue » ou « Couleurs ».
+- **Le jeu a-t-il besoin d'Internet ?** Non. Internet sert uniquement à afficher les publicités, grâce auxquelles le jeu est gratuit. Vous pouvez modifier votre consentement dans ⚙ (Réglages) → « À propos » → « Confidentialité des publicités » (dans l'UE).
+- **Où trouver le numéro de version ?** ⚙ (Réglages) → « À propos ».
 - **Ma progression sera-t-elle transférée sur un nouveau téléphone ?** Non. La progression est enregistrée uniquement sur l'appareil et supprimée lors de la désinstallation du jeu.
 
 ---

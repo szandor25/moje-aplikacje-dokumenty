@@ -82,9 +82,9 @@ Ein Denkspiel: Tippen Sie auf die Kacheln, und der Wind trägt sie in Pfeilricht
 - **Was machen die Windräder?** Fliegt eine Kachel neben einem Windrad davon, dreht es seine runden Nachbarn um eine Vierteldrehung. Halten Sie ein Windrad gedrückt, um zu sehen, wie sie sich drehen. Lange Kacheln drehen sich nicht.
 - **Ist jedes Level lösbar?** Ja – jedes Level wird vom Computer geprüft, bevor es ins Spiel kommt.
 - **Ich komme nicht weiter. Was nun?** Nehmen Sie Züge mit „Zurück“ zurück (unbegrenzt) oder nutzen Sie „Tipp“. Drei Tipps sind kostenlos, weitere erhalten Sie nach dem Ansehen eines Videos. Ist die aktuelle Stellung nicht mehr lösbar, sagt Ihnen das Spiel Bescheid und verbraucht keinen Tipp. „Neustart“ beginnt das Level von vorn.
-- **Wie ändere ich Sprache oder Farben?** „Level“ → „Sprache“ oder „Farben“.
-- **Braucht das Spiel Internet?** Nein. Das Internet wird nur für die Werbung genutzt, durch die das Spiel kostenlos ist. Ihre Einwilligung zur Werbung ändern Sie unter „Level“ → „Info“ → „Datenschutz bei Werbung“ (in der EU).
-- **Wo finde ich die Versionsnummer?** „Level“ → „Info“.
+- **Wie ändere ich Sprache oder Farben?** ⚙ (Einstellungen) → „Sprache“ oder „Farben“.
+- **Braucht das Spiel Internet?** Nein. Das Internet wird nur für die Werbung genutzt, durch die das Spiel kostenlos ist. Ihre Einwilligung zur Werbung ändern Sie unter ⚙ (Einstellungen) → „Info“ → „Datenschutz bei Werbung“ (in der EU).
+- **Wo finde ich die Versionsnummer?** ⚙ (Einstellungen) → „Info“.
 - **Wird mein Fortschritt auf ein neues Smartphone übertragen?** Nein. Der Fortschritt wird nur auf dem Gerät gespeichert und beim Deinstallieren des Spiels gelöscht.
 
 ---

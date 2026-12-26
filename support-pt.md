@@ -82,9 +82,9 @@ Um jogo de lógica: toque nos azulejos e o vento os leva para onde as setas apon
 - **Para que servem os cata-ventos?** Quando um azulejo ao lado de um cata-vento voa, o cata-vento dá um quarto de volta nos vizinhos redondos. Segure um cata-vento para ver como eles vão girar. Azulejos longos não giram.
 - **Todos os níveis podem ser concluídos?** Sim – cada nível é verificado por computador antes de entrar no jogo.
 - **Travei. E agora?** Volte jogadas com "Desfazer" (sem limite) ou use "Dica". Três dicas são gratuitas, e você ganha mais assistindo a um vídeo. Se a posição atual não tem mais solução, o jogo avisa e não gasta nenhuma dica. "Reiniciar" recomeça o nível.
-- **Como mudo o idioma ou as cores?** "Níveis" → "Idioma" ou "Cores".
-- **O jogo precisa de internet?** Não. A internet só é usada para exibir anúncios, que mantêm o jogo gratuito. Você pode alterar seu consentimento em "Níveis" → "Sobre" → "Privacidade dos anúncios" (na UE).
-- **Onde vejo o número da versão?** "Níveis" → "Sobre".
+- **Como mudo o idioma ou as cores?** ⚙ (Configurações) → "Idioma" ou "Cores".
+- **O jogo precisa de internet?** Não. A internet só é usada para exibir anúncios, que mantêm o jogo gratuito. Você pode alterar seu consentimento em ⚙ (Configurações) → "Sobre" → "Privacidade dos anúncios" (na UE).
+- **Onde vejo o número da versão?** ⚙ (Configurações) → "Sobre".
 - **Meu progresso vai para um celular novo?** Não. O progresso fica salvo apenas no dispositivo e é apagado quando você desinstala o jogo.
 
 ---

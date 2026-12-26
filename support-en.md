@@ -82,9 +82,9 @@ A puzzle game: tap the tiles and the wind carries them where their arrows point.
 - **What do the pinwheels do?** When a tile next to a pinwheel flies off, the pinwheel gives its round neighbors a quarter turn. Hold a pinwheel to see how they will turn. Long tiles do not turn.
 - **Can every level be completed?** Yes – every level is checked by a computer before it goes into the game.
 - **I'm stuck. What now?** Take moves back with "Undo" (no limit) or use "Hint". Three hints are free, and you get more by watching a video. If the current board can no longer be solved, the game tells you so and does not use up a hint. "Restart" starts the level over.
-- **How do I change the language or colors?** "Levels" → "Language" or "Colors".
-- **Does the game need the internet?** No. The internet is only used to show ads, which keep the game free. You can change your ad consent in "Levels" → "About" → "Ad privacy settings" (in the EU).
-- **Where is the version number?** "Levels" → "About".
+- **How do I change the language or colors?** ⚙ (Settings) → "Language" or "Colors".
+- **Does the game need the internet?** No. The internet is only used to show ads, which keep the game free. You can change your ad consent in ⚙ (Settings) → "About" → "Ad privacy settings" (in the EU).
+- **Where is the version number?** ⚙ (Settings) → "About".
 - **Will my progress move to a new phone?** No. Progress is saved only on the device and is removed when you uninstall the game.
 
 ---

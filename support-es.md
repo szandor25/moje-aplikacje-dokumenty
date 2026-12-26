@@ -82,9 +82,9 @@ Un juego de lógica: toca los azulejos y el viento se los lleva hacia donde apun
 - **¿Para qué sirven los molinillos?** Cuando un azulejo junto a un molinillo sale volando, el molinillo da un cuarto de vuelta a sus vecinos redondos. Mantén pulsado un molinillo para ver cómo girarán. Los azulejos largos no giran.
 - **¿Se pueden completar todos los niveles?** Sí: un ordenador comprueba cada nivel antes de incluirlo en el juego.
 - **Me he atascado. ¿Qué hago?** Retrocede con «Deshacer» (sin límite) o usa «Pista». Tres pistas son gratuitas y consigues más viendo un vídeo. Si la posición actual ya no tiene solución, el juego te lo dice y no gasta ninguna pista. «Reiniciar» empieza el nivel de nuevo.
-- **¿Cómo cambio el idioma o los colores?** «Niveles» → «Idioma» o «Colores».
-- **¿El juego necesita internet?** No. Internet solo se usa para mostrar anuncios, gracias a los cuales el juego es gratuito. Puedes cambiar tu consentimiento en «Niveles» → «Acerca de» → «Privacidad de los anuncios» (en la UE).
-- **¿Dónde está el número de versión?** «Niveles» → «Acerca de».
+- **¿Cómo cambio el idioma o los colores?** ⚙ (Ajustes) → «Idioma» o «Colores».
+- **¿El juego necesita internet?** No. Internet solo se usa para mostrar anuncios, gracias a los cuales el juego es gratuito. Puedes cambiar tu consentimiento en ⚙ (Ajustes) → «Acerca de» → «Privacidad de los anuncios» (en la UE).
+- **¿Dónde está el número de versión?** ⚙ (Ajustes) → «Acerca de».
 - **¿Mi progreso pasará a un teléfono nuevo?** No. El progreso se guarda solo en el dispositivo y se elimina al desinstalar el juego.
 
 ---
