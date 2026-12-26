@@ -109,7 +109,7 @@ Um quiz show de festa para várias pessoas à mesma mesa (cada uma joga no próp
 - Um jogo de lógica em que você tira os azulejos de um terraço na ordem que o limpa por completo. Em polonês ele se chama *Szlaki Zefira* e, nos outros idiomas, *Zephyr Tiles*. Funciona sem internet.
 - **Contém anúncios do Google AdMob** – veja a seção 4: anúncios premiados que você assiste apenas se quiser (uma dica, quando as três gratuitas acabam) e anúncios em tela cheia entre alguns níveis. Os anúncios são limitados a conteúdo adequado para todos (classificação G). Não contém análises (analytics) nem compras no aplicativo.
 - O próprio aplicativo **não envia nenhum dado para nós**. O progresso (níveis concluídos, número de dicas gratuitas) e as configurações (som, paleta de cores, idioma, qualidade gráfica) são salvos apenas localmente no dispositivo (veja a seção 3) e são apagados quando você desinstala o jogo.
-- Você pode alterar seu consentimento para anúncios no jogo: *Níveis → Sobre → Privacidade dos anúncios*. No iOS o jogo não pede permissão de rastreamento, portanto os anúncios não usam o IDFA.
+- Você pode alterar seu consentimento para anúncios no jogo: *Níveis → Sobre → Privacidade dos anúncios*. No iOS o jogo pede permissão de rastreamento uma única vez, em uma janela do sistema. Sem essa permissão, os anúncios não usam o IDFA. Você pode mudar sua decisão nos ajustes do sistema.
 - Está disponível em polonês, inglês, alemão, francês, italiano, português, russo e espanhol.
 
 ## 6. Crianças

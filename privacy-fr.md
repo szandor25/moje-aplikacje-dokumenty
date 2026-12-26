@@ -109,7 +109,7 @@ Un quiz festif pour plusieurs personnes autour d'une même table (chacun joue su
 - Un jeu de réflexion qui consiste à faire partir des carreaux d'une terrasse dans l'ordre qui la dégage entièrement. Il s'appelle *Szlaki Zefira* en polonais et *Zephyr Tiles* dans les autres langues. Il fonctionne sans Internet.
 - **Contient des publicités Google AdMob** – voir la section 4 : des publicités avec récompense, que vous regardez uniquement si vous le choisissez (un indice, une fois les trois indices gratuits épuisés), et des publicités plein écran entre certains niveaux. Les publicités sont limitées à des contenus adaptés à tous (catégorie G). Ne contient ni outils d'analyse, ni achats intégrés.
 - L'application elle-même **ne nous envoie aucune donnée**. La progression (niveaux terminés, nombre d'indices gratuits) et les réglages (son, palette de couleurs, langue, qualité graphique) sont enregistrés uniquement en local sur l'appareil (voir la section 3) et sont supprimés lors de la désinstallation du jeu.
-- Vous pouvez modifier votre consentement publicitaire dans le jeu : *Niveaux → À propos → Confidentialité des publicités*. Sur iOS, le jeu ne demande pas l'autorisation de suivi ; les publicités n'utilisent donc pas l'IDFA.
+- Vous pouvez modifier votre consentement publicitaire dans le jeu : *Niveaux → À propos → Confidentialité des publicités*. Sur iOS, le jeu demande une seule fois l'autorisation de suivi, dans une fenêtre du système. Sans cette autorisation, les publicités n'utilisent pas l'IDFA. Vous pouvez modifier votre choix dans les réglages du système.
 - Elle est disponible en polonais, anglais, allemand, français, italien, portugais, russe et espagnol.
 
 ## 6. Enfants

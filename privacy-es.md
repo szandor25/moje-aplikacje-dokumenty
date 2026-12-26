@@ -109,7 +109,7 @@ Un concurso de preguntas para fiestas, para varias personas en una misma mesa (c
 - Un juego de lógica que consiste en hacer salir los azulejos de una terraza en el orden que la despeja por completo. En polaco se llama *Szlaki Zefira* y en los demás idiomas *Zephyr Tiles*. Funciona sin internet.
 - **Contiene anuncios de Google AdMob** – consulta la sección 4: anuncios con recompensa, que ves solo si tú lo eliges (una pista, cuando se acaban las tres gratuitas), y anuncios a pantalla completa entre algunos niveles. Los anuncios se limitan a contenidos aptos para todos (categoría G). No contiene análisis de uso ni compras integradas.
 - La propia aplicación **no nos envía ningún dato**. El progreso (niveles completados, número de pistas gratuitas) y los ajustes (sonido, paleta de colores, idioma, calidad gráfica) se guardan solo localmente en el dispositivo (consulta la sección 3) y se eliminan al desinstalar el juego.
-- Puedes cambiar tu consentimiento publicitario en el juego: *Niveles → Acerca de → Privacidad de los anuncios*. En iOS el juego no pide permiso de seguimiento, por lo que los anuncios no usan el IDFA.
+- Puedes cambiar tu consentimiento publicitario en el juego: *Niveles → Acerca de → Privacidad de los anuncios*. En iOS el juego pide permiso de seguimiento una sola vez, en una ventana del sistema. Sin ese permiso los anuncios no usan el IDFA. Puedes cambiar tu decisión en los ajustes del sistema.
 - Está disponible en polaco, inglés, alemán, francés, italiano, portugués, ruso y español.
 
 ## 6. Menores

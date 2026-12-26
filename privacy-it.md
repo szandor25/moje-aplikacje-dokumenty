@@ -55,7 +55,7 @@ Maggiori informazioni: [Come Google utilizza i dati delle app dei partner](https
 - Un gioco di logica in cui si fanno volare via le piastrelle da una terrazza nell'ordine che la libera del tutto. In polacco si chiama *Szlaki Zefira*, nelle altre lingue *Zephyr Tiles*. Funziona senza internet.
 - **Contiene annunci di Google AdMob** – vedi la sezione 4: annunci con premio, che guardi solo se lo scegli tu (un aiuto, quando i tre gratuiti sono finiti), e annunci a schermo intero tra alcuni livelli. Gli annunci sono limitati a contenuti adatti a tutti (categoria G). Non contiene strumenti di analisi né acquisti in-app.
 - L'app stessa **non ci invia alcun dato**. I progressi (livelli completati, numero di aiuti gratuiti) e le impostazioni (suono, palette di colori, lingua, qualità grafica) vengono salvati solo sul dispositivo (vedi la sezione 3) ed eliminati quando disinstalli il gioco.
-- Puoi modificare il consenso agli annunci nel gioco: *Livelli → Info → Privacy degli annunci*. Su iOS il gioco non chiede l'autorizzazione al tracciamento, quindi gli annunci non usano l'IDFA.
+- Puoi modificare il consenso agli annunci nel gioco: *Livelli → Info → Privacy degli annunci*. Su iOS il gioco chiede una sola volta, in una finestra di sistema, l'autorizzazione al tracciamento. Senza questa autorizzazione gli annunci non usano l'IDFA. Puoi cambiare la tua scelta nelle impostazioni del sistema.
 - È disponibile in polacco, inglese, tedesco, francese, italiano, portoghese, russo e spagnolo.
 
 ## 6. Minori

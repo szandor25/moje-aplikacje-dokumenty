@@ -113,7 +113,7 @@ Teleturniej imprezowy dla kilku osób przy jednym stole (każdy gra na swoim tel
 - Gra logiczna: odsyłanie płytek z tarasu w kolejności, która uprzątnie całą planszę. W innych językach nosi nazwę *Zephyr Tiles*. Działa bez internetu.
 - **Zawiera reklamy Google AdMob** – zob. punkt 4: reklamy z nagrodą, które oglądasz tylko wtedy, gdy sam wybierzesz (podpowiedź po wykorzystaniu trzech darmowych), oraz reklamy pełnoekranowe między niektórymi poziomami. Reklamy są ograniczone do treści odpowiednich dla wszystkich (kategoria G). Gra nie zawiera analityki ani zakupów w aplikacji.
 - Sama aplikacja **nie wysyła nam żadnych danych**. Postęp (ukończone poziomy, liczba darmowych podpowiedzi) oraz ustawienia (dźwięk, paleta kolorów, język, jakość grafiki) są zapisywane tylko lokalnie na urządzeniu (zob. punkt 3) i znikają po odinstalowaniu gry.
-- Zgodę na reklamy zmienisz w grze: *Poziomy → O grze → Ustawienia prywatności reklam*. W iOS gra nie prosi o zgodę na śledzenie, więc reklamy nie korzystają z IDFA.
+- Zgodę na reklamy zmienisz w grze: *Poziomy → O grze → Ustawienia prywatności reklam*. W iOS gra raz pyta systemowym oknem o zgodę na śledzenie. Bez tej zgody reklamy nie korzystają z IDFA. Decyzję zmienisz w Ustawieniach systemu.
 - Jest dostępna po polsku, angielsku, niemiecku, francusku, włosku, portugalsku, rosyjsku i hiszpańsku.
 
 ## 6. Dzieci

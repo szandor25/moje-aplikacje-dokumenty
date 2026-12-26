@@ -109,7 +109,7 @@ A party quiz show for several people at one table (everyone plays on their own p
 - A puzzle game about sending tiles off a terrace in the order that clears the whole board. *Szlaki Zefira* is its Polish name and *Zephyr Tiles* its name in other languages. It works without the internet.
 - **Contains Google AdMob ads** – see section 4: rewarded ads that you watch only when you choose to (a hint, once the three free ones are used up), and full-screen ads between some levels. Ads are limited to content suitable for everyone (G rating). It contains no analytics and no in-app purchases.
 - The app itself **sends no data to us**. Progress (completed levels, number of free hints) and settings (sound, color theme, language, graphics quality) are saved only locally on the device (see section 3) and are removed when you uninstall the game.
-- You can change your ad consent in the game: *Levels → About → Ad privacy settings*. On iOS the game does not ask for permission to track, so ads do not use the IDFA.
+- You can change your ad consent in the game: *Levels → About → Ad privacy settings*. On iOS the game asks once, in a system prompt, for permission to track. Without that permission ads do not use the IDFA. You can change your decision in the system Settings.
 - It is available in Polish, English, German, French, Italian, Portuguese, Russian and Spanish.
 
 ## 6. Children

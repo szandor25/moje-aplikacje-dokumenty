@@ -109,7 +109,7 @@ Eine Party-Quizshow für mehrere Personen an einem Tisch (jeder spielt auf seine
 - Ein Denkspiel, in dem Kacheln in der richtigen Reihenfolge von einer Terrasse geschickt werden. Auf Polnisch heißt es *Szlaki Zefira*, in den anderen Sprachen *Zephyr Tiles*. Es funktioniert ohne Internet.
 - **Enthält Werbung von Google AdMob** – siehe Abschnitt 4: Werbung mit Belohnung, die Sie nur ansehen, wenn Sie es selbst wählen (ein Tipp, sobald die drei kostenlosen aufgebraucht sind), sowie Vollbildanzeigen zwischen manchen Leveln. Die Werbung ist auf Inhalte beschränkt, die für alle geeignet sind (Kategorie G). Enthält keine Analyse-Tools und keine In-App-Käufe.
 - Die App selbst **sendet keine Daten an uns**. Der Fortschritt (geschaffte Level, Anzahl der kostenlosen Tipps) und die Einstellungen (Ton, Farbwelt, Sprache, Grafikqualität) werden nur lokal auf dem Gerät gespeichert (siehe Abschnitt 3) und beim Deinstallieren des Spiels gelöscht.
-- Ihre Einwilligung zur Werbung ändern Sie im Spiel: *Level → Info → Datenschutz bei Werbung*. Unter iOS bittet das Spiel nicht um die Erlaubnis zum Tracking, daher verwendet die Werbung die IDFA nicht.
+- Ihre Einwilligung zur Werbung ändern Sie im Spiel: *Level → Info → Datenschutz bei Werbung*. Unter iOS fragt das Spiel einmal über eine Systemabfrage nach der Erlaubnis zum Tracking. Ohne diese Erlaubnis verwendet die Werbung die IDFA nicht. Ihre Entscheidung können Sie in den Systemeinstellungen ändern.
 - Die App ist auf Polnisch, Englisch, Deutsch, Französisch, Italienisch, Portugiesisch, Russisch und Spanisch verfügbar.
 
 ## 6. Kinder
