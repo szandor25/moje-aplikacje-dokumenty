@@ -72,6 +72,21 @@ Un jeu de réflexion : transvasez des potions colorées pour qu'il ne reste qu'u
 - **Le jeu a-t-il besoin d'Internet ?** Non. Internet sert uniquement à afficher les publicités qui rendent le jeu gratuit. Vous pouvez modifier votre consentement dans les Réglages → « Confidentialité des annonces » (dans l'UE).
 - **Ma progression sera-t-elle transférée sur un nouveau téléphone ?** Non. La progression est enregistrée uniquement sur l'appareil et supprimée lors de la désinstallation du jeu.
 
+### Zephyr Tiles (Szlaki Zefira)
+
+Un jeu de réflexion : touchez les carreaux et le vent les emporte dans le sens de leur flèche. Dégagez toute la terrasse. Le jeu compte 100 niveaux et est disponible en polonais, anglais, allemand, français, italien, portugais, russe et espagnol. Dans la version polonaise, il s'appelle *Szlaki Zefira*.
+
+**Questions fréquentes**
+
+- **Comment jouer ?** Touchez un carreau : il s'envole dans le sens de sa flèche si rien ne le bloque. Un carreau bloqué rebondit simplement.
+- **À quoi servent les moulinets ?** Quand un carreau voisin d'un moulinet s'envole, le moulinet fait tourner ses voisins ronds d'un quart de tour. Maintenez un moulinet appuyé pour voir comment ils vont tourner. Les longs carreaux ne tournent pas.
+- **Tous les niveaux ont-ils une solution ?** Oui – chaque niveau est vérifié par ordinateur avant d'être ajouté au jeu.
+- **Je suis bloqué. Que faire ?** Revenez en arrière avec « Annuler » (sans limite) ou utilisez « Indice ». Trois indices sont gratuits ; vous en obtenez d'autres en regardant une vidéo. Si la position actuelle n'a plus de solution, le jeu vous le dit et n'utilise pas d'indice. « Rejouer » recommence le niveau.
+- **Comment changer la langue ou les couleurs ?** « Niveaux » → « Langue » ou « Couleurs ».
+- **Le jeu a-t-il besoin d'Internet ?** Non. Internet sert uniquement à afficher les publicités, grâce auxquelles le jeu est gratuit. Vous pouvez modifier votre consentement dans « Niveaux » → « À propos » → « Confidentialité des publicités » (dans l'UE).
+- **Où trouver le numéro de version ?** « Niveaux » → « À propos ».
+- **Ma progression sera-t-elle transférée sur un nouveau téléphone ?** Non. La progression est enregistrée uniquement sur l'appareil et supprimée lors de la désinstallation du jeu.
+
 ---
 
 Politique de confidentialité : [privacy-fr.md](privacy-fr.md)

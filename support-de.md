@@ -72,6 +72,21 @@ Ein Denkspiel: Füllen Sie bunte Tränke so um, dass in jedem Röhrchen nur noch
 - **Braucht das Spiel Internet?** Nein. Das Internet wird nur für die Werbung genutzt, durch die das Spiel kostenlos ist. Ihre Einwilligung zur Werbung ändern Sie in den Einstellungen unter „Datenschutz-Einstellungen für Werbung“ (in der EU).
 - **Wird mein Fortschritt auf ein neues Smartphone übertragen?** Nein. Der Fortschritt wird nur auf dem Gerät gespeichert und beim Deinstallieren des Spiels gelöscht.
 
+### Zephyr Tiles (Szlaki Zefira)
+
+Ein Denkspiel: Tippen Sie auf die Kacheln, und der Wind trägt sie in Pfeilrichtung davon. Räumen Sie die ganze Terrasse. Das Spiel hat 100 Level und ist auf Polnisch, Englisch, Deutsch, Französisch, Italienisch, Portugiesisch, Russisch und Spanisch verfügbar. In der polnischen Version heißt es *Szlaki Zefira*.
+
+**Häufig gestellte Fragen**
+
+- **Wie spielt man?** Tippen Sie auf eine Kachel, und sie fliegt in Pfeilrichtung davon, sofern nichts im Weg ist. Eine blockierte Kachel prallt nur zurück.
+- **Was machen die Windräder?** Fliegt eine Kachel neben einem Windrad davon, dreht es seine runden Nachbarn um eine Vierteldrehung. Halten Sie ein Windrad gedrückt, um zu sehen, wie sie sich drehen. Lange Kacheln drehen sich nicht.
+- **Ist jedes Level lösbar?** Ja – jedes Level wird vom Computer geprüft, bevor es ins Spiel kommt.
+- **Ich komme nicht weiter. Was nun?** Nehmen Sie Züge mit „Zurück“ zurück (unbegrenzt) oder nutzen Sie „Tipp“. Drei Tipps sind kostenlos, weitere erhalten Sie nach dem Ansehen eines Videos. Ist die aktuelle Stellung nicht mehr lösbar, sagt Ihnen das Spiel Bescheid und verbraucht keinen Tipp. „Neustart“ beginnt das Level von vorn.
+- **Wie ändere ich Sprache oder Farben?** „Level“ → „Sprache“ oder „Farben“.
+- **Braucht das Spiel Internet?** Nein. Das Internet wird nur für die Werbung genutzt, durch die das Spiel kostenlos ist. Ihre Einwilligung zur Werbung ändern Sie unter „Level“ → „Info“ → „Datenschutz bei Werbung“ (in der EU).
+- **Wo finde ich die Versionsnummer?** „Level“ → „Info“.
+- **Wird mein Fortschritt auf ein neues Smartphone übertragen?** Nein. Der Fortschritt wird nur auf dem Gerät gespeichert und beim Deinstallieren des Spiels gelöscht.
+
 ---
 
 Datenschutzerklärung: [privacy-de.md](privacy-de.md)

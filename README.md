@@ -12,6 +12,8 @@ Wspólne dokumenty dla aplikacji mobilnych Arkadiusza Woińskiego (App Store i G
 | [Privacy / Support (ES)](privacy-es.md) | `.../privacy-es` i `.../support-es` – wersja językowa, do której aplikacja linkuje w tym języku |
 | [Privacy / Support (FR)](privacy-fr.md) | `.../privacy-fr` i `.../support-fr` – wersja językowa, do której aplikacja linkuje w tym języku |
 | [Privacy / Support (PT)](privacy-pt.md) | `.../privacy-pt` i `.../support-pt` – wersja językowa, do której aplikacja linkuje w tym języku |
+| [Privacy / Support (IT)](privacy-it.md) | `.../privacy-it` i `.../support-it` – tylko aplikacje dostępne w tym języku (Sortownia, Szlaki Zefira) |
+| [Privacy / Support (RU)](privacy-ru.md) | `.../privacy-ru` i `.../support-ru` – tylko aplikacje dostępne w tym języku (Sortownia, Szlaki Zefira) |
 
 Strony są publikowane automatycznie przez GitHub Pages z gałęzi `main` (kilka minut po każdym pushu).
 Te same adresy podaje się dla wszystkich aplikacji – każda aplikacja jest wymieniona w dokumentach z nazwy.
@@ -21,6 +23,7 @@ Te same adresy podaje się dla wszystkich aplikacji – każda aplikacja jest wy
 - **Imprezowy pakiet** – iOS (`Arkadiusz-Woinski.Imprezowy-pakiet`), Android (`pl.arkadiuszwoinski.imprezowy_pakiet`)
 - **BZZT!** – iOS (`Arkadiusz-Woinski.BZZT-`), Android (`pl.arkadiuszwoinski.bzzt`); gra online, w aplikacji linki do obu stron są w Ustawieniach
 - **Sortownia** – iOS (`Arkadiusz-Woinski.Sortownia`), Android (`pl.arkadiuszwoinski.sortownia`); gra logiczna z reklamami AdMob, w 8 językach; linki do obu stron są w Ustawieniach (po włosku i rosyjsku aplikacja otwiera wersje angielskie)
+- **Szlaki Zefira** (w innych językach: Zephyr Tiles) – iOS (`Arkadiusz-Woinski.Szlaki-zefira`), Android (`pl.arkadiuszwoinski.szlaki_zefira`); gra logiczna z reklamami AdMob, w 8 językach; linki do obu stron są w Poziomy → O grze
 
 ## Dodawanie nowej aplikacji
 

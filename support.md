@@ -72,6 +72,21 @@ Gra logiczna: przelewaj kolorowe mikstury tak, żeby w każdej probówce został
 - **Czy gra potrzebuje internetu?** Nie. Internet służy tylko do wyświetlania reklam, dzięki którym gra jest darmowa. Zgodę na reklamy zmienisz w Ustawieniach → „Ustawienia prywatności reklam” (w UE).
 - **Czy postęp przeniesie się na nowy telefon?** Nie. Postęp jest zapisany tylko na urządzeniu i znika po odinstalowaniu gry.
 
+### Szlaki Zefira
+
+Gra logiczna: dotykaj płytek, a wiatr poniesie je w stronę strzałki. Uprzątnij cały taras. Gra ma 100 poziomów i jest dostępna po polsku, angielsku, niemiecku, francusku, włosku, portugalsku, rosyjsku i hiszpańsku (poza polskim nosi nazwę *Zephyr Tiles*).
+
+**Najczęstsze pytania**
+
+- **Jak grać?** Dotknij płytki, a odleci tam, gdzie pokazuje strzałka, jeśli nic nie stoi jej na drodze. Zablokowana płytka tylko się odbije.
+- **Do czego służą wiatraczki?** Gdy płytka obok wiatraczka odlatuje, obraca on okrągłych sąsiadów o ćwierć obrotu. Przytrzymaj wiatraczek, żeby zobaczyć, jak się obrócą. Długie płytki się nie obracają.
+- **Czy każdy poziom da się ukończyć?** Tak – każdy poziom jest sprawdzany przez komputer, zanim trafi do gry.
+- **Utknąłem. Co teraz?** Cofaj ruchy przyciskiem „Cofnij” (bez ograniczeń) albo użyj „Podpowiedzi”. Trzy podpowiedzi są darmowe, następne dostaniesz po obejrzeniu filmu. Jeśli z bieżącego układu nie da się już wygrać, gra o tym powie i nie zużyje podpowiedzi. „Od nowa” zaczyna poziom od początku.
+- **Jak zmienić język lub kolory?** „Poziomy” → „Język” albo „Kolory”.
+- **Czy gra potrzebuje internetu?** Nie. Internet służy tylko do wyświetlania reklam, dzięki którym gra jest darmowa. Zgodę na reklamy zmienisz w „Poziomy” → „O grze” → „Ustawienia prywatności reklam” (w UE).
+- **Gdzie znajdę numer wersji?** „Poziomy” → „O grze”.
+- **Czy postęp przeniesie się na nowy telefon?** Nie. Postęp jest zapisany tylko na urządzeniu i znika po odinstalowaniu gry.
+
 ---
 
 Polityka prywatności: [privacy.md](privacy.md)

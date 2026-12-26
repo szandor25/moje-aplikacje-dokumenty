@@ -72,6 +72,21 @@ A puzzle game: pour colored potions so that each tube ends up holding a single c
 - **Does the game need the internet?** No. The internet is only used to show ads, which keep the game free. You can change your ad consent in Settings → "Ad privacy settings" (in the EU).
 - **Will my progress move to a new phone?** No. Progress is saved only on the device and is removed when you uninstall the game.
 
+### Zephyr Tiles (Szlaki Zefira)
+
+A puzzle game: tap the tiles and the wind carries them where their arrows point. Clear the whole terrace. The game has 100 levels and is available in Polish, English, German, French, Italian, Portuguese, Russian and Spanish. In the Polish version it is called *Szlaki Zefira*.
+
+**Frequently asked questions**
+
+- **How do I play?** Tap a tile and it flies off where its arrow points, as long as nothing is in the way. A blocked tile just bounces back.
+- **What do the pinwheels do?** When a tile next to a pinwheel flies off, the pinwheel gives its round neighbors a quarter turn. Hold a pinwheel to see how they will turn. Long tiles do not turn.
+- **Can every level be completed?** Yes – every level is checked by a computer before it goes into the game.
+- **I'm stuck. What now?** Take moves back with "Undo" (no limit) or use "Hint". Three hints are free, and you get more by watching a video. If the current board can no longer be solved, the game tells you so and does not use up a hint. "Restart" starts the level over.
+- **How do I change the language or colors?** "Levels" → "Language" or "Colors".
+- **Does the game need the internet?** No. The internet is only used to show ads, which keep the game free. You can change your ad consent in "Levels" → "About" → "Ad privacy settings" (in the EU).
+- **Where is the version number?** "Levels" → "About".
+- **Will my progress move to a new phone?** No. Progress is saved only on the device and is removed when you uninstall the game.
+
 ---
 
 Privacy policy: [privacy-en.md](privacy-en.md)

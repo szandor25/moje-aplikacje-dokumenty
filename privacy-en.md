@@ -1,6 +1,6 @@
 # Privacy Policy
 
-*Last updated: December 25, 2026*
+*Last updated: December 26, 2026*
 
 *Polska wersja: [Polityka prywatności](privacy.md). The Polish text is the original; this page is its English translation, and it is also the version linked from the apps in German, Spanish, French and Brazilian Portuguese.*
 
@@ -24,6 +24,7 @@ Contact for privacy matters: **arek@e-aw.pl**
 | **Imprezowy pakiet / Party Pack** | iOS, Android | Yes – Google AdMob | Technical data for ads (section 4); the app itself sends no data to us |
 | **BZZT!** | iOS, Android | No | Nickname and avatar, anonymous device identifier, game and challenge results, reports you send – to the game server (section 5) |
 | **Sortownia** | iOS, Android | Yes – Google AdMob | Technical data for ads (section 4); the app itself sends no data to us |
+| **Szlaki Zefira / Zephyr Tiles** | iOS, Android | Yes – Google AdMob | Technical data for ads (section 4); the app itself sends no data to us |
 
 *Imprezowy pakiet* is the Polish name of the app and *Party Pack* is its name in other languages. It is the same app.
 
@@ -102,6 +103,14 @@ A party quiz show for several people at one table (everyone plays on their own p
 - **Contains Google AdMob ads** – see section 4: rewarded ads that you watch only when you choose to (for example extra undos, an extra tube, a hint or skipping a level), and full-screen ads every few levels. Ads are limited to content suitable for a general audience (PG rating). It contains no analytics and no in-app purchases.
 - The app itself **sends no data to us**. Progress (unlocked and skipped levels, best results) and settings (sound, music, color symbols, language) are saved only locally on the device (see section 3) and are removed when you uninstall the game.
 - It is available in Polish, English, German, French, Spanish, Italian, Portuguese and Russian. In languages for which this policy is not available, the app opens the English version.
+
+### Szlaki Zefira / Zephyr Tiles
+
+- A puzzle game about sending tiles off a terrace in the order that clears the whole board. *Szlaki Zefira* is its Polish name and *Zephyr Tiles* its name in other languages. It works without the internet.
+- **Contains Google AdMob ads** – see section 4: rewarded ads that you watch only when you choose to (a hint, once the three free ones are used up), and full-screen ads between some levels. Ads are limited to content suitable for everyone (G rating). It contains no analytics and no in-app purchases.
+- The app itself **sends no data to us**. Progress (completed levels, number of free hints) and settings (sound, color theme, language, graphics quality) are saved only locally on the device (see section 3) and are removed when you uninstall the game.
+- You can change your ad consent in the game: *Levels → About → Ad privacy settings*. On iOS the game does not ask for permission to track, so ads do not use the IDFA.
+- It is available in Polish, English, German, French, Italian, Portuguese, Russian and Spanish.
 
 ## 6. Children
 

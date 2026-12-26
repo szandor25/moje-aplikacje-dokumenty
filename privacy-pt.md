@@ -1,6 +1,6 @@
 # Política de Privacidade
 
-*Última atualização: 25 de dezembro de 2026*
+*Última atualização: 26 de dezembro de 2026*
 
 *Polska wersja: [Polityka prywatności](privacy.md). English: [Privacy Policy](privacy-en.md). The Polish text is the original; this page is its Brazilian Portuguese translation.*
 
@@ -24,6 +24,7 @@ Contato para assuntos de privacidade: **arek@e-aw.pl**
 | **Imprezowy pakiet / Party Pack** | iOS, Android | Sim – Google AdMob | Dados técnicos para os anúncios (seção 4); o próprio app não nos envia nenhum dado |
 | **BZZT!** | iOS, Android | Não | Apelido e avatar, identificador anônimo do dispositivo, resultados de partidas e desafios, denúncias e avisos enviados – para o servidor do jogo (seção 5) |
 | **Sortownia** | iOS, Android | Sim – Google AdMob | Dados técnicos para os anúncios (seção 4); o próprio app não nos envia nenhum dado |
+| **Szlaki Zefira / Zephyr Tiles** | iOS, Android | Sim – Google AdMob | Dados técnicos para os anúncios (seção 4); o próprio app não nos envia nenhum dado |
 
 *Imprezowy pakiet* é o nome do aplicativo em polonês e *Party Pack* é o nome dele nos demais idiomas. É o mesmo aplicativo.
 
@@ -102,6 +103,14 @@ Um quiz show de festa para várias pessoas à mesma mesa (cada uma joga no próp
 - **Contém anúncios do Google AdMob** – veja a seção 4: anúncios premiados que você assiste apenas se quiser (por exemplo, desfazer mais jogadas, um tubo extra, uma dica ou pular um nível) e anúncios em tela cheia a cada alguns níveis. Os anúncios são limitados a conteúdo adequado para o público em geral (classificação PG). Não contém análises (analytics) nem compras no aplicativo.
 - O próprio aplicativo **não envia nenhum dado para nós**. O progresso (níveis desbloqueados e pulados, melhores resultados) e as configurações (som, música, símbolos de cor, idioma) são salvos apenas localmente no dispositivo (veja a seção 3) e são apagados quando você desinstala o jogo.
 - Está disponível em polonês, inglês, alemão, francês, espanhol, italiano, português e russo. Nos idiomas em que esta política não está disponível, o aplicativo abre a versão em inglês.
+
+### Szlaki Zefira / Zephyr Tiles
+
+- Um jogo de lógica em que você tira os azulejos de um terraço na ordem que o limpa por completo. Em polonês ele se chama *Szlaki Zefira* e, nos outros idiomas, *Zephyr Tiles*. Funciona sem internet.
+- **Contém anúncios do Google AdMob** – veja a seção 4: anúncios premiados que você assiste apenas se quiser (uma dica, quando as três gratuitas acabam) e anúncios em tela cheia entre alguns níveis. Os anúncios são limitados a conteúdo adequado para todos (classificação G). Não contém análises (analytics) nem compras no aplicativo.
+- O próprio aplicativo **não envia nenhum dado para nós**. O progresso (níveis concluídos, número de dicas gratuitas) e as configurações (som, paleta de cores, idioma, qualidade gráfica) são salvos apenas localmente no dispositivo (veja a seção 3) e são apagados quando você desinstala o jogo.
+- Você pode alterar seu consentimento para anúncios no jogo: *Níveis → Sobre → Privacidade dos anúncios*. No iOS o jogo não pede permissão de rastreamento, portanto os anúncios não usam o IDFA.
+- Está disponível em polonês, inglês, alemão, francês, italiano, português, russo e espanhol.
 
 ## 6. Crianças
 

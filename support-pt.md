@@ -72,6 +72,21 @@ Um jogo de lógica: transfira poções coloridas para que cada tubo fique com um
 - **O jogo precisa de internet?** Não. A internet só é usada para exibir anúncios, que mantêm o jogo gratuito. Você pode alterar seu consentimento em Configurações → "Privacidade dos anúncios" (na UE).
 - **Meu progresso vai para um celular novo?** Não. O progresso fica salvo apenas no dispositivo e é apagado quando você desinstala o jogo.
 
+### Zephyr Tiles (Szlaki Zefira)
+
+Um jogo de lógica: toque nos azulejos e o vento os leva para onde as setas apontam. Limpe o terraço inteiro. O jogo tem 100 níveis e está disponível em polonês, inglês, alemão, francês, italiano, português, russo e espanhol. Na versão polonesa ele se chama *Szlaki Zefira*.
+
+**Perguntas frequentes**
+
+- **Como se joga?** Toque em um azulejo e ele voa para onde a seta aponta, se não houver nada no caminho. Um azulejo bloqueado apenas quica de volta.
+- **Para que servem os cata-ventos?** Quando um azulejo ao lado de um cata-vento voa, o cata-vento dá um quarto de volta nos vizinhos redondos. Segure um cata-vento para ver como eles vão girar. Azulejos longos não giram.
+- **Todos os níveis podem ser concluídos?** Sim – cada nível é verificado por computador antes de entrar no jogo.
+- **Travei. E agora?** Volte jogadas com "Desfazer" (sem limite) ou use "Dica". Três dicas são gratuitas, e você ganha mais assistindo a um vídeo. Se a posição atual não tem mais solução, o jogo avisa e não gasta nenhuma dica. "Reiniciar" recomeça o nível.
+- **Como mudo o idioma ou as cores?** "Níveis" → "Idioma" ou "Cores".
+- **O jogo precisa de internet?** Não. A internet só é usada para exibir anúncios, que mantêm o jogo gratuito. Você pode alterar seu consentimento em "Níveis" → "Sobre" → "Privacidade dos anúncios" (na UE).
+- **Onde vejo o número da versão?** "Níveis" → "Sobre".
+- **Meu progresso vai para um celular novo?** Não. O progresso fica salvo apenas no dispositivo e é apagado quando você desinstala o jogo.
+
 ---
 
 Política de privacidade: [privacy-pt.md](privacy-pt.md)

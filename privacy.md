@@ -1,6 +1,6 @@
 # Polityka prywatności
 
-*Ostatnia aktualizacja: 25 grudnia 2026 r.*
+*Ostatnia aktualizacja: 26 grudnia 2026 r.*
 
 *English version: [Privacy Policy](privacy-en.md).*
 
@@ -24,6 +24,7 @@ Kontakt w sprawach prywatności: **arek@e-aw.pl**
 | **Imprezowy pakiet** (w innych językach: Party Pack) | iOS, Android | Tak – Google AdMob | Dane techniczne dla reklam (pkt 4); sama aplikacja nie wysyła nam żadnych danych |
 | **BZZT!** | iOS, Android | Nie | Nick i avatar, anonimowy identyfikator urządzenia, wyniki gier i wyzwań, wysłane zgłoszenia – na serwer gry (pkt 5) |
 | **Sortownia** | iOS, Android | Tak – Google AdMob | Dane techniczne dla reklam (pkt 4); sama aplikacja nie wysyła nam żadnych danych |
+| **Szlaki Zefira** (w innych językach: Zephyr Tiles) | iOS, Android | Tak – Google AdMob | Dane techniczne dla reklam (pkt 4); sama aplikacja nie wysyła nam żadnych danych |
 
 <!--
 Dodając nową aplikację, dopisz wiersz do tabeli i – jeśli trzeba – sekcję w punkcie 5.
@@ -107,6 +108,14 @@ Teleturniej imprezowy dla kilku osób przy jednym stole (każdy gra na swoim tel
 - Sama aplikacja **nie wysyła nam żadnych danych**. Postęp (odblokowane i pominięte poziomy, najlepsze wyniki) oraz ustawienia (dźwięk, muzyka, symbole kolorów, język) są zapisywane tylko lokalnie na urządzeniu (zob. punkt 3) i znikają po odinstalowaniu gry.
 - Jest dostępna po polsku, angielsku, niemiecku, francusku, hiszpańsku, włosku, portugalsku i rosyjsku. W językach, w których nie ma tej polityki, aplikacja otwiera wersję angielską.
 
+### Szlaki Zefira
+
+- Gra logiczna: odsyłanie płytek z tarasu w kolejności, która uprzątnie całą planszę. W innych językach nosi nazwę *Zephyr Tiles*. Działa bez internetu.
+- **Zawiera reklamy Google AdMob** – zob. punkt 4: reklamy z nagrodą, które oglądasz tylko wtedy, gdy sam wybierzesz (podpowiedź po wykorzystaniu trzech darmowych), oraz reklamy pełnoekranowe między niektórymi poziomami. Reklamy są ograniczone do treści odpowiednich dla wszystkich (kategoria G). Gra nie zawiera analityki ani zakupów w aplikacji.
+- Sama aplikacja **nie wysyła nam żadnych danych**. Postęp (ukończone poziomy, liczba darmowych podpowiedzi) oraz ustawienia (dźwięk, paleta kolorów, język, jakość grafiki) są zapisywane tylko lokalnie na urządzeniu (zob. punkt 3) i znikają po odinstalowaniu gry.
+- Zgodę na reklamy zmienisz w grze: *Poziomy → O grze → Ustawienia prywatności reklam*. W iOS gra nie prosi o zgodę na śledzenie, więc reklamy nie korzystają z IDFA.
+- Jest dostępna po polsku, angielsku, niemiecku, francusku, włosku, portugalsku, rosyjsku i hiszpańsku.
+
 ## 6. Dzieci
 
 Nasze aplikacje nie są skierowane do dzieci poniżej 13. roku życia i świadomie nie zbieramy danych osób w tym wieku. Aplikacje z treściami dla dorosłych są odpowiednio oznaczone kategorią wiekową w App Store i Google Play.
@@ -128,4 +137,4 @@ E-mail: **arek@e-aw.pl**
 
 ## English summary
 
-This privacy policy covers mobile apps developed by **Arkadiusz Woiński**. Our apps do not require an account and do not ask for personal data. Data such as settings or player names is stored **only on your device** and is never sent to us. **Imprezowy pakiet** works offline and sends no data to us; it shows **Google AdMob** ads, so when the device is online AdMob collects technical data (IP address/approximate location, device and advertising identifiers, ad interactions, diagnostics) – see section 4. **Sortownia** is an offline liquid-sort puzzle game with **Google AdMob** ads (rewarded ads you choose to watch and occasional full-screen ads between levels, limited to PG content); progress and settings stay on the device and the app sends no data to us. **BZZT!** is an online party quiz: it sends the nickname and emoji avatar you choose, an anonymous device token (stored only as a hash), game results and any reports you send to the developer's game server (traffic passes through Cloudflare) for multiplayer games and leaderboards; no ads, no analytics, no data sales. You can delete this data in the app: *Ustawienia → Usuń konto i dane*. In the EEA, UK and Switzerland you are asked for consent to ad data processing and can change it in the app under *Ustawienia prywatności reklam*. Our apps are not directed at children under 13. Contact: **arek@e-aw.pl**.
+This privacy policy covers mobile apps developed by **Arkadiusz Woiński**. Our apps do not require an account and do not ask for personal data. Data such as settings or player names is stored **only on your device** and is never sent to us. **Imprezowy pakiet** works offline and sends no data to us; it shows **Google AdMob** ads, so when the device is online AdMob collects technical data (IP address/approximate location, device and advertising identifiers, ad interactions, diagnostics) – see section 4. **Sortownia** is an offline liquid-sort puzzle game with **Google AdMob** ads (rewarded ads you choose to watch and occasional full-screen ads between levels, limited to PG content); progress and settings stay on the device and the app sends no data to us. **Szlaki Zefira / Zephyr Tiles** is an offline tile puzzle with **Google AdMob** ads (rewarded ads you choose to watch and occasional full-screen ads between levels, limited to G-rated content); progress and settings stay on the device and the app sends no data to us. **BZZT!** is an online party quiz: it sends the nickname and emoji avatar you choose, an anonymous device token (stored only as a hash), game results and any reports you send to the developer's game server (traffic passes through Cloudflare) for multiplayer games and leaderboards; no ads, no analytics, no data sales. You can delete this data in the app: *Ustawienia → Usuń konto i dane*. In the EEA, UK and Switzerland you are asked for consent to ad data processing and can change it in the app under *Ustawienia prywatności reklam*. Our apps are not directed at children under 13. Contact: **arek@e-aw.pl**.
