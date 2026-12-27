@@ -1,6 +1,6 @@
 # Polityka prywatności
 
-*Ostatnia aktualizacja: 26 grudnia 2026 r.*
+*Ostatnia aktualizacja: 27 grudnia 2026 r.*
 
 *English version: [Privacy Policy](privacy-en.md).*
 
@@ -78,7 +78,7 @@ Teleturniej imprezowy dla kilku osób przy jednym stole (każdy gra na swoim tel
 | Wyniki gier i wyzwań: odpowiedzi, czas odpowiedzi, punkty, daty | Liczenie punktów, rankingi, seria wyzwań dnia, dobieranie pytań bez powtórek i statystyki pytań (np. „dobrze odpowiada 40% graczy”) |
 | Nazwa i hasło pokoju, jeśli gracz je ustawi | Lista pokoi i ochrona pokoju hasłem; hasło przechowujemy tylko jako skrót, a pokój znika z serwera po grze |
 | Adres IP i dane techniczne połączenia | Działanie i bezpieczeństwo serwera; nie łączymy ich z nickiem |
-| Zgłoszenia graczy: zgłoszony nick, kto zgłosił (identyfikator urządzenia), gdzie (pokój lub ranking) i kiedy | Moderacja – sprawdzenie zgłoszenia i ewentualna zmiana obraźliwego nicku |
+| Zgłoszenia graczy: zgłoszony nick, powód, opcjonalny komentarz, kto zgłosił (identyfikator urządzenia), gdzie (ranking albo pokój i jego nazwa), kiedy oraz z jakiego kraju – sam kod kraju (np. PL) podany przez Cloudflare na podstawie adresu IP; samego adresu IP przy zgłoszeniu nie zapisujemy | Moderacja – sprawdzenie zgłoszenia i ewentualna zmiana obraźliwego nicku |
 | Pojedynki: nick, avatar, wynik i odpowiedzi z wyzwania dnia, z którego wysyłasz pojedynek, oraz wyniki osób, które go przyjęły | Pojedynek ze znajomym na tych samych pytaniach |
 | Zgłoszenia błędów w pytaniach: powód, opcjonalny komentarz, język, miejsce (pokój lub wyzwanie), identyfikator urządzenia i data | Sprawdzenie i poprawienie pytania |
 

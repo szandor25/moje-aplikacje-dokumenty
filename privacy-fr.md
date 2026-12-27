@@ -1,6 +1,6 @@
 # Politique de confidentialité
 
-*Dernière mise à jour : 26 décembre 2026*
+*Dernière mise à jour : 27 décembre 2026*
 
 *Polska wersja: [Polityka prywatności](privacy.md). English: [Privacy Policy](privacy-en.md). The Polish text is the original; this page is its French translation.*
 
@@ -74,7 +74,7 @@ Un quiz festif pour plusieurs personnes autour d'une même table (chacun joue su
 | Résultats des parties et des défis : réponses, temps de réponse, points, dates | Calcul des scores, classements, série du défi quotidien, choix de questions sans répétition et statistiques des questions (par exemple « 40 % des joueurs répondent correctement ») |
 | Nom et mot de passe du salon, si le joueur les définit | Liste des salons et protection par mot de passe ; le mot de passe n'est stocké que sous forme d'empreinte (hash), et le salon disparaît du serveur après la partie |
 | Adresse IP et données techniques de connexion | Fonctionnement et sécurité du serveur ; nous ne les associons pas au pseudo |
-| Signalements de joueurs : le pseudo signalé, l'auteur du signalement (identifiant d'appareil), l'endroit (salon ou classement) et le moment | Modération – vérification du signalement et, si nécessaire, modification d'un pseudo offensant |
+| Signalements de joueurs : le pseudo signalé, le motif, un commentaire facultatif, l'auteur du signalement (identifiant d'appareil), l'endroit (le classement, ou le salon et son nom), le moment et le pays d'origine – uniquement le code du pays (par exemple PL) que Cloudflare détermine à partir de l'adresse IP ; l'adresse IP elle-même n'est pas enregistrée avec le signalement | Modération – vérification du signalement et, si nécessaire, modification d'un pseudo offensant |
 | Duels : pseudo, avatar, score et réponses du défi quotidien à partir duquel vous envoyez le duel, ainsi que les résultats des personnes qui l'ont accepté | Duel avec un ami sur les mêmes questions |
 | Signalements d'erreurs dans les questions : motif, commentaire facultatif, langue, endroit (salon ou défi), identifiant d'appareil et date | Vérification et correction de la question |
 

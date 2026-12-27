@@ -1,6 +1,6 @@
 # Política de privacidad
 
-*Última actualización: 26 de diciembre de 2026*
+*Última actualización: 27 de diciembre de 2026*
 
 *Polska wersja: [Polityka prywatności](privacy.md). English: [Privacy Policy](privacy-en.md). The Polish text is the original; this page is its Spanish translation.*
 
@@ -74,7 +74,7 @@ Un concurso de preguntas para fiestas, para varias personas en una misma mesa (c
 | Resultados de partidas y retos: respuestas, tiempos de respuesta, puntos, fechas | Puntuación, clasificaciones, racha del reto diario, selección de preguntas sin repeticiones y estadísticas de las preguntas (por ejemplo, «el 40 % de los jugadores acierta») |
 | Nombre y contraseña de la sala, si el jugador los establece | Lista de salas y protección con contraseña; la contraseña se guarda solo como hash, y la sala desaparece del servidor tras la partida |
 | Dirección IP y datos técnicos de la conexión | Funcionamiento y seguridad del servidor; no los vinculamos con el apodo |
-| Denuncias de jugadores: el apodo denunciado, quién denuncia (identificador del dispositivo), dónde (sala o clasificación) y cuándo | Moderación: comprobar la denuncia y, si es necesario, cambiar un apodo ofensivo |
+| Denuncias de jugadores: el apodo denunciado, el motivo, un comentario opcional, quién denuncia (identificador del dispositivo), dónde (la clasificación, o la sala y su nombre), cuándo y desde qué país: solo el código del país (por ejemplo, PL) que Cloudflare determina a partir de la dirección IP; la dirección IP en sí no se guarda con la denuncia | Moderación: comprobar la denuncia y, si es necesario, cambiar un apodo ofensivo |
 | Duelos: apodo, avatar, resultado y respuestas del reto diario desde el que envías el duelo, y los resultados de las personas que lo aceptaron | Duelo con un amigo con las mismas preguntas |
 | Avisos de errores en preguntas: motivo, comentario opcional, idioma, lugar (sala o reto), identificador del dispositivo y fecha | Comprobar y corregir la pregunta |
 

@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-*Stand: 26. Dezember 2026*
+*Stand: 27. Dezember 2026*
 
 *Polska wersja: [Polityka prywatności](privacy.md). English: [Privacy Policy](privacy-en.md). The Polish text is the original; this page is its German translation.*
 
@@ -74,7 +74,7 @@ Eine Party-Quizshow für mehrere Personen an einem Tisch (jeder spielt auf seine
 | Spiel- und Challenge-Ergebnisse: Antworten, Antwortzeiten, Punkte, Daten | Punktewertung, Bestenlisten, Serie der täglichen Challenge, Auswahl von Fragen ohne Wiederholungen und Fragenstatistik (z. B. „40 % der Spieler antworten richtig“) |
 | Raumname und Passwort, falls der Spieler sie festlegt | Raumliste und Passwortschutz; das Passwort wird nur als Hash gespeichert, und der Raum verschwindet nach dem Spiel vom Server |
 | IP-Adresse und technische Verbindungsdaten | Betrieb und Sicherheit des Servers; wir verknüpfen sie nicht mit dem Spitznamen |
-| Meldungen von Spielern: der gemeldete Spitzname, wer gemeldet hat (Geräte-Kennung), wo (Raum oder Bestenliste) und wann | Moderation – Prüfung der Meldung und gegebenenfalls Änderung eines anstößigen Spitznamens |
+| Meldungen von Spielern: der gemeldete Spitzname, der Grund, ein optionaler Kommentar, wer gemeldet hat (Geräte-Kennung), wo (Bestenliste oder Raum und dessen Name), wann und aus welchem Land – nur der Ländercode (z. B. PL), den Cloudflare anhand der IP-Adresse ermittelt; die IP-Adresse selbst wird bei der Meldung nicht gespeichert | Moderation – Prüfung der Meldung und gegebenenfalls Änderung eines anstößigen Spitznamens |
 | Duelle: Spitzname, Avatar, Ergebnis und Antworten aus der täglichen Challenge, aus der Sie das Duell verschicken, sowie die Ergebnisse der Personen, die es angenommen haben | Duell mit einem Freund mit denselben Fragen |
 | Fehlermeldungen zu Fragen: Grund, optionaler Kommentar, Sprache, Ort (Raum oder Challenge), Geräte-Kennung und Datum | Prüfung und Korrektur der Frage |
 

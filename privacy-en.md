@@ -1,6 +1,6 @@
 # Privacy Policy
 
-*Last updated: December 26, 2026*
+*Last updated: December 27, 2026*
 
 *Polska wersja: [Polityka prywatności](privacy.md). The Polish text is the original; this page is its English translation, and it is also the version linked from the apps in German, Spanish, French and Brazilian Portuguese.*
 
@@ -74,7 +74,7 @@ A party quiz show for several people at one table (everyone plays on their own p
 | Game and challenge results: answers, answer times, points, dates | Scoring, leaderboards, the daily challenge streak, choosing questions without repeats and question statistics (for example "40% of players get this right") |
 | Room name and password, if the player sets them | Room list and password protection; the password is stored only as a hash, and the room disappears from the server after the game |
 | IP address and technical connection data | Operation and security of the server; we do not link it to the nickname |
-| Player reports: the reported nickname, who reported it (device identifier), where (room or leaderboard) and when | Moderation – checking the report and, if needed, changing an offensive nickname |
+| Player reports: the reported nickname, the reason, an optional comment, who reported it (device identifier), where (the leaderboard, or the room and its name), when and from which country – only the country code (for example PL) that Cloudflare determines from the IP address; the IP address itself is not saved with the report | Moderation – checking the report and, if needed, changing an offensive nickname |
 | Duels: nickname, avatar, score and answers from the daily challenge you send the duel from, and the results of the people who accepted it | A duel with a friend on the same questions |
 | Question error reports: the reason, an optional comment, the language, where it was shown (room or challenge), the device identifier and the date | Checking and correcting the question |
 
