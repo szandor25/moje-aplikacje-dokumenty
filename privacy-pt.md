@@ -71,14 +71,14 @@ Um quiz show de festa para várias pessoas à mesma mesa (cada uma joga no próp
 |---|---|
 | Apelido e avatar (emoji) escolhidos pelo jogador | Exibir o jogador para os outros na sala e nos rankings |
 | Identificador anônimo do dispositivo – um token aleatório criado pelo app; o servidor guarda apenas o hash dele | Vincular os resultados dos desafios, as sequências de dias e as posições nos rankings ao celular sem criar uma conta |
-| Resultados de partidas e desafios: respostas, tempos de resposta, pontos, datas | Pontuação, rankings, sequência do desafio diário, escolha de perguntas sem repetição e estatísticas das perguntas (por exemplo, "40% dos jogadores acertam") |
+| Resultados de partidas e desafios: respostas, tempos de resposta, pontos, datas | Pontuação, rankings, sequência do desafio diário, escolha de perguntas sem repetição e estatísticas das perguntas (por exemplo, "40% dos jogadores acertam"); estatísticas gerais do jogo, sem apelidos (por exemplo, quantos jogadores voltam no dia seguinte) |
 | Nome e senha da sala, caso o jogador os defina | Lista de salas e proteção por senha; a senha é guardada apenas como hash, e a sala desaparece do servidor após a partida |
 | Endereço IP e dados técnicos da conexão | Funcionamento e segurança do servidor; não os associamos ao apelido |
 | Denúncias de jogadores: o apelido denunciado, o motivo, um comentário opcional, quem denunciou (identificador do dispositivo), onde (o ranking, ou a sala e o nome dela), quando e de qual país – apenas o código do país (por exemplo, PL) que a Cloudflare determina a partir do endereço IP; o endereço IP em si não é guardado com a denúncia | Moderação – verificar a denúncia e, se necessário, trocar um apelido ofensivo |
 | Duelos: apelido, avatar, resultado e respostas do desafio diário a partir do qual você envia o duelo, e os resultados das pessoas que o aceitaram | Duelo com um amigo com as mesmas perguntas |
 | Avisos de erros em perguntas: motivo, comentário opcional, idioma, local (sala ou desafio), identificador do dispositivo e data | Verificar e corrigir a pergunta |
 
-- **Sem anúncios, sem análises (analytics) e sem compras no aplicativo.** Não vendemos os dados nem os usamos para publicidade.
+- **Sem anúncios, sem ferramentas de análise (analytics) de terceiros e sem compras no aplicativo.** Não vendemos os dados nem os usamos para publicidade.
 - O servidor do jogo pertence ao desenvolvedor. As conexões passam pela **Cloudflare** (proteção e encaminhamento de tráfego), que trata o endereço IP para essa finalidade.
 - As gravações do apresentador lendo as perguntas são preparadas a partir dos textos das perguntas e não contêm dados dos jogadores.
 - **Apelidos e nomes de salas são visíveis para os outros jogadores.** O servidor rejeita textos com palavrões. Você pode **denunciar** qualquer jogador no aplicativo (toque nele na sala ou no ranking → "Denunciar apelido"); verificamos a denúncia e trocamos um apelido ofensivo por "Jogador". Você também pode escrever para **arek@e-aw.pl**.
@@ -95,7 +95,7 @@ Um quiz show de festa para várias pessoas à mesma mesa (cada uma joga no próp
 - Você pode apagá-los a qualquer momento no aplicativo: **Configurações → Excluir conta e dados**. Os resultados dos desafios, a sequência, as posições nos rankings e os duelos que você criou desaparecem do servidor, e o apelido e o avatar desaparecem do celular.
 - Os resultados das partidas multijogador são compartilhados por todos os jogadores da sala; por isso, depois que você excluir a conta, eles permanecem lá sem apelido e sem qualquer vínculo com o seu celular.
 - As denúncias e os avisos que você enviou permanecem sem qualquer vínculo com o seu celular. Não inclua dados pessoais nos comentários.
-- Base legal: prestação do serviço de jogo que você solicita (art. 6(1)(b) do RGPD/GDPR) e nosso interesse legítimo em manter o servidor seguro (art. 6(1)(f) do RGPD/GDPR).
+- Base legal: prestação do serviço de jogo que você solicita (art. 6(1)(b) do RGPD/GDPR) e nosso interesse legítimo em manter o servidor seguro e melhorar o jogo com base em estatísticas gerais (art. 6(1)(f) do RGPD/GDPR).
 
 ### Sortownia
 

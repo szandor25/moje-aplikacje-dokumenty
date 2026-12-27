@@ -71,14 +71,14 @@ Un quiz festif pour plusieurs personnes autour d'une même table (chacun joue su
 |---|---|
 | Pseudo et avatar (émoji) choisis par le joueur | Afficher le joueur aux autres dans le salon et dans les classements |
 | Identifiant d'appareil anonyme – un jeton aléatoire créé par l'application ; le serveur n'en conserve que l'empreinte (hash) | Rattacher les résultats des défis, les séries de jours consécutifs et les places au classement au téléphone sans créer de compte |
-| Résultats des parties et des défis : réponses, temps de réponse, points, dates | Calcul des scores, classements, série du défi quotidien, choix de questions sans répétition et statistiques des questions (par exemple « 40 % des joueurs répondent correctement ») |
+| Résultats des parties et des défis : réponses, temps de réponse, points, dates | Calcul des scores, classements, série du défi quotidien, choix de questions sans répétition et statistiques des questions (par exemple « 40 % des joueurs répondent correctement ») ; statistiques globales du jeu, sans pseudos (par exemple combien de joueurs reviennent le lendemain) |
 | Nom et mot de passe du salon, si le joueur les définit | Liste des salons et protection par mot de passe ; le mot de passe n'est stocké que sous forme d'empreinte (hash), et le salon disparaît du serveur après la partie |
 | Adresse IP et données techniques de connexion | Fonctionnement et sécurité du serveur ; nous ne les associons pas au pseudo |
 | Signalements de joueurs : le pseudo signalé, le motif, un commentaire facultatif, l'auteur du signalement (identifiant d'appareil), l'endroit (le classement, ou le salon et son nom), le moment et le pays d'origine – uniquement le code du pays (par exemple PL) que Cloudflare détermine à partir de l'adresse IP ; l'adresse IP elle-même n'est pas enregistrée avec le signalement | Modération – vérification du signalement et, si nécessaire, modification d'un pseudo offensant |
 | Duels : pseudo, avatar, score et réponses du défi quotidien à partir duquel vous envoyez le duel, ainsi que les résultats des personnes qui l'ont accepté | Duel avec un ami sur les mêmes questions |
 | Signalements d'erreurs dans les questions : motif, commentaire facultatif, langue, endroit (salon ou défi), identifiant d'appareil et date | Vérification et correction de la question |
 
-- **Aucune publicité, aucun outil d'analyse et aucun achat intégré.** Nous ne vendons pas les données et ne les utilisons pas à des fins publicitaires.
+- **Aucune publicité, aucun outil d'analyse tiers et aucun achat intégré.** Nous ne vendons pas les données et ne les utilisons pas à des fins publicitaires.
 - Le serveur de jeu appartient au développeur. Les connexions passent par **Cloudflare** (protection et acheminement du trafic), qui traite l'adresse IP à cette fin.
 - Les enregistrements de l'animateur lisant les questions sont préparés à partir des textes des questions et ne contiennent aucune donnée de joueur.
 - **Les pseudos et les noms de salon sont visibles par les autres joueurs.** Le serveur rejette les textes contenant des grossièretés. Vous pouvez **signaler** n'importe quel joueur dans l'application (appuyez sur lui dans le salon ou dans le classement → « Signaler le pseudo ») ; nous vérifions le signalement et remplaçons un pseudo offensant par « Joueur ». Vous pouvez aussi écrire à **arek@e-aw.pl**.
@@ -95,7 +95,7 @@ Un quiz festif pour plusieurs personnes autour d'une même table (chacun joue su
 - Vous pouvez les supprimer à tout moment dans l'application : **Réglages → Supprimer le compte et les données**. Les résultats des défis, la série, les places au classement et les duels que vous avez créés disparaissent du serveur, et le pseudo et l'avatar disparaissent du téléphone.
 - Les résultats des parties multijoueurs sont partagés par tous les joueurs du salon ; après la suppression de votre compte, ils y subsistent donc sans pseudo et sans aucun lien avec votre téléphone.
 - Les signalements que vous avez envoyés sont conservés sans aucun lien avec votre téléphone. N'indiquez pas de données personnelles dans les commentaires.
-- Base juridique : la fourniture du service de jeu que vous demandez (art. 6, paragraphe 1, point b), du RGPD) et notre intérêt légitime à assurer la sécurité du serveur (art. 6, paragraphe 1, point f), du RGPD).
+- Base juridique : la fourniture du service de jeu que vous demandez (art. 6, paragraphe 1, point b), du RGPD) et notre intérêt légitime à assurer la sécurité du serveur et à améliorer le jeu à partir de statistiques globales (art. 6, paragraphe 1, point f), du RGPD).
 
 ### Sortownia
 

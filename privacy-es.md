@@ -71,14 +71,14 @@ Un concurso de preguntas para fiestas, para varias personas en una misma mesa (c
 |---|---|
 | Apodo y avatar (emoji) elegidos por el jugador | Mostrar al jugador a los demás en la sala y en las clasificaciones |
 | Identificador anónimo del dispositivo: un token aleatorio creado por la aplicación; el servidor guarda solo su hash | Vincular los resultados de los retos, las rachas de días y los puestos en las clasificaciones al teléfono sin crear una cuenta |
-| Resultados de partidas y retos: respuestas, tiempos de respuesta, puntos, fechas | Puntuación, clasificaciones, racha del reto diario, selección de preguntas sin repeticiones y estadísticas de las preguntas (por ejemplo, «el 40 % de los jugadores acierta») |
+| Resultados de partidas y retos: respuestas, tiempos de respuesta, puntos, fechas | Puntuación, clasificaciones, racha del reto diario, selección de preguntas sin repeticiones y estadísticas de las preguntas (por ejemplo, «el 40 % de los jugadores acierta»); estadísticas globales del juego sin apodos (por ejemplo, cuántos jugadores vuelven al día siguiente) |
 | Nombre y contraseña de la sala, si el jugador los establece | Lista de salas y protección con contraseña; la contraseña se guarda solo como hash, y la sala desaparece del servidor tras la partida |
 | Dirección IP y datos técnicos de la conexión | Funcionamiento y seguridad del servidor; no los vinculamos con el apodo |
 | Denuncias de jugadores: el apodo denunciado, el motivo, un comentario opcional, quién denuncia (identificador del dispositivo), dónde (la clasificación, o la sala y su nombre), cuándo y desde qué país: solo el código del país (por ejemplo, PL) que Cloudflare determina a partir de la dirección IP; la dirección IP en sí no se guarda con la denuncia | Moderación: comprobar la denuncia y, si es necesario, cambiar un apodo ofensivo |
 | Duelos: apodo, avatar, resultado y respuestas del reto diario desde el que envías el duelo, y los resultados de las personas que lo aceptaron | Duelo con un amigo con las mismas preguntas |
 | Avisos de errores en preguntas: motivo, comentario opcional, idioma, lugar (sala o reto), identificador del dispositivo y fecha | Comprobar y corregir la pregunta |
 
-- **Sin anuncios, sin análisis y sin compras dentro de la aplicación.** No vendemos los datos ni los utilizamos con fines publicitarios.
+- **Sin anuncios, sin herramientas de análisis de terceros y sin compras dentro de la aplicación.** No vendemos los datos ni los utilizamos con fines publicitarios.
 - El servidor del juego pertenece al desarrollador. Las conexiones pasan por **Cloudflare** (protección y reenvío del tráfico), que trata la dirección IP con ese fin.
 - Las grabaciones del presentador leyendo las preguntas se preparan a partir de los textos de las preguntas y no contienen datos de los jugadores.
 - **Los apodos y los nombres de las salas son visibles para los demás jugadores.** El servidor rechaza los textos con palabras malsonantes. Puedes **denunciar** a cualquier jugador en la aplicación (pulsa sobre él en la sala o en la clasificación → «Denunciar apodo»); revisamos la denuncia y cambiamos un apodo ofensivo por «Jugador». También puedes escribir a **arek@e-aw.pl**.
@@ -95,7 +95,7 @@ Un concurso de preguntas para fiestas, para varias personas en una misma mesa (c
 - Puedes eliminarlos en cualquier momento en la aplicación: **Ajustes → Eliminar cuenta y datos**. Los resultados de los retos, la racha, los puestos en las clasificaciones y los duelos que has creado desaparecen del servidor, y el apodo y el avatar desaparecen del teléfono.
 - Los resultados de las partidas multijugador son compartidos por todos los jugadores de la sala, por lo que, tras eliminar tu cuenta, permanecen en ellas sin apodo y sin ningún vínculo con tu teléfono.
 - Los avisos y denuncias que hayas enviado se conservan sin ningún vínculo con tu teléfono. No incluyas datos personales en los comentarios.
-- Base jurídica: la prestación del servicio de juego que solicitas (art. 6.1.b del RGPD) y nuestro interés legítimo en mantener la seguridad del servidor (art. 6.1.f del RGPD).
+- Base jurídica: la prestación del servicio de juego que solicitas (art. 6.1.b del RGPD) y nuestro interés legítimo en mantener la seguridad del servidor y mejorar el juego a partir de estadísticas globales (art. 6.1.f del RGPD).
 
 ### Sortownia
 

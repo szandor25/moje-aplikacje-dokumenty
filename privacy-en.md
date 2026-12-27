@@ -71,14 +71,14 @@ A party quiz show for several people at one table (everyone plays on their own p
 |---|---|
 | Nickname and avatar (emoji) chosen by the player | Showing the player to others in the room and in leaderboards |
 | Anonymous device identifier – a random token created by the app; the server stores only its hash | Linking challenge results, day streaks and leaderboard places to the phone without creating an account |
-| Game and challenge results: answers, answer times, points, dates | Scoring, leaderboards, the daily challenge streak, choosing questions without repeats and question statistics (for example "40% of players get this right") |
+| Game and challenge results: answers, answer times, points, dates | Scoring, leaderboards, the daily challenge streak, choosing questions without repeats and question statistics (for example "40% of players get this right"); aggregate game statistics without nicknames (for example how many players come back the next day) |
 | Room name and password, if the player sets them | Room list and password protection; the password is stored only as a hash, and the room disappears from the server after the game |
 | IP address and technical connection data | Operation and security of the server; we do not link it to the nickname |
 | Player reports: the reported nickname, the reason, an optional comment, who reported it (device identifier), where (the leaderboard, or the room and its name), when and from which country – only the country code (for example PL) that Cloudflare determines from the IP address; the IP address itself is not saved with the report | Moderation – checking the report and, if needed, changing an offensive nickname |
 | Duels: nickname, avatar, score and answers from the daily challenge you send the duel from, and the results of the people who accepted it | A duel with a friend on the same questions |
 | Question error reports: the reason, an optional comment, the language, where it was shown (room or challenge), the device identifier and the date | Checking and correcting the question |
 
-- **No ads, no analytics and no in-app purchases.** We do not sell the data or use it for advertising.
+- **No ads, no third-party analytics tools and no in-app purchases.** We do not sell the data or use it for advertising.
 - The game server belongs to the developer. Connections go through **Cloudflare** (protection and traffic forwarding), which processes the IP address for this purpose.
 - The recordings of the host reading the questions are prepared from the question texts and contain no player data.
 - **Nicknames and room names are visible to other players.** The server rejects texts with profanity. You can **report** any player in the app (tap them in the room or in the leaderboard → "Report nickname"); we check the report and change an offensive nickname to "Player". You can also write to **arek@e-aw.pl**.
@@ -95,7 +95,7 @@ A party quiz show for several people at one table (everyone plays on their own p
 - You can delete them at any time in the app: **Settings → Delete account and data**. Challenge results, the streak, leaderboard places and the duels you created disappear from the server, and the nickname and avatar disappear from the phone.
 - The results of multiplayer games are shared by all players in the room, so after you delete your account they remain in them without a nickname and without any link to your phone.
 - Reports you have sent remain without any link to your phone. Please do not include personal data in comments.
-- Legal basis: providing the game service you ask for (Art. 6(1)(b) GDPR) and our legitimate interest in keeping the server secure (Art. 6(1)(f) GDPR).
+- Legal basis: providing the game service you ask for (Art. 6(1)(b) GDPR) and our legitimate interest in keeping the server secure and improving the game based on aggregate statistics (Art. 6(1)(f) GDPR).
 
 ### Sortownia
 

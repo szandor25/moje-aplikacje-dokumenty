@@ -71,14 +71,14 @@ Eine Party-Quizshow für mehrere Personen an einem Tisch (jeder spielt auf seine
 |---|---|
 | Vom Spieler gewählter Spitzname und Avatar (Emoji) | Anzeige des Spielers für andere im Raum und in Bestenlisten |
 | Anonyme Geräte-Kennung – ein von der App erzeugtes zufälliges Token; der Server speichert nur dessen Hash | Zuordnung von Challenge-Ergebnissen, Tagesserien und Bestenlisten-Plätzen zum Smartphone, ohne ein Konto anzulegen |
-| Spiel- und Challenge-Ergebnisse: Antworten, Antwortzeiten, Punkte, Daten | Punktewertung, Bestenlisten, Serie der täglichen Challenge, Auswahl von Fragen ohne Wiederholungen und Fragenstatistik (z. B. „40 % der Spieler antworten richtig“) |
+| Spiel- und Challenge-Ergebnisse: Antworten, Antwortzeiten, Punkte, Daten | Punktewertung, Bestenlisten, Serie der täglichen Challenge, Auswahl von Fragen ohne Wiederholungen und Fragenstatistik (z. B. „40 % der Spieler antworten richtig“); zusammengefasste Spielstatistiken ohne Spitznamen (z. B. wie viele Spieler am nächsten Tag wiederkommen) |
 | Raumname und Passwort, falls der Spieler sie festlegt | Raumliste und Passwortschutz; das Passwort wird nur als Hash gespeichert, und der Raum verschwindet nach dem Spiel vom Server |
 | IP-Adresse und technische Verbindungsdaten | Betrieb und Sicherheit des Servers; wir verknüpfen sie nicht mit dem Spitznamen |
 | Meldungen von Spielern: der gemeldete Spitzname, der Grund, ein optionaler Kommentar, wer gemeldet hat (Geräte-Kennung), wo (Bestenliste oder Raum und dessen Name), wann und aus welchem Land – nur der Ländercode (z. B. PL), den Cloudflare anhand der IP-Adresse ermittelt; die IP-Adresse selbst wird bei der Meldung nicht gespeichert | Moderation – Prüfung der Meldung und gegebenenfalls Änderung eines anstößigen Spitznamens |
 | Duelle: Spitzname, Avatar, Ergebnis und Antworten aus der täglichen Challenge, aus der Sie das Duell verschicken, sowie die Ergebnisse der Personen, die es angenommen haben | Duell mit einem Freund mit denselben Fragen |
 | Fehlermeldungen zu Fragen: Grund, optionaler Kommentar, Sprache, Ort (Raum oder Challenge), Geräte-Kennung und Datum | Prüfung und Korrektur der Frage |
 
-- **Keine Werbung, keine Analyse-Tools und keine In-App-Käufe.** Wir verkaufen die Daten nicht und verwenden sie nicht für Werbung.
+- **Keine Werbung, keine Analyse-Tools von Drittanbietern und keine In-App-Käufe.** Wir verkaufen die Daten nicht und verwenden sie nicht für Werbung.
 - Der Spielserver gehört dem Entwickler. Die Verbindungen laufen über **Cloudflare** (Schutz und Weiterleitung des Datenverkehrs), das zu diesem Zweck die IP-Adresse verarbeitet.
 - Die Aufnahmen des Moderators, der die Fragen vorliest, werden aus den Fragetexten erstellt und enthalten keine Spielerdaten.
 - **Spitznamen und Raumnamen sind für andere Spieler sichtbar.** Der Server weist Texte mit Schimpfwörtern zurück. Sie können jeden Spieler in der App **melden** (tippen Sie ihn im Raum oder in der Bestenliste an → „Spitznamen melden“); wir prüfen die Meldung und ändern einen anstößigen Spitznamen in „Spieler“. Sie können auch an **arek@e-aw.pl** schreiben.
@@ -95,7 +95,7 @@ Eine Party-Quizshow für mehrere Personen an einem Tisch (jeder spielt auf seine
 - Sie können sie jederzeit in der App löschen: **Einstellungen → Konto und Daten löschen**. Challenge-Ergebnisse, die Serie, die Bestenlisten-Plätze und die von Ihnen erstellten Duelle verschwinden vom Server, Spitzname und Avatar vom Smartphone.
 - Die Ergebnisse von Mehrspieler-Partien gehören allen Spielern im Raum; nach dem Löschen Ihres Kontos bleiben sie dort daher ohne Spitznamen und ohne jede Verbindung zu Ihrem Smartphone erhalten.
 - Von Ihnen gesendete Meldungen bleiben ohne Verbindung zu Ihrem Smartphone erhalten. Bitte geben Sie in Kommentaren keine personenbezogenen Daten an.
-- Rechtsgrundlage: Erbringung des von Ihnen gewünschten Spieldienstes (Art. 6 Abs. 1 lit. b DSGVO) und unser berechtigtes Interesse an der Sicherheit des Servers (Art. 6 Abs. 1 lit. f DSGVO).
+- Rechtsgrundlage: Erbringung des von Ihnen gewünschten Spieldienstes (Art. 6 Abs. 1 lit. b DSGVO) und unser berechtigtes Interesse an der Sicherheit des Servers und an der Verbesserung des Spiels anhand zusammengefasster Statistiken (Art. 6 Abs. 1 lit. f DSGVO).
 
 ### Sortownia
 
