@@ -1,6 +1,6 @@
 # Polityka prywatności
 
-*Ostatnia aktualizacja: 27 grudnia 2026 r.*
+*Ostatnia aktualizacja: 28 grudnia 2026 r.*
 
 *English version: [Privacy Policy](privacy-en.md).*
 
@@ -22,7 +22,7 @@ Kontakt w sprawach prywatności: **arek@e-aw.pl**
 | Aplikacja | Platformy | Reklamy | Dane wysyłane poza urządzenie |
 |---|---|---|---|
 | **Imprezowy pakiet** (w innych językach: Party Pack) | iOS, Android | Tak – Google AdMob | Dane techniczne dla reklam (pkt 4); sama aplikacja nie wysyła nam żadnych danych |
-| **BZZT!** | iOS, Android | Nie | Nick i avatar, anonimowy identyfikator urządzenia, wyniki gier i wyzwań, wysłane zgłoszenia – na serwer gry (pkt 5) |
+| **BZZT!** | iOS, Android | Nie | Nick i avatar, anonimowy identyfikator urządzenia, wyniki gier i wyzwań, wysłane zgłoszenia, wersja aplikacji – na serwer gry (pkt 5) |
 | **Sortownia** | iOS, Android | Tak – Google AdMob | Dane techniczne dla reklam (pkt 4); sama aplikacja nie wysyła nam żadnych danych |
 | **Szlaki Zefira** (w innych językach: Zephyr Tiles) | iOS, Android | Tak – Google AdMob | Dane techniczne dla reklam (pkt 4); sama aplikacja nie wysyła nam żadnych danych |
 
@@ -73,11 +73,12 @@ Teleturniej imprezowy dla kilku osób przy jednym stole (każdy gra na swoim tel
 
 | Dane | Cel |
 |---|---|
-| Nick i avatar (emoji), które gracz sam wybiera | Pokazanie gracza innym w pokoju i w rankingach |
+| Nick, avatar (emoji) oraz przydomek i ramka avatara, które gracz sam wybiera | Pokazanie gracza innym w pokoju, w rankingach i w pojedynkach |
 | Anonimowy identyfikator urządzenia – losowy token tworzony przez aplikację; na serwerze przechowujemy tylko jego skrót | Przypisanie wyników wyzwań, serii dni i miejsc w rankingach do telefonu, bez zakładania konta |
-| Wyniki gier i wyzwań: odpowiedzi, czas odpowiedzi, punkty, daty | Liczenie punktów, rankingi, seria wyzwań dnia, dobieranie pytań bez powtórek i statystyki pytań (np. „dobrze odpowiada 40% graczy”); zbiorcze statystyki gry bez nicków (np. ilu graczy wraca następnego dnia) |
+| Wyniki gier i wyzwań: odpowiedzi, czas odpowiedzi, punkty, daty | Liczenie punktów, rankingi, seria wyzwań dnia, XP, poziomy, odznaki i avatary do odblokowania, dobieranie pytań bez powtórek i statystyki pytań (np. „dobrze odpowiada 40% graczy”); zbiorcze statystyki gry bez nicków (np. ilu graczy wraca następnego dnia) |
 | Nazwa i hasło pokoju, jeśli gracz je ustawi | Lista pokoi i ochrona pokoju hasłem; hasło przechowujemy tylko jako skrót, a pokój znika z serwera po grze |
 | Adres IP i dane techniczne połączenia | Działanie i bezpieczeństwo serwera; nie łączymy ich z nickiem |
+| Wersja aplikacji, system (Android lub iOS) i lista funkcji gry, które ta wersja obsługuje | Dobór rund i dodatków, które zna aplikacja każdej osoby w pokoju; podgląd trwających gier przez dewelopera. Znikają razem z pokojem, nie zapisujemy ich w bazie danych |
 | Zgłoszenia graczy: zgłoszony nick, powód, opcjonalny komentarz, kto zgłosił (identyfikator urządzenia), gdzie (ranking albo pokój i jego nazwa), kiedy oraz z jakiego kraju – sam kod kraju (np. PL) podany przez Cloudflare na podstawie adresu IP; samego adresu IP przy zgłoszeniu nie zapisujemy | Moderacja – sprawdzenie zgłoszenia i ewentualna zmiana obraźliwego nicku |
 | Pojedynki: nick, avatar, wynik i odpowiedzi z wyzwania dnia, z którego wysyłasz pojedynek, oraz wyniki osób, które go przyjęły | Pojedynek ze znajomym na tych samych pytaniach |
 | Zgłoszenia błędów w pytaniach: powód, opcjonalny komentarz, język, miejsce (pokój lub wyzwanie), identyfikator urządzenia i data | Sprawdzenie i poprawienie pytania |
@@ -85,7 +86,7 @@ Teleturniej imprezowy dla kilku osób przy jednym stole (każdy gra na swoim tel
 - **Bez reklam, zewnętrznych narzędzi analitycznych i zakupów w aplikacji.** Danych nie sprzedajemy i nie wykorzystujemy do reklam.
 - Serwer gry należy do dewelopera. Połączenia przechodzą przez **Cloudflare** (ochrona i przekazywanie ruchu), który w tym celu przetwarza adres IP.
 - Nagrania lektora czytającego pytania są przygotowywane z treści pytań i nie zawierają danych graczy.
-- **Nicki i nazwy pokoi widzą inni gracze.** Serwer odrzuca teksty z wulgaryzmami. Każdego gracza możesz w aplikacji **zgłosić** (dotknij go w pokoju lub w rankingu → „Zgłoś nick”) – zgłoszenie sprawdzamy, a obraźliwy nick zmieniamy na „Gracz”. Możesz też napisać na **arek@e-aw.pl**.
+- **Nicki, avatary, przydomki, ramki i nazwy pokoi widzą inni gracze.** Swój poziom, XP i odznaki widzisz tylko Ty. Serwer odrzuca teksty z wulgaryzmami. Każdego gracza możesz w aplikacji **zgłosić** (dotknij go w pokoju lub w rankingu → „Zgłoś nick”) – zgłoszenie sprawdzamy, a obraźliwy nick zmieniamy na „Gracz”. Możesz też napisać na **arek@e-aw.pl**.
 - **Blokowanie** („Zablokuj gracza”) ukrywa nick i avatar tej osoby na Twoim telefonie. Lista zablokowanych jest zapisana tylko na urządzeniu i nie trafia na serwer; zarządzasz nią w Ustawieniach.
 - **Link do pojedynku działa dla każdego, kto go ma.** Osoba, która go otworzy (także w przeglądarce), zobaczy nick, avatar i wynik wyzywającego, a w trakcie gry jego odpowiedzi. Link powstaje dopiero, gdy wybierzesz „Wyzwij znajomego”.
 - **Karty z wynikiem** (obrazki do udostępnienia) powstają w telefonie. Trafiają tylko tam, gdzie sam je wyślesz.

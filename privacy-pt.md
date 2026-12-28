@@ -1,6 +1,6 @@
 # Política de Privacidade
 
-*Última atualização: 27 de dezembro de 2026*
+*Última atualização: 28 de dezembro de 2026*
 
 *Polska wersja: [Polityka prywatności](privacy.md). English: [Privacy Policy](privacy-en.md). The Polish text is the original; this page is its Brazilian Portuguese translation.*
 
@@ -22,7 +22,7 @@ Contato para assuntos de privacidade: **arek@e-aw.pl**
 | App | Plataformas | Anúncios | Dados enviados para fora do dispositivo |
 |---|---|---|---|
 | **Imprezowy pakiet / Party Pack** | iOS, Android | Sim – Google AdMob | Dados técnicos para os anúncios (seção 4); o próprio app não nos envia nenhum dado |
-| **BZZT!** | iOS, Android | Não | Apelido e avatar, identificador anônimo do dispositivo, resultados de partidas e desafios, denúncias e avisos enviados – para o servidor do jogo (seção 5) |
+| **BZZT!** | iOS, Android | Não | Apelido e avatar, identificador anônimo do dispositivo, resultados de partidas e desafios, denúncias e avisos enviados, versão do aplicativo – para o servidor do jogo (seção 5) |
 | **Sortownia** | iOS, Android | Sim – Google AdMob | Dados técnicos para os anúncios (seção 4); o próprio app não nos envia nenhum dado |
 | **Szlaki Zefira / Zephyr Tiles** | iOS, Android | Sim – Google AdMob | Dados técnicos para os anúncios (seção 4); o próprio app não nos envia nenhum dado |
 
@@ -69,11 +69,12 @@ Um quiz show de festa para várias pessoas à mesma mesa (cada uma joga no próp
 
 | Dados | Finalidade |
 |---|---|
-| Apelido e avatar (emoji) escolhidos pelo jogador | Exibir o jogador para os outros na sala e nos rankings |
+| Apelido, avatar (emoji), título e moldura do avatar escolhidos pelo jogador | Exibir o jogador para os outros na sala, nos rankings e nos duelos |
 | Identificador anônimo do dispositivo – um token aleatório criado pelo app; o servidor guarda apenas o hash dele | Vincular os resultados dos desafios, as sequências de dias e as posições nos rankings ao celular sem criar uma conta |
-| Resultados de partidas e desafios: respostas, tempos de resposta, pontos, datas | Pontuação, rankings, sequência do desafio diário, escolha de perguntas sem repetição e estatísticas das perguntas (por exemplo, "40% dos jogadores acertam"); estatísticas gerais do jogo, sem apelidos (por exemplo, quantos jogadores voltam no dia seguinte) |
+| Resultados de partidas e desafios: respostas, tempos de resposta, pontos, datas | Pontuação, rankings, sequência do desafio diário, XP, níveis, medalhas e avatares para desbloquear, escolha de perguntas sem repetição e estatísticas das perguntas (por exemplo, "40% dos jogadores acertam"); estatísticas gerais do jogo, sem apelidos (por exemplo, quantos jogadores voltam no dia seguinte) |
 | Nome e senha da sala, caso o jogador os defina | Lista de salas e proteção por senha; a senha é guardada apenas como hash, e a sala desaparece do servidor após a partida |
 | Endereço IP e dados técnicos da conexão | Funcionamento e segurança do servidor; não os associamos ao apelido |
+| Versão do aplicativo, sistema (Android ou iOS) e lista de recursos do jogo compatíveis com essa versão | Escolher rodadas e extras compatíveis com o aplicativo de todas as pessoas da sala; visualização das partidas em andamento pelo desenvolvedor. Desaparecem junto com a sala e não são salvos no banco de dados |
 | Denúncias de jogadores: o apelido denunciado, o motivo, um comentário opcional, quem denunciou (identificador do dispositivo), onde (o ranking, ou a sala e o nome dela), quando e de qual país – apenas o código do país (por exemplo, PL) que a Cloudflare determina a partir do endereço IP; o endereço IP em si não é guardado com a denúncia | Moderação – verificar a denúncia e, se necessário, trocar um apelido ofensivo |
 | Duelos: apelido, avatar, resultado e respostas do desafio diário a partir do qual você envia o duelo, e os resultados das pessoas que o aceitaram | Duelo com um amigo com as mesmas perguntas |
 | Avisos de erros em perguntas: motivo, comentário opcional, idioma, local (sala ou desafio), identificador do dispositivo e data | Verificar e corrigir a pergunta |
@@ -81,7 +82,7 @@ Um quiz show de festa para várias pessoas à mesma mesa (cada uma joga no próp
 - **Sem anúncios, sem ferramentas de análise (analytics) de terceiros e sem compras no aplicativo.** Não vendemos os dados nem os usamos para publicidade.
 - O servidor do jogo pertence ao desenvolvedor. As conexões passam pela **Cloudflare** (proteção e encaminhamento de tráfego), que trata o endereço IP para essa finalidade.
 - As gravações do apresentador lendo as perguntas são preparadas a partir dos textos das perguntas e não contêm dados dos jogadores.
-- **Apelidos e nomes de salas são visíveis para os outros jogadores.** O servidor rejeita textos com palavrões. Você pode **denunciar** qualquer jogador no aplicativo (toque nele na sala ou no ranking → "Denunciar apelido"); verificamos a denúncia e trocamos um apelido ofensivo por "Jogador". Você também pode escrever para **arek@e-aw.pl**.
+- **Apelidos, avatares, títulos, molduras e nomes de salas são visíveis para os outros jogadores.** Só você vê seu nível, seu XP e suas medalhas. O servidor rejeita textos com palavrões. Você pode **denunciar** qualquer jogador no aplicativo (toque nele na sala ou no ranking → "Denunciar apelido"); verificamos a denúncia e trocamos um apelido ofensivo por "Jogador". Você também pode escrever para **arek@e-aw.pl**.
 - **Bloquear** ("Bloquear jogador") oculta o apelido e o avatar dessa pessoa no seu celular. A lista de jogadores bloqueados é salva apenas no dispositivo e não vai para o servidor; você a gerencia em Configurações.
 - **O link de um duelo funciona para qualquer pessoa que o tenha.** Quem o abrir (também no navegador) verá o apelido, o avatar e o resultado de quem desafiou e, durante o jogo, as respostas dessa pessoa. O link só é criado quando você escolhe "Desafiar um amigo".
 - Os **cartões de resultado** (imagens para compartilhar) são criados no celular. Eles só vão para onde você mesmo os enviar.

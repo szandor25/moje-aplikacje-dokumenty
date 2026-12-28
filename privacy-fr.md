@@ -1,6 +1,6 @@
 # Politique de confidentialité
 
-*Dernière mise à jour : 27 décembre 2026*
+*Dernière mise à jour : 28 décembre 2026*
 
 *Polska wersja: [Polityka prywatności](privacy.md). English: [Privacy Policy](privacy-en.md). The Polish text is the original; this page is its French translation.*
 
@@ -22,7 +22,7 @@ Contact pour les questions de confidentialité : **arek@e-aw.pl**
 | Application | Plateformes | Publicités | Données envoyées hors de l'appareil |
 |---|---|---|---|
 | **Imprezowy pakiet / Party Pack** | iOS, Android | Oui – Google AdMob | Données techniques pour les publicités (section 4) ; l'application elle-même ne nous envoie aucune donnée |
-| **BZZT!** | iOS, Android | Non | Pseudo et avatar, identifiant d'appareil anonyme, résultats des parties et des défis, signalements envoyés – vers le serveur de jeu (section 5) |
+| **BZZT!** | iOS, Android | Non | Pseudo et avatar, identifiant d'appareil anonyme, résultats des parties et des défis, signalements envoyés, version de l'application – vers le serveur de jeu (section 5) |
 | **Sortownia** | iOS, Android | Oui – Google AdMob | Données techniques pour les publicités (section 4) ; l'application elle-même ne nous envoie aucune donnée |
 | **Szlaki Zefira / Zephyr Tiles** | iOS, Android | Oui – Google AdMob | Données techniques pour les publicités (section 4) ; l'application elle-même ne nous envoie aucune donnée |
 
@@ -69,11 +69,12 @@ Un quiz festif pour plusieurs personnes autour d'une même table (chacun joue su
 
 | Données | Finalité |
 |---|---|
-| Pseudo et avatar (émoji) choisis par le joueur | Afficher le joueur aux autres dans le salon et dans les classements |
+| Pseudo, avatar (émoji), titre et cadre d'avatar choisis par le joueur | Afficher le joueur aux autres dans le salon, dans les classements et dans les duels |
 | Identifiant d'appareil anonyme – un jeton aléatoire créé par l'application ; le serveur n'en conserve que l'empreinte (hash) | Rattacher les résultats des défis, les séries de jours consécutifs et les places au classement au téléphone sans créer de compte |
-| Résultats des parties et des défis : réponses, temps de réponse, points, dates | Calcul des scores, classements, série du défi quotidien, choix de questions sans répétition et statistiques des questions (par exemple « 40 % des joueurs répondent correctement ») ; statistiques globales du jeu, sans pseudos (par exemple combien de joueurs reviennent le lendemain) |
+| Résultats des parties et des défis : réponses, temps de réponse, points, dates | Calcul des scores, classements, série du défi quotidien, XP, niveaux, badges et avatars à débloquer, choix de questions sans répétition et statistiques des questions (par exemple « 40 % des joueurs répondent correctement ») ; statistiques globales du jeu, sans pseudos (par exemple combien de joueurs reviennent le lendemain) |
 | Nom et mot de passe du salon, si le joueur les définit | Liste des salons et protection par mot de passe ; le mot de passe n'est stocké que sous forme d'empreinte (hash), et le salon disparaît du serveur après la partie |
 | Adresse IP et données techniques de connexion | Fonctionnement et sécurité du serveur ; nous ne les associons pas au pseudo |
+| Version de l'application, système (Android ou iOS) et liste des fonctions de jeu prises en charge par cette version | Choix des manches et des options que l'application de chaque personne du salon prend en charge ; suivi des parties en cours par le développeur. Ces données disparaissent avec le salon et ne sont pas enregistrées dans la base de données |
 | Signalements de joueurs : le pseudo signalé, le motif, un commentaire facultatif, l'auteur du signalement (identifiant d'appareil), l'endroit (le classement, ou le salon et son nom), le moment et le pays d'origine – uniquement le code du pays (par exemple PL) que Cloudflare détermine à partir de l'adresse IP ; l'adresse IP elle-même n'est pas enregistrée avec le signalement | Modération – vérification du signalement et, si nécessaire, modification d'un pseudo offensant |
 | Duels : pseudo, avatar, score et réponses du défi quotidien à partir duquel vous envoyez le duel, ainsi que les résultats des personnes qui l'ont accepté | Duel avec un ami sur les mêmes questions |
 | Signalements d'erreurs dans les questions : motif, commentaire facultatif, langue, endroit (salon ou défi), identifiant d'appareil et date | Vérification et correction de la question |
@@ -81,7 +82,7 @@ Un quiz festif pour plusieurs personnes autour d'une même table (chacun joue su
 - **Aucune publicité, aucun outil d'analyse tiers et aucun achat intégré.** Nous ne vendons pas les données et ne les utilisons pas à des fins publicitaires.
 - Le serveur de jeu appartient au développeur. Les connexions passent par **Cloudflare** (protection et acheminement du trafic), qui traite l'adresse IP à cette fin.
 - Les enregistrements de l'animateur lisant les questions sont préparés à partir des textes des questions et ne contiennent aucune donnée de joueur.
-- **Les pseudos et les noms de salon sont visibles par les autres joueurs.** Le serveur rejette les textes contenant des grossièretés. Vous pouvez **signaler** n'importe quel joueur dans l'application (appuyez sur lui dans le salon ou dans le classement → « Signaler le pseudo ») ; nous vérifions le signalement et remplaçons un pseudo offensant par « Joueur ». Vous pouvez aussi écrire à **arek@e-aw.pl**.
+- **Les pseudos, avatars, titres, cadres et noms de salon sont visibles par les autres joueurs.** Vous seul voyez votre niveau, vos XP et vos badges. Le serveur rejette les textes contenant des grossièretés. Vous pouvez **signaler** n'importe quel joueur dans l'application (appuyez sur lui dans le salon ou dans le classement → « Signaler le pseudo ») ; nous vérifions le signalement et remplaçons un pseudo offensant par « Joueur ». Vous pouvez aussi écrire à **arek@e-aw.pl**.
 - Le **blocage** (« Bloquer le joueur ») masque le pseudo et l'avatar de cette personne sur votre téléphone. La liste des joueurs bloqués est enregistrée uniquement sur l'appareil et n'est pas envoyée au serveur ; vous la gérez dans les Réglages.
 - **Le lien d'un duel fonctionne pour toute personne qui le possède.** Celle qui l'ouvre (y compris dans un navigateur) voit le pseudo, l'avatar et le score de l'auteur du défi et, pendant la partie, ses réponses. Le lien n'est créé que lorsque vous choisissez « Défier un ami ».
 - Les **cartes de résultat** (images à partager) sont créées sur le téléphone. Elles ne vont que là où vous les envoyez vous-même.

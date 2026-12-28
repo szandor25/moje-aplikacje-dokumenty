@@ -35,25 +35,30 @@ Eine Sammlung von 12 Partyspielen plus ein MIX-Modus: *Wahrheit oder Pflicht*, *
 
 ### BZZT!
 
-Eine Party-Quizshow: Mehrere Personen spielen an einem Tisch, jede auf ihrem eigenen Smartphone. Außerdem gibt es eine tägliche Solo-Challenge und Bestenlisten.
+Eine Party-Quizshow: Mehrere Personen spielen an einem Tisch, jede auf ihrem eigenen Smartphone. Außerdem gibt es eine tägliche Solo-Challenge und Ranglisten.
 
 **Häufig gestellte Fragen**
 
 - **Wie spiele ich mit Freunden?** Eine Person wählt „Raum erstellen“, die anderen wählen „Spiel beitreten“ und geben den 6-stelligen Code ein oder scannen den QR-Code auf dem Bildschirm des Gastgebers. Freunden an einem anderen Ort kann der Gastgeber über „Link teilen“ einen Link schicken. Das Spiel benötigt auf jedem Smartphone Internet.
 - **Wie wähle ich den Schwierigkeitsgrad?** Beim Erstellen eines Raums: Gemischt, Leicht, Mittel, Schwer oder Experte. Schwerere Fragen bringen mehr Punkte und geben mehr Zeit zum Antworten.
 - **Wie wähle ich die Fragenkategorien?** Markieren Sie beim Erstellen eines Raums im Bereich „Kategorien“ eine beliebige Auswahl oder lassen Sie „Alle“ stehen. Wenn die gewählten Kategorien weniger Fragen haben als das Spiel Runden, weist die App darauf hin.
+- **Was sind die Runden Reflex und Schätzen?** Das sind Runden des Party-Modus ab Version 1.0.4. Bei Reflex antwortet, wer zuerst drückt; eine falsche Antwort kostet bis zu 200 Punkte und gibt den anderen die Chance. Beim Schätzen geben Sie eine Zahl ein, und der beste Tipp bringt einen Bonus. Reflex kommt in Spielen ab 4 Runden vor, Schätzen ab 6.
+- **Wie funktioniert Sabotage?** In einem Party-Spiel ab 4 Runden wählen Sie vor einer bestimmten Runde, wen Sie darin stören. Frost bedeckt die Antworten mit Eis, das man durch Tippen zerbrechen muss, und beim Karussell tauschen die Antworten die Plätze. Die Sabotage selbst zieht keine Punkte ab, und ein Schild hebt die Sabotage auf. Der Gastgeber kann sie beim Erstellen des Raums mit dem Schalter „Sabotage“ ausschalten.
+- **Ich sehe weder die neuen Runden noch Sabotage.** Alle im Raum brauchen die App-Version 1.0.4 oder neuer, und das Spiel muss im Party-Modus laufen.
 - **Ich komme nicht in einen Raum.** Prüfen Sie den Code; einem bereits gestarteten Spiel kann man nicht beitreten. Für einen Raum mit Passwort brauchen Sie das Passwort vom Gastgeber.
 - **Ich kann meinen Spitznamen nicht festlegen.** Spitznamen mit Schimpfwörtern werden abgelehnt. Ändern Sie Ihren Spitznamen im Profil (der Avatar unten links auf dem Hauptbildschirm).
 - **Ich höre den Moderator nicht.** Prüfen Sie die Lautstärke und den Stummschalter sowie die Option „Stimme des Moderators“ in den Einstellungen. Der Moderator liest nur Fragen vor, zu denen es eine Aufnahme gibt.
 - **Meine Verbindung ist während des Spiels abgebrochen.** Öffnen Sie die App erneut – Sie kehren in dieselbe Runde zurück.
-- **Ich bekomme keine Erinnerungen an die tägliche Challenge.** Aktivieren Sie sie unter Einstellungen → Erinnerungen und erlauben Sie Benachrichtigungen in den Smartphone-Einstellungen.
-- **Wie funktionieren Duelle?** Wählen Sie nach der täglichen Challenge „Freund herausfordern“ und verschicken Sie den Link. Ihr Freund spielt dieselben 10 Fragen und sieht nach jeder Antwort, was die andere Person geantwortet hat. Sie müssen nicht gleichzeitig spielen. Ein Duell verbraucht die tägliche Challenge nicht und zählt weder für die Bestenliste noch für die Serie. Die Ergebnisse finden Sie unter Solo → „Duelle“.
-- **Was ist ein Serienschild?** Ein Schild 🛡️ rettet Ihre Serie an einem verpassten Tag. Sie erhalten alle 7 Serientage eines und können höchstens 2 aufheben. Es wird automatisch verbraucht, wenn Sie nach einer Pause zur täglichen Challenge zurückkehren.
+- **Ich bekomme keine Erinnerungen an die Tages-Challenge.** Aktivieren Sie sie unter Einstellungen → Erinnerungen und erlauben Sie Benachrichtigungen in den Smartphone-Einstellungen.
+- **Wie funktionieren Duelle?** Wählen Sie nach der Tages-Challenge „Freund herausfordern“ und verschicken Sie den Link. Ihr Freund spielt dieselben 10 Fragen und sieht nach jeder Antwort, was die andere Person geantwortet hat. Sie müssen nicht gleichzeitig spielen. Ein Duell verbraucht die Tages-Challenge nicht und zählt weder für die Rangliste noch für die Serie. Die Ergebnisse finden Sie unter Solo → „Duelle“.
+- **Was ist ein Serienschild?** Ein Schild 🛡️ rettet Ihre Serie an einem verpassten Tag. Sie erhalten alle 7 Serientage einen und können höchstens 2 aufheben. Er wird automatisch verbraucht, wenn Sie nach einer Pause zur Tages-Challenge zurückkehren.
+- **Wie bekomme ich XP, Avatare und Abzeichen?** XP gibt es für richtige Antworten, Spiele im Raum ab 4 Runden, Duelle und die Tages-Challenge, höchstens 400 pro Tag. Höhere Level schalten Avatar-Rahmen frei, Abzeichen steigen von Bronze bis Gold, und Gold bringt einen Titel. Sie finden alles im Profil (der Avatar unten links auf dem Hauptbildschirm). Gesperrte Avatare bekommen Sie zum Beispiel für Siege und eine Serie in der Tages-Challenge – tippen Sie einen an, um die Bedingung zu sehen. Nichts davon kann man kaufen.
+- **Was ist die Form in der Rangliste?** Sie zeigt, wie viele Gegner Sie in Raum-Spielen der letzten 30 Tage schlagen. Sie müssen nicht gewinnen, um sich zu verbessern: Platz zwei von fünf heißt, drei Personen geschlagen zu haben.
 - **Wie teile ich mein Ergebnis?** Wählen Sie nach einer Challenge „Teilen“ und nach einem Spiel im Raum „Podium teilen“. Die App erstellt eine Ergebniskarte als Bild; Sie können auch nur den Text senden.
-- **Wie ändere ich die Sprache?** Einstellungen → Sprache. Die App ist auf Polnisch und Englisch verfügbar; standardmäßig richtet sie sich nach der Sprache des Smartphones, sonst verwendet sie Englisch.
-- **Wie lösche ich meine Daten?** Einstellungen → „Konto und Daten löschen“. Dadurch werden Ihre Ergebnisse, die Serie und die Bestenlisten-Plätze vom Server und Ihr Spitzname vom Smartphone entfernt.
-- **Jemand hat einen anstößigen Spitznamen.** Tippen Sie den Spieler im Raum oder in der Bestenliste an und wählen Sie „Spitznamen melden“ – wir prüfen die Meldung und ändern den Spitznamen. Sie können auch an **arek@e-aw.pl** schreiben.
-- **Wie blockiere ich einen Spieler?** Tippen Sie ihn im Raum oder in der Bestenliste an und wählen Sie „Spieler blockieren“. Sie sehen ihn dann als „Blockierter Spieler“. In den Einstellungen → „Blockierte Spieler“ können Sie die Blockierung aufheben.
+- **Wie ändere ich die Sprache?** Einstellungen → Sprache. Die App ist auf Polnisch und Englisch verfügbar, ab Version 1.0.4 auch auf Deutsch; standardmäßig richtet sie sich nach der Sprache des Smartphones, sonst verwendet sie Englisch.
+- **Wie lösche ich meine Daten?** Einstellungen → „Konto und Daten löschen“. Dadurch werden Ihre Ergebnisse, die Serie und die Ranglisten-Plätze vom Server und Ihr Spitzname vom Smartphone entfernt.
+- **Jemand hat einen anstößigen Spitznamen.** Tippen Sie den Spieler im Raum oder in der Rangliste an und wählen Sie „Spitznamen melden“ – wir prüfen die Meldung und ändern den Spitznamen. Sie können auch an **arek@e-aw.pl** schreiben.
+- **Wie blockiere ich einen Spieler?** Tippen Sie ihn im Raum oder in der Rangliste an und wählen Sie „Spieler blockieren“. Sie sehen ihn dann als „Blockierter Spieler“. In den Einstellungen → „Blockierte Spieler“ können Sie die Blockierung aufheben.
 - **Eine Frage enthält einen Fehler.** Wählen Sie unter dem Ergebnis der Frage „Problem mit dieser Frage melden“, geben Sie einen Grund an und ergänzen Sie bei Bedarf einen Kommentar. Wir prüfen und korrigieren die Frage.
 
 ### Sortownia

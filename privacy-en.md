@@ -1,6 +1,6 @@
 # Privacy Policy
 
-*Last updated: December 27, 2026*
+*Last updated: December 28, 2026*
 
 *Polska wersja: [Polityka prywatności](privacy.md). The Polish text is the original; this page is its English translation, and it is also the version linked from the apps in German, Spanish, French and Brazilian Portuguese.*
 
@@ -22,7 +22,7 @@ Contact for privacy matters: **arek@e-aw.pl**
 | App | Platforms | Ads | Data sent off the device |
 |---|---|---|---|
 | **Imprezowy pakiet / Party Pack** | iOS, Android | Yes – Google AdMob | Technical data for ads (section 4); the app itself sends no data to us |
-| **BZZT!** | iOS, Android | No | Nickname and avatar, anonymous device identifier, game and challenge results, reports you send – to the game server (section 5) |
+| **BZZT!** | iOS, Android | No | Nickname and avatar, anonymous device identifier, game and challenge results, reports you send, app version – to the game server (section 5) |
 | **Sortownia** | iOS, Android | Yes – Google AdMob | Technical data for ads (section 4); the app itself sends no data to us |
 | **Szlaki Zefira / Zephyr Tiles** | iOS, Android | Yes – Google AdMob | Technical data for ads (section 4); the app itself sends no data to us |
 
@@ -69,11 +69,12 @@ A party quiz show for several people at one table (everyone plays on their own p
 
 | Data | Purpose |
 |---|---|
-| Nickname and avatar (emoji) chosen by the player | Showing the player to others in the room and in leaderboards |
+| Nickname, avatar (emoji), title and avatar frame chosen by the player | Showing the player to others in the room, in leaderboards and in duels |
 | Anonymous device identifier – a random token created by the app; the server stores only its hash | Linking challenge results, day streaks and leaderboard places to the phone without creating an account |
-| Game and challenge results: answers, answer times, points, dates | Scoring, leaderboards, the daily challenge streak, choosing questions without repeats and question statistics (for example "40% of players get this right"); aggregate game statistics without nicknames (for example how many players come back the next day) |
+| Game and challenge results: answers, answer times, points, dates | Scoring, leaderboards, the daily challenge streak, XP, levels, badges and avatars to unlock, choosing questions without repeats and question statistics (for example "40% of players get this right"); aggregate game statistics without nicknames (for example how many players come back the next day) |
 | Room name and password, if the player sets them | Room list and password protection; the password is stored only as a hash, and the room disappears from the server after the game |
 | IP address and technical connection data | Operation and security of the server; we do not link it to the nickname |
+| App version, system (Android or iOS) and the list of game features this version supports | Choosing rounds and extras that the app of everyone in the room supports; the developer's view of games in progress. They disappear together with the room and are not saved in the database |
 | Player reports: the reported nickname, the reason, an optional comment, who reported it (device identifier), where (the leaderboard, or the room and its name), when and from which country – only the country code (for example PL) that Cloudflare determines from the IP address; the IP address itself is not saved with the report | Moderation – checking the report and, if needed, changing an offensive nickname |
 | Duels: nickname, avatar, score and answers from the daily challenge you send the duel from, and the results of the people who accepted it | A duel with a friend on the same questions |
 | Question error reports: the reason, an optional comment, the language, where it was shown (room or challenge), the device identifier and the date | Checking and correcting the question |
@@ -81,7 +82,7 @@ A party quiz show for several people at one table (everyone plays on their own p
 - **No ads, no third-party analytics tools and no in-app purchases.** We do not sell the data or use it for advertising.
 - The game server belongs to the developer. Connections go through **Cloudflare** (protection and traffic forwarding), which processes the IP address for this purpose.
 - The recordings of the host reading the questions are prepared from the question texts and contain no player data.
-- **Nicknames and room names are visible to other players.** The server rejects texts with profanity. You can **report** any player in the app (tap them in the room or in the leaderboard → "Report nickname"); we check the report and change an offensive nickname to "Player". You can also write to **arek@e-aw.pl**.
+- **Nicknames, avatars, titles, frames and room names are visible to other players.** Only you can see your level, XP and badges. The server rejects texts with profanity. You can **report** any player in the app (tap them in the room or in the leaderboard → "Report nickname"); we check the report and change an offensive nickname to "Player". You can also write to **arek@e-aw.pl**.
 - **Blocking** ("Block player") hides that person's nickname and avatar on your phone. The list of blocked players is saved only on the device and does not go to the server; you manage it in Settings.
 - **A duel link works for anyone who has it.** A person who opens it (also in a browser) sees the challenger's nickname, avatar and score, and during the game the challenger's answers. The link is created only when you choose "Challenge a friend".
 - **Result cards** (images to share) are created on the phone. They go only where you send them yourself.
